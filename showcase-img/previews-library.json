@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-24T15:00:00.000Z",
- "note": "Tanzim Drafts · UI tab library. 10 UI slots (placeholders).",
+ "updated": "2026-12-24T16:10:00.000Z",
+ "note": "Tanzim Drafts · UI tab library. 10 UI slots. Slots 1–2: Figma UI demos (glassmorphism, neumorphism).",
  "items": [
   {
    "id": "showcase-img/ui-slot-01.png",
@@ -9,49 +9,59 @@
    "kind": "ui",
    "slot": "UI Slot 1",
    "slotKey": "UI Slot 1",
-   "title": "UI Slot 1 · AI tool first screen critique (placeholder)",
+   "title": "UI Slot 1 · Glassmorphism creator growth dashboard (Figma demo)",
    "src": "showcase-img/ui-slot-01.png",
    "url": "./showcase-img/ui-slot-01.png",
-   "figmaUrl": "",
+   "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2",
    "todaySlot": "1",
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 1: screenshot + 2-line critique for @Tanzim939.",
+     "text": "Designed this creator growth dashboard in Figma using glassmorphism.\n\nFrosted-glass cards over a gradient with soft color orbs, KPI cards with sparklines, a 14-day impressions chart and a top posts list.",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 1: side-by-side or before/after angle.",
+     "text": "Glassmorphism done right: blur the background, keep a thin 1px light border, and let the color come from behind the cards, not from the cards themselves.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Same dashboard, one rule: every card is translucent white at low opacity with background blur. That is what makes glassmorphism feel like glass instead of fog.",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 1 (AI tool first screen critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+   "context": "UI demo · Glassmorphism.\nCreator Growth Analytics dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: vibrant gradient backdrop with pink, cyan, amber and violet color orbs; translucent frosted-glass cards with background blur; 1px white highlight borders; clean Inter typography.\nSections: sidebar nav, 7D/30D/90D range switch, 4 KPI cards (followers, impressions, engagement rate, bookmarks) with sparklines, impressions-by-day bar chart, top posts list.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2"
   },
   {
    "id": "showcase-img/ui-slot-02.png",
    "date": "2026-12-24",
-   "kind": "icon-preview",
+   "kind": "ui",
    "slot": "UI Slot 2",
    "slotKey": "UI Slot 2",
-   "title": "UI Slot 2 · Side-by-side: App A vs App B (placeholder)",
+   "title": "UI Slot 2 · Neumorphism AI workflow & habit tracker (Figma demo)",
    "src": "showcase-img/ui-slot-02.png",
    "url": "./showcase-img/ui-slot-02.png",
-   "figmaUrl": "",
+   "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=4-2",
    "todaySlot": "2",
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 2: screenshot + 2-line critique for @Tanzim939.",
+     "text": "Designed this AI workflow and habit tracker in Figma using neumorphism.\n\nOne soft surface (#E6EBF2), raised cards with dual shadows, pressed-in controls, a focus dial, a slider and toggles.",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 2: side-by-side or before/after angle.",
+     "text": "Neumorphism in one line: light shadow top-left, soft dark shadow bottom-right, and the same color for the background and the cards. Pressed states just flip the shadows inward.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Soft UI looks calm, but contrast is the trap. Keep text dark and give the active state one strong accent color so users can tell what is on.",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 2 (Side-by-side: App A vs App B). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+   "context": "UI demo · Neumorphism (soft UI).\nFlowly AI workflow & habit tracker dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: unified cool-light surface #E6EBF2, raised elements with dual drop shadows (light top-left highlight + soft dark bottom-right shadow), inset/pressed wells for the search field, progress track, slider, toggles and week bars, minimal typography with one indigo accent.\nSections: header with search and streak, today's focus dial (72%), stats, daily goal slider, AI workflow steps with status badges, daily habits with toggles, weekly bar chart.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=4-2"
   },
   {
    "id": "showcase-img/ui-slot-03.png",
