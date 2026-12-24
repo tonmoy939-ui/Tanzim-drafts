@@ -395,7 +395,7 @@
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Designed this creator growth dashboard in Figma using glassmorphism.\n\nFrosted-glass cards over a gradient with soft color orbs, KPI cards with sparklines, a 14-day impressions chart and a top posts list.",
+     "text": "Designed this creator growth dashboard using glassmorphism.\n\nFrosted-glass cards over a deep obsidian canvas with subtle cool-toned ambient light, KPI cards with sparklines, a 14-day impressions chart and a top posts list.",
      "score": 8
     },
     {
@@ -409,7 +409,7 @@
      "score": 7
     }
    ],
-   "context": "UI demo · Glassmorphism.\nCreator Growth Analytics dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: vibrant gradient backdrop with pink, cyan, amber and violet color orbs; translucent frosted-glass cards with background blur; 1px white highlight borders; clean Inter typography.\nSections: sidebar nav, 7D/30D/90D range switch, 4 KPI cards (followers, impressions, engagement rate, bookmarks) with sparklines, impressions-by-day bar chart, top posts list.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2"
+   "context": "UI demo · Glassmorphism.\nCreator Growth Analytics dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: deep obsidian-midnight architectural canvas (#090B11–#0F1420) with restrained cool-ice, indigo and teal ambient light orbs and a fine grid/noise texture (background redesigned 2026-12-25 after feedback \"I don't like the BG\"); translucent frosted-glass cards with background blur; 1px white highlight borders; clean Inter typography.\nSections: sidebar nav, 7D/30D/90D range switch, 4 KPI cards (followers, impressions, engagement rate, bookmarks) with sparklines, impressions-by-day bar chart, top posts list.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2"
   },
   {
    "id": "showcase-img/ui-slot-02.png",
