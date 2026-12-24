@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-24T16:10:00.000Z",
- "note": "Tanzim Drafts · UI tab library. 10 UI slots. Slots 1–2: Figma UI demos (glassmorphism, neumorphism).",
+ "updated": "2026-12-24T17:31:53.000Z",
+ "note": "Tanzim Drafts · UI tab library. 10 UI slots. Slots 1–2: Figma UI demos (glassmorphism, neumorphism). Slots 3–10: 2026-12-24 test run (3–7 viral Before/After pairs, 8 one-line concept, 9 micro-detail fix, 10 era comparison).",
  "items": [
   {
    "id": "showcase-img/ui-slot-01.png",
@@ -64,29 +64,55 @@
    "context": "UI demo · Neumorphism (soft UI).\nFlowly AI workflow & habit tracker dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: unified cool-light surface #E6EBF2, raised elements with dual drop shadows (light top-left highlight + soft dark bottom-right shadow), inset/pressed wells for the search field, progress track, slider, toggles and week bars, minimal typography with one indigo accent.\nSections: header with search and streak, today's focus dial (72%), stats, daily goal slider, AI workflow steps with status badges, daily habits with toggles, weekly bar chart.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=4-2"
   },
   {
-   "id": "showcase-img/ui-slot-03.png",
+   "id": "showcase-img/ui-slot-03-set",
    "date": "2026-12-24",
-   "kind": "ui",
+   "kind": "slide-set",
    "slot": "UI Slot 3",
    "slotKey": "UI Slot 3",
-   "title": "UI Slot 3 · Settings page critique (placeholder)",
-   "src": "showcase-img/ui-slot-03.png",
-   "url": "./showcase-img/ui-slot-03.png",
+   "title": "UI Slot 3 · Before / After · App icons, redesigned to be honest (viral remake)",
+   "src": "showcase-img/ui-slot-03-slide-01.png",
+   "url": "./showcase-img/ui-slot-03-slide-01.png",
    "figmaUrl": "",
    "todaySlot": "3",
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 3: screenshot + 2-line critique for @Tanzim939.",
+     "text": "App icons, redesigned to be honest.\n\nBefore: clean icons with tiny badges.\nAfter: Mail says 4,812 unread, Wallet shows $12.40, Storage is 96% full.\n\nSlide 1 before · Slide 2 after.",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 3: side-by-side or before/after angle.",
+     "text": "Your apps know exactly how messy things are. Their icons just don't tell you.\n\nSo I redesigned 8 of them to be honest.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Before / after: the same 8 app icons, but each one shows the real state inside. Which one hurt the most?",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 3 (Settings page critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+   "context": "Before / After viral remake · UI Slot 3.\nOriginal: \"app icons redesigned to be honest\" by @manu_zurcher, 3.32M views from a 4.6K-follower account.\nhttps://x.com/manu_zurcher/status/2134568451414909347\nSlide 01 (Before): a faithful recreation of the everyday icon grid the concept reacts to: polished icons with small notification badges.\nSlide 02 (After): our remake. The same 8 icons (Mail, Calendar, Cloud Drive, Wallet, Notes, Storage, Health, Messages) show their real state: unread counts, overdue tasks, storage full, balance.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+   "viralSource": {
+    "author": "@manu_zurcher",
+    "url": "https://x.com/manu_zurcher/status/2134568451414909347",
+    "impressions": 3322437,
+    "followers": 4596,
+    "text": "app icons redesigned to be honest"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Original)",
+     "src": "showcase-img/ui-slot-03-slide-01.png",
+     "url": "./showcase-img/ui-slot-03-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Our remake)",
+     "src": "showcase-img/ui-slot-03-slide-02.png",
+     "url": "./showcase-img/ui-slot-03-slide-02.png"
+    }
+   ]
   },
   {
    "id": "showcase-img/ui-slot-04-set",
@@ -94,7 +120,7 @@
    "kind": "slide-set",
    "slot": "UI Slot 4",
    "slotKey": "UI Slot 4",
-   "title": "UI Slot 4 · Before / after redesign set (placeholder)",
+   "title": "UI Slot 4 · Before / After · Wireframe → final design (viral remake)",
    "src": "showcase-img/ui-slot-04-slide-01.png",
    "url": "./showcase-img/ui-slot-04-slide-01.png",
    "figmaUrl": "",
@@ -102,111 +128,195 @@
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 4: screenshot + 2-line critique for @Tanzim939.",
+     "text": "Wireframe → final design.\n\nSame team project dashboard: sidebar, 4 KPIs, chart, task list. The wireframe sets the structure, the final adds hierarchy, color and real content.\n\nSlide 1 wireframe · Slide 2 final.",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 4: side-by-side or before/after angle.",
+     "text": "Wireframes aren't ugly. They're just honest about what matters first: structure.\n\nHere's the same dashboard before and after visual design.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Before / after: low-fi wireframe vs final UI for a project dashboard. Which stage do you spend more time on?",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 4 (Before / after redesign set). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix.",
+   "context": "Before / After viral remake · UI Slot 4.\nOriginal format: \"Wireframe to ----- Final design\" by @UxDamini_, 333K views, about 49x the author's follower count.\nhttps://x.com/UxDamini_/status/2122653380019679242\nSlide 01 (Before): low-fidelity wireframe of the Northstar team project dashboard.\nSlide 02 (After): our final design on the same layout: dark sidebar, KPI cards with sparklines, completed-vs-created bar chart, task list with status tags, sprint progress.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+   "viralSource": {
+    "author": "@UxDamini_",
+    "url": "https://x.com/UxDamini_/status/2122653380019679242",
+    "impressions": 333269,
+    "followers": 6820,
+    "text": "Wireframe to ----- Final design"
+   },
    "slides": [
     {
      "index": 1,
-     "title": "Slide 01 · Before",
+     "title": "Slide 01 · Before (Original)",
      "src": "showcase-img/ui-slot-04-slide-01.png",
      "url": "./showcase-img/ui-slot-04-slide-01.png"
     },
     {
      "index": 2,
-     "title": "Slide 02 · After",
+     "title": "Slide 02 · After (Our remake)",
      "src": "showcase-img/ui-slot-04-slide-02.png",
      "url": "./showcase-img/ui-slot-04-slide-02.png"
-    },
-    {
-     "index": 3,
-     "title": "Slide 03 · What changed",
-     "src": "showcase-img/ui-slot-04-slide-03.png",
-     "url": "./showcase-img/ui-slot-04-slide-03.png"
     }
    ]
   },
   {
-   "id": "showcase-img/ui-slot-05.png",
+   "id": "showcase-img/ui-slot-05-set",
    "date": "2026-12-24",
-   "kind": "ui",
+   "kind": "slide-set",
    "slot": "UI Slot 5",
    "slotKey": "UI Slot 5",
-   "title": "UI Slot 5 · Landing page hero critique (placeholder)",
-   "src": "showcase-img/ui-slot-05.png",
-   "url": "./showcase-img/ui-slot-05.png",
+   "title": "UI Slot 5 · Before / After · How to make scrollbars not suck (viral remake)",
+   "src": "showcase-img/ui-slot-05-slide-01.png",
+   "url": "./showcase-img/ui-slot-05-slide-01.png",
    "figmaUrl": "",
    "todaySlot": "5",
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 5: screenshot + 2-line critique for @Tanzim939.",
+     "text": "How to make scrollbars not suck:\n\n* {\n  scrollbar-width: thin;\n  scrollbar-color: gray transparent;\n}\n\nBefore: 17–22px track with arrow buttons. After: 6px rounded thumb, transparent track.",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 5: side-by-side or before/after angle.",
+     "text": "The default scrollbar is the loudest small thing on a page.\n\nTwo lines of CSS make it quiet. Before / after with a 3× zoom.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Small UI fix, big difference: thin scrollbars. Save this for your next docs or dashboard layout.",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 5 (Landing page hero critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+   "context": "Before / After viral remake · UI Slot 5.\nOriginal: \"How to make scrollbars not suck\" by @raunofreiberg, 975K views, 5.2K bookmarks.\nhttps://x.com/raunofreiberg/status/2048057305439039535\nSlide 01 (Before): docs page with a default desktop scrollbar (wide grey track, arrow buttons, hard contrast) plus a 3× zoom and 3 problems.\nSlide 02 (After): our remake with the thin, transparent-track scrollbar, the copy-paste CSS, a 3× zoom and 3 fixes.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+   "viralSource": {
+    "author": "@raunofreiberg",
+    "url": "https://x.com/raunofreiberg/status/2048057305439039535",
+    "impressions": 974985,
+    "followers": 101857,
+    "text": "How to make scrollbars not suck"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Original)",
+     "src": "showcase-img/ui-slot-05-slide-01.png",
+     "url": "./showcase-img/ui-slot-05-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Our remake)",
+     "src": "showcase-img/ui-slot-05-slide-02.png",
+     "url": "./showcase-img/ui-slot-05-slide-02.png"
+    }
+   ]
   },
   {
-   "id": "showcase-img/ui-slot-06.png",
+   "id": "showcase-img/ui-slot-06-set",
    "date": "2026-12-24",
-   "kind": "icon-preview",
+   "kind": "slide-set",
    "slot": "UI Slot 6",
    "slotKey": "UI Slot 6",
-   "title": "UI Slot 6 · Mobile nav critique (placeholder)",
-   "src": "showcase-img/ui-slot-06.png",
-   "url": "./showcase-img/ui-slot-06.png",
+   "title": "UI Slot 6 · Before / After · The screen between “Cancel” and cancelled (viral remake)",
+   "src": "showcase-img/ui-slot-06-slide-01.png",
+   "url": "./showcase-img/ui-slot-06-slide-01.png",
    "figmaUrl": "",
    "todaySlot": "6",
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 6: screenshot + 2-line critique for @Tanzim939.",
+     "text": "There's one screen between \"Cancel Subscription\" and actually cancelling.\n\nBefore: cancel is buried, guilt copy, a tiny disguised exit.\nAfter: cancel is easy to find, real options (pause, switch, remind), and equal Keep / Cancel buttons.",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 6: side-by-side or before/after angle.",
+     "text": "You can keep people who are halfway out the door without tricking them.\n\nShow the end date, offer a real pause, and make both buttons look equal.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Before / after: a cancel-subscription flow with dark patterns vs an honest one. Would you stay on the honest version?",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 6 (Mobile nav critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+   "context": "Before / After viral remake · UI Slot 6.\nOriginal topic: the one screen between \"Cancel Subscription\" and actually cancelling on iOS, by @iwitaly, 282K views.\nhttps://x.com/iwitaly/status/2097709500668989640\nSlide 01 (Before): typical flow on two phone mockups: cancel buried in Settings, then a \"Wait! You'll lose everything!\" screen with a guilt-trip decline link.\nSlide 02 (After): our remake: Cancel visible on the Subscription screen, a \"Before you go\" screen with the end date, pause / switch / remind options, optional reason chips and equal-weight Keep plan / Cancel plan buttons.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+   "viralSource": {
+    "author": "@iwitaly",
+    "url": "https://x.com/iwitaly/status/2097709500668989640",
+    "impressions": 282322,
+    "followers": 4166,
+    "text": "There's one screen between \"Cancel Subscription\" and actually cancelling on iOS."
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Original)",
+     "src": "showcase-img/ui-slot-06-slide-01.png",
+     "url": "./showcase-img/ui-slot-06-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Our remake)",
+     "src": "showcase-img/ui-slot-06-slide-02.png",
+     "url": "./showcase-img/ui-slot-06-slide-02.png"
+    }
+   ]
   },
   {
-   "id": "showcase-img/ui-slot-07.png",
+   "id": "showcase-img/ui-slot-07-set",
    "date": "2026-12-24",
-   "kind": "ui",
+   "kind": "slide-set",
    "slot": "UI Slot 7",
    "slotKey": "UI Slot 7",
-   "title": "UI Slot 7 · Pricing page critique (placeholder)",
-   "src": "showcase-img/ui-slot-07.png",
-   "url": "./showcase-img/ui-slot-07.png",
+   "title": "UI Slot 7 · Before / After · Footer section redesign (viral remake)",
+   "src": "showcase-img/ui-slot-07-slide-01.png",
+   "url": "./showcase-img/ui-slot-07-slide-01.png",
    "figmaUrl": "",
    "todaySlot": "7",
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 7: screenshot + 2-line critique for @Tanzim939.",
+     "text": "Footer section, before and after.\n\nBefore: 6 columns of tiny grey underlined links.\nAfter: a closing CTA, 4 clear link groups, newsletter, live status and an oversized wordmark.",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 7: side-by-side or before/after angle.",
+     "text": "The footer is the last thing people see. Most sites treat it like a sitemap.\n\nGive it one job: tell people what to do next.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Before / after footer redesign. What's the one thing every good footer needs?",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 7 (Pricing page critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+   "context": "Before / After viral remake · UI Slot 7.\nOriginal: \"My favorite footer section I've made so far\" by @elayadesigns, 192K views, 3.5K bookmarks.\nhttps://x.com/elayadesigns/status/2101943446789673427\nSlide 01 (Before): generic Ledgerly footer with six columns of small grey links.\nSlide 02 (After): our remake: dark footer with a closing CTA band (Book a demo / Start free trial), brand + newsletter, four link groups with badges, system status and a large background wordmark.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+   "viralSource": {
+    "author": "@elayadesigns",
+    "url": "https://x.com/elayadesigns/status/2101943446789673427",
+    "impressions": 191684,
+    "followers": 9157,
+    "text": "My favorite footer section I've made so far."
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Original)",
+     "src": "showcase-img/ui-slot-07-slide-01.png",
+     "url": "./showcase-img/ui-slot-07-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Our remake)",
+     "src": "showcase-img/ui-slot-07-slide-02.png",
+     "url": "./showcase-img/ui-slot-07-slide-02.png"
+    }
+   ]
   },
   {
    "id": "showcase-img/ui-slot-08-set",
@@ -214,7 +324,7 @@
    "kind": "slide-set",
    "slot": "UI Slot 8",
    "slotKey": "UI Slot 8",
-   "title": "UI Slot 8 · Onboarding flow set (placeholder)",
+   "title": "UI Slot 8 · One-line visual concept · SaaS pricing, redesigned to be honest",
    "src": "showcase-img/ui-slot-08-slide-01.png",
    "url": "./showcase-img/ui-slot-08-slide-01.png",
    "figmaUrl": "",
@@ -222,32 +332,37 @@
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 8: screenshot + 2-line critique for @Tanzim939.",
+     "text": "SaaS pricing, redesigned to be honest.\n\nLeft: \"$0 today*\" with the real price in the footnotes.\nRight: $49 / month, trial terms, tax and the cancel path, all up front.",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 8: side-by-side or before/after angle.",
+     "text": "Same plan. Same price.\n\nOne pricing card hides the cost. The other one says it out loud.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Honest pricing converts slower on day one and keeps customers longer. Which card would you trust?",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 8 (Onboarding flow set). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix.",
+   "context": "One-Line Visual Concept / Clever UI · UI Slot 8.\nConcept: \"SaaS pricing, redesigned to be honest\", a punchy side-by-side built for shares and quotes from a small account, in the format of the viral \"app icons redesigned to be honest\" posts.\nSlide 01: typical SaaS pricing card (dark patterns) vs honest pricing card.\nSlide 02: the 4 tricks on the dark-pattern card: \"$0 today\", fake countdown, \"cancel anytime\" by email only, guilt-trip decline.\nSlide 03: the 4 honest answers: real monthly price, plain trial terms, tax included, named cancel path.\nFormat: 3-slide set, 1440×900 each, exported at 4x (5760×3600).",
    "slides": [
     {
      "index": 1,
-     "title": "Slide 01",
+     "title": "Slide 01 · Side by side",
      "src": "showcase-img/ui-slot-08-slide-01.png",
      "url": "./showcase-img/ui-slot-08-slide-01.png"
     },
     {
      "index": 2,
-     "title": "Slide 02",
+     "title": "Slide 02 · Dark pattern breakdown",
      "src": "showcase-img/ui-slot-08-slide-02.png",
      "url": "./showcase-img/ui-slot-08-slide-02.png"
     },
     {
      "index": 3,
-     "title": "Slide 03",
+     "title": "Slide 03 · Honest version breakdown",
      "src": "showcase-img/ui-slot-08-slide-03.png",
      "url": "./showcase-img/ui-slot-08-slide-03.png"
     }
@@ -259,7 +374,7 @@
    "kind": "ui",
    "slot": "UI Slot 9",
    "slotKey": "UI Slot 9",
-   "title": "UI Slot 9 · Dark mode critique (placeholder)",
+   "title": "UI Slot 9 · Micro-detail fix · How to make input fields not suck",
    "src": "showcase-img/ui-slot-09.png",
    "url": "./showcase-img/ui-slot-09.png",
    "figmaUrl": "",
@@ -267,24 +382,29 @@
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 9: screenshot + 2-line critique for @Tanzim939.",
+     "text": "How to make input fields not suck:\n\n1. Keep a visible label\n2. Use a clear focus ring\n3. Full-contrast typed text\n4. Error copy that says how to fix it\n5. Readable disabled state with a reason",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 9: side-by-side or before/after angle.",
+     "text": "Most input fields fail in the states nobody designs: focus, error and disabled.\n\nBad vs good, 5 states, side by side.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Input field checklist: label, focus ring, contrast, helpful error, honest disabled state. Save it for your next form.",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 9 (Dark mode critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+   "context": "Micro-Detail Fix (test format) · UI Slot 9.\nZoomed-in \"how to make X not suck\" component breakdown: one text input across 5 states (Default, Focus, Filled, Error, Disabled), Before vs After, plus a \"What changed\" panel with the focus-visible CSS.\nFormat inspired by the \"How to make scrollbars not suck\" hook.\nSingle image, 1440×900, exported at 4x (5760×3600)."
   },
   {
    "id": "showcase-img/ui-slot-10.png",
    "date": "2026-12-24",
-   "kind": "icon-preview",
+   "kind": "ui",
    "slot": "UI Slot 10",
    "slotKey": "UI Slot 10",
-   "title": "UI Slot 10 · Checkout flow critique (placeholder)",
+   "title": "UI Slot 10 · Era comparison · Settings page: 2012 vs 2026",
    "src": "showcase-img/ui-slot-10.png",
    "url": "./showcase-img/ui-slot-10.png",
    "figmaUrl": "",
@@ -292,16 +412,21 @@
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Placeholder caption for UI Slot 10: screenshot + 2-line critique for @Tanzim939.",
+     "text": "Settings page: 2012 vs 2026.\n\n2012: glossy gradients, bevels, blue headers, radio buttons.\n2026: flat surfaces, whitespace, toggles, clear hierarchy.\n\nWhich one was easier to use?",
      "score": 8
     },
     {
      "label": "Variant 1",
-     "text": "Placeholder variant for UI Slot 10: side-by-side or before/after angle.",
+     "text": "2012 UI tried to look like physical buttons. 2026 UI tries to disappear.\n\nSame settings page, fourteen years apart.",
      "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "2012 or 2026: which settings page would you rather use? Reply with one.",
+     "score": 7
     }
    ],
-   "context": "Placeholder for UI Slot 10 (Checkout flow critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+   "context": "Era Comparison (test format) · UI Slot 10.\nThen / now comparison of the same CloudNotes settings page: a 2012-style glossy, gradient, beveled web UI vs a 2026-style flat, spacious account settings UI. Built to spark replies (\"Which era's settings page was easier to use?\").\nSingle image, 1440×900, exported at 4x (5760×3600)."
   }
  ]
 }

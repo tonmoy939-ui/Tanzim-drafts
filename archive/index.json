@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "note": "Tanzim Drafts permanent archive index. Each date lists which tabs have content saved in archive/days/<date>.json. Days are append-only: adding a new day never removes or overwrites another day. Remove a day or item only when Tanzim asks.",
+ "days": {
+  "2026-12-24": {
+   "posts": true,
+   "ui": true,
+   "replies": true
+  }
+ }
+}
