@@ -1,0 +1,72 @@
+/* 3-day board tabs. Lives inside .hg-app so it inherits theme tokens. */
+.hg-day-tabs{
+  display:flex;
+  align-items:center;
+  gap:4px;
+  flex-wrap:nowrap;
+  max-width:100%;
+  width:max-content;
+  box-sizing:border-box;
+  margin:0 0 18px;
+  padding:4px;
+  border-radius:14px;
+  background:var(--g-glass, rgba(255,255,255,.075));
+  border:1px solid var(--g-edge-soft, rgba(255,255,255,.11));
+  box-shadow:inset 0 1px var(--g-edge, rgba(255,255,255,.14));
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+.hg-day-tabs::-webkit-scrollbar{display:none}
+.hg-day-tab{
+  appearance:none;
+  -webkit-appearance:none;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:32px;
+  padding:0 13px;
+  border:0;
+  border-radius:10px;
+  background:transparent;
+  color:var(--g-label2, var(--label2, #8e98aa));
+  font:600 13px/1.2 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  letter-spacing:.01em;
+  white-space:nowrap;
+  cursor:pointer;
+  flex:0 0 auto;
+}
+.hg-day-tab:hover{
+  color:var(--g-label, var(--label, #f0f2f6));
+  background:var(--g-glass-h, rgba(255,255,255,.11));
+}
+.hg-day-tab:focus-visible{
+  outline:2px solid var(--focus, #22D3EE);
+  outline-offset:2px;
+}
+.hg-day-tab[aria-current="page"]{
+  color:var(--g-label, var(--label, #f0f2f6));
+  background:var(--g-chip, rgba(255,255,255,.1));
+  box-shadow:inset 0 0 0 1px var(--g-edge-soft, rgba(255,255,255,.11));
+}
+.hg-app.hg-light .hg-day-tabs,
+.hg-app.hg-metal .hg-day-tabs{
+  background:color-mix(in srgb, #fff 70%, transparent);
+  border-color:var(--line, #e3e4e7);
+  box-shadow:0 1px 2px #2021240a;
+}
+.hg-app.hg-light .hg-day-tab,
+.hg-app.hg-metal .hg-day-tab{color:var(--muted, #5d6878)}
+.hg-app.hg-light .hg-day-tab:hover,
+.hg-app.hg-metal .hg-day-tab:hover{color:var(--ink, #0f141b);background:#0000000a}
+.hg-app.hg-light .hg-day-tab[aria-current="page"],
+.hg-app.hg-metal .hg-day-tab[aria-current="page"]{
+  color:var(--ink, #0f141b);
+  background:#fff;
+  box-shadow:0 1px 3px #0f172a14, inset 0 0 0 1px var(--line, #e3e4e7);
+}
+@media(max-width:430px){
+  .hg-day-tabs{margin-bottom:14px;padding:3px;border-radius:12px}
+  .hg-day-tab{min-height:30px;padding:0 11px;font-size:12.5px}
+}

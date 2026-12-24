@@ -1,0 +1,297 @@
+{
+ "version": 1,
+ "updated": "2026-12-24T15:00:00.000Z",
+ "note": "Tanzim Drafts · UI tab library. 10 UI slots (placeholders).",
+ "items": [
+  {
+   "id": "showcase-img/ui-slot-01.png",
+   "date": "2026-12-24",
+   "kind": "ui",
+   "slot": "UI Slot 1",
+   "slotKey": "UI Slot 1",
+   "title": "UI Slot 1 · AI tool first screen critique (placeholder)",
+   "src": "showcase-img/ui-slot-01.png",
+   "url": "./showcase-img/ui-slot-01.png",
+   "figmaUrl": "",
+   "todaySlot": "1",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 1: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 1: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 1 (AI tool first screen critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+  },
+  {
+   "id": "showcase-img/ui-slot-02.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "UI Slot 2",
+   "slotKey": "UI Slot 2",
+   "title": "UI Slot 2 · Side-by-side: App A vs App B (placeholder)",
+   "src": "showcase-img/ui-slot-02.png",
+   "url": "./showcase-img/ui-slot-02.png",
+   "figmaUrl": "",
+   "todaySlot": "2",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 2: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 2: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 2 (Side-by-side: App A vs App B). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+  },
+  {
+   "id": "showcase-img/ui-slot-03.png",
+   "date": "2026-12-24",
+   "kind": "ui",
+   "slot": "UI Slot 3",
+   "slotKey": "UI Slot 3",
+   "title": "UI Slot 3 · Settings page critique (placeholder)",
+   "src": "showcase-img/ui-slot-03.png",
+   "url": "./showcase-img/ui-slot-03.png",
+   "figmaUrl": "",
+   "todaySlot": "3",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 3: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 3: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 3 (Settings page critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+  },
+  {
+   "id": "showcase-img/ui-slot-04-set",
+   "date": "2026-12-24",
+   "kind": "slide-set",
+   "slot": "UI Slot 4",
+   "slotKey": "UI Slot 4",
+   "title": "UI Slot 4 · Before / after redesign set (placeholder)",
+   "src": "showcase-img/ui-slot-04-slide-01.png",
+   "url": "./showcase-img/ui-slot-04-slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "4",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 4: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 4: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 4 (Before / after redesign set). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix.",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before",
+     "src": "showcase-img/ui-slot-04-slide-01.png",
+     "url": "./showcase-img/ui-slot-04-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After",
+     "src": "showcase-img/ui-slot-04-slide-02.png",
+     "url": "./showcase-img/ui-slot-04-slide-02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03 · What changed",
+     "src": "showcase-img/ui-slot-04-slide-03.png",
+     "url": "./showcase-img/ui-slot-04-slide-03.png"
+    }
+   ]
+  },
+  {
+   "id": "showcase-img/ui-slot-05.png",
+   "date": "2026-12-24",
+   "kind": "ui",
+   "slot": "UI Slot 5",
+   "slotKey": "UI Slot 5",
+   "title": "UI Slot 5 · Landing page hero critique (placeholder)",
+   "src": "showcase-img/ui-slot-05.png",
+   "url": "./showcase-img/ui-slot-05.png",
+   "figmaUrl": "",
+   "todaySlot": "5",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 5: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 5: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 5 (Landing page hero critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+  },
+  {
+   "id": "showcase-img/ui-slot-06.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "UI Slot 6",
+   "slotKey": "UI Slot 6",
+   "title": "UI Slot 6 · Mobile nav critique (placeholder)",
+   "src": "showcase-img/ui-slot-06.png",
+   "url": "./showcase-img/ui-slot-06.png",
+   "figmaUrl": "",
+   "todaySlot": "6",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 6: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 6: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 6 (Mobile nav critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+  },
+  {
+   "id": "showcase-img/ui-slot-07.png",
+   "date": "2026-12-24",
+   "kind": "ui",
+   "slot": "UI Slot 7",
+   "slotKey": "UI Slot 7",
+   "title": "UI Slot 7 · Pricing page critique (placeholder)",
+   "src": "showcase-img/ui-slot-07.png",
+   "url": "./showcase-img/ui-slot-07.png",
+   "figmaUrl": "",
+   "todaySlot": "7",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 7: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 7: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 7 (Pricing page critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+  },
+  {
+   "id": "showcase-img/ui-slot-08-set",
+   "date": "2026-12-24",
+   "kind": "slide-set",
+   "slot": "UI Slot 8",
+   "slotKey": "UI Slot 8",
+   "title": "UI Slot 8 · Onboarding flow set (placeholder)",
+   "src": "showcase-img/ui-slot-08-slide-01.png",
+   "url": "./showcase-img/ui-slot-08-slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "8",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 8: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 8: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 8 (Onboarding flow set). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix.",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/ui-slot-08-slide-01.png",
+     "url": "./showcase-img/ui-slot-08-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/ui-slot-08-slide-02.png",
+     "url": "./showcase-img/ui-slot-08-slide-02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/ui-slot-08-slide-03.png",
+     "url": "./showcase-img/ui-slot-08-slide-03.png"
+    }
+   ]
+  },
+  {
+   "id": "showcase-img/ui-slot-09.png",
+   "date": "2026-12-24",
+   "kind": "ui",
+   "slot": "UI Slot 9",
+   "slotKey": "UI Slot 9",
+   "title": "UI Slot 9 · Dark mode critique (placeholder)",
+   "src": "showcase-img/ui-slot-09.png",
+   "url": "./showcase-img/ui-slot-09.png",
+   "figmaUrl": "",
+   "todaySlot": "9",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 9: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 9: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 9 (Dark mode critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+  },
+  {
+   "id": "showcase-img/ui-slot-10.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "UI Slot 10",
+   "slotKey": "UI Slot 10",
+   "title": "UI Slot 10 · Checkout flow critique (placeholder)",
+   "src": "showcase-img/ui-slot-10.png",
+   "url": "./showcase-img/ui-slot-10.png",
+   "figmaUrl": "",
+   "todaySlot": "10",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Placeholder caption for UI Slot 10: screenshot + 2-line critique for @Tanzim939.",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Placeholder variant for UI Slot 10: side-by-side or before/after angle.",
+     "score": 8
+    }
+   ],
+   "context": "Placeholder for UI Slot 10 (Checkout flow critique). Replace this image with the real screenshot or visual for @Tanzim939. Critique format: what works, what doesn't, one fix."
+  }
+ ]
+}
