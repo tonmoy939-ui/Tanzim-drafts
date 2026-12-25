@@ -144,5 +144,30 @@
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded", restore);
   else restore();
 })();</script>
+<style id="td-canvas-link-css">
+#td-canvas-link{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 14px 0 12px;border-radius:999px;border:1px solid color-mix(in srgb,#0d99ff 55%,transparent);background:color-mix(in srgb,#0d99ff 14%,transparent);color:inherit;text-decoration:none;font:650 13px/1.2 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;white-space:nowrap;transition:background .15s,border-color .15s}
+#td-canvas-link:hover{background:color-mix(in srgb,#0d99ff 26%,transparent);border-color:#0d99ff}
+#td-canvas-link:focus-visible{outline:2px solid #0d99ff;outline-offset:2px}
+#td-canvas-link svg{flex:none;color:#0d99ff}
+</style>
+<script id="td-canvas-link-js">
+(function(){
+  var ICON='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg>';
+  function place(){
+    var view=document.getElementById("hg-view-previews");
+    if(!view || view.querySelector("#td-canvas-link")) return;
+    var a=document.createElement("a");
+    a.id="td-canvas-link"; a.href="canvas.html"; a.title="Open the Figma-style Canvas with every UI";
+    a.innerHTML=ICON+"<span>Canvas</span>";
+    var bar=view.querySelector(":scope > .td-arch-bar");
+    if(bar){ var count=bar.querySelector(".td-arch-count"); bar.insertBefore(a, count || null); return; }
+    var ipbar=view.querySelector(".hg-ip-bar-right") || view.querySelector(".hg-ip-bar");
+    if(ipbar) ipbar.insertBefore(a, ipbar.firstChild);
+  }
+  var queued=false;
+  new MutationObserver(function(){ if(queued) return; queued=true; requestAnimationFrame(function(){ queued=false; place(); }); }).observe(document.documentElement,{childList:true,subtree:true});
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded", place); else place();
+})();
+</script>
 </body>
 </html>
