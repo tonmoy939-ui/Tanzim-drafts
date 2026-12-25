@@ -4215,5 +4215,383 @@
     "Skills fix the generic AI default fast, though you still have to bring your own hierarchy and copy. Good rules raise the floor; taste still sets the ceiling."
    ]
   }
- ]
+ ],
+ "posts": {
+  "rows": [
+   {
+    "Post": "Concept visual · original: \"app icons redesigned to be honest\"",
+    "Slot": "1",
+    "Type": "Concept visual",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "app icons redesigned to be honest https://t.co/m1UrF0vgkn",
+    "Variant 1": "AI startup hero sections redesigned to be honest",
+    "Variant 2": "SaaS pricing pages redesigned to be honest",
+    "Variant 3": "Marketing agency websites redesigned to be honest",
+    "Variant 4": "Landing page CTA buttons redesigned to be honest"
+   },
+   {
+    "Post": "Short UI principle · original: \"Typography isn’t just style -it’s structure.\"",
+    "Slot": "2",
+    "Type": "Short opinion",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "Typography isn’t just style -it’s structure. https://t.co/uhC6JrHbCv",
+    "Variant 1": "Whitespace isn't empty space — it's where your CTA gets noticed.",
+    "Variant 2": "Copy isn't decoration — it's conversion architecture.",
+    "Variant 3": "Hierarchy isn't just aesthetics — it's how fast a visitor understands what you sell.",
+    "Variant 4": "A landing page hero isn't a billboard — it's a 5-second filter."
+   },
+   {
+    "Post": "Contrarian AI workflow confession · original: \"Claude Code is deteriorating my brain\"",
+    "Slot": "3",
+    "Type": "Contrarian take",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "I'm 22 years old and Claude Code is deteriorating my brain.\n\nEvery single day for the last 6 months I've had 6 to 8 Claude Code terminals open, waiting for a response just so I can hit 'enter' 75% of the time. And it's doing something to me.\n\nIn convos with a couple of friends, it's been a point that's been brought up pretty frequently.\n\nNone of us feel as sharp as we used to.\n\nI don't know if it's just us, or others in their 20s are feeling the same thing, but it's something I've been thinking about a lot.\n\nP.S. I know this is a problem with my reliability/usage of it, not Claude Code itself, but the effects are real nonetheless",
+    "Variant 1": "I've used AI to draft landing pages and ad copy every day for 6 months, and it's quietly dulling my taste.\n\nWhen you stop writing the first messy version from scratch, you start accepting \"good enough\" sentences you would've deleted a year ago.\n\nAnyone else noticing their creative edge getting softer?",
+    "Variant 2": "Honest take: letting AI generate your first UI mockup every single time makes you faster today and worse in 6 months.\n\nYou stop noticing why a spacing choice feels off because you never made the decision yourself.\n\nUse AI to iterate, not to skip thinking.",
+    "Variant 3": "Every marketer I talk to has 5 AI tabs open all day.\n\nWe're shipping 3x more campaigns than last year — and somehow it feels harder to write one sharp headline without prompting first.\n\nNot blaming the tools. Just realizing taste is a muscle you lose if you stop using it.",
+    "Variant 4": "Uncomfortable AI realization:\n\nGenerating 20 landing page variants in 30 seconds doesn't teach you which one converts.\n\nSpeed without taste just scales average work faster."
+   },
+   {
+    "Post": "SaaS & AI market shift · original: \"Atlassian down 75%. HubSpot down 69%. Figma down 86%.\"",
+    "Slot": "4",
+    "Type": "Market take",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "bro was right.\n\nAtlassian down 75%. HubSpot down 69%. Figma down 86%.\n\nAlmost all of them down 30–70% from their 52-week highs.\n\nAI is literally eating software alive and repricing every company in real time.\n\nSaaS is cooked fr 😭 https://t.co/Xk8QBCTJD3 https://t.co/NsOxRTLLEp",
+    "Variant 1": "AI made building a SaaS feature 10x cheaper.\n\nWhich means features aren't a moat anymore.\n\nThe only three moats left for small products:\n- sharp positioning\n- UI that feels effortless\n- distribution you own",
+    "Variant 2": "Everyone says \"AI is killing SaaS.\"\n\nNo — AI is killing bloated, ugly SaaS that survived because rebuilding it used to take 2 years.\n\nNow a 1-person team with good design taste and distribution can take their lunch.",
+    "Variant 3": "Software is getting repriced in real time because code got cheap.\n\nNotice what didn't get cheap:\n- earning attention\n- writing copy people trust\n- designing a product people actually enjoy opening",
+    "Variant 4": "When anyone can ship a clone of your product over a weekend:\n\nYour marketing and your UX ARE the product."
+   },
+   {
+    "Post": "Visual warning · original: \"This is exactly why blind vibe coding is dangerous. 💀\"",
+    "Slot": "5",
+    "Type": "Visual warning",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "This is exactly why blind vibe coding is dangerous. 💀 https://t.co/a1DuKT7Aao",
+    "Variant 1": "This is exactly why blind vibe-designing a landing page kills conversions. 💀",
+    "Variant 2": "This is what happens when you prompt an AI for a SaaS homepage and publish the first output without editing the copy. 💀",
+    "Variant 3": "Every \"built my site in 4 minutes with AI\" launch has the exact same 3 conversion leaks. 💀",
+    "Variant 4": "Prompting an AI for UI is easy. Spotting the 4 UX mistakes that quietly wreck trust is the actual job."
+   },
+   {
+    "Post": "UI grid comparison · original @Cartidise: \"Liquid Glass nav bar implementation by third-party apps\"",
+    "Slot": "6",
+    "Type": "Comparison",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "Liquid Glass nav bar implementation by third-party apps: Twitter, WhatsApp, Telegram, Threads, YouTube, Instagram, Reddit, Facebook\n\nit’s crazy how every Meta app has a different implementation ⚰️\n\nand Facebook doesn’t even have Liquid Glass, just a floating a nav bar https://t.co/gS4f6TP3bp",
+    "Variant 1": "Hero sections of 6 top AI tools side by side.\n\nIt's wild how 4 of them have the exact same dark gradient, glowing purple button, and \"Supercharge your workflow\" headline.\n\nOnly 2 actually show what the product does.",
+    "Variant 2": "Pricing pages of 6 popular SaaS tools compared.\n\nHalf of them hide the real price behind \"Contact Sales\" or 14 checkmarks nobody reads.\n\nThe cleanest one wins the click in 3 seconds.",
+    "Variant 3": "Mobile nav bars across 6 major apps right now.\n\nSame OS, same guidelines — completely different spacing, icon weights, and tap targets.\n\nDesign consistency is harder than people think.",
+    "Variant 4": "Signup flows of 6 AI apps tested back-to-back.\n\nThe best one lets you try the product in 1 click.\nThe worst asks 7 onboarding questions before showing a single screen."
+   },
+   {
+    "Post": "Direct UI critique · original @Cartidise: \"YouTube changes its UI for iOS and Android\"",
+    "Slot": "7",
+    "Type": "UI critique",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "YouTube changes its UI for iOS and Android \n\nAnd once again, it looks absolutely disgusting on Android https://t.co/g2xvpCWv5I",
+    "Variant 1": "Desktop landing page vs mobile landing page for most AI startups.\n\nDesktop looks like a $50k agency built it.\nMobile looks like nobody checked it before launch.",
+    "Variant 2": "Most SaaS redesigns make the UI look \"cleaner\" while making the product harder to use.\n\nHiding labels behind mystery icons isn't minimalism — it's friction.",
+    "Variant 3": "Why do so many startups spend 3 weeks polishing their desktop hero section and 0 minutes fixing the mobile CTA fold?\n\nOver half your traffic from X is on a phone.",
+    "Variant 4": "Before vs after of a \"modern\" UI refresh:\n\nLost: clear contrast, obvious buttons, scannable hierarchy.\nGained: blur effects and extra clicks."
+   },
+   {
+    "Post": "Small-account resource list · original @MaybeFlorent: \"8 hidden gems for building better websites 📌\"",
+    "Slot": "8",
+    "Type": "Saveable list",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "8 hidden gems for building better websites 📌\n\n1. https://t.co/nPbRg1rQnS → 58 sections\n2. https://t.co/0wNKtF9sGV → AI video kits\n3. https://t.co/WjLS0rhuyD → 192+ site references\n4. https://t.co/QraboZm4Yp → beautiful UI animations\n6. https://t.co/BufVoXuev3 → landing page inspiration\n7. https://t.co/uDelolTEI2 → insanely good web design\n8. https://t.co/HwaGht7dfJ → real-world UI design patterns\n\nBookmark this. You'll thank yourself later.",
+    "Variant 1": "7 underrated resources I use to design & ship higher-converting landing pages 📌\n\n1. Mobbin → real onboarding & paywall flows\n2. Land-book → clean hero section inspiration\n3. Realtime Colors → test palettes on a live layout\n4. Fontshare → free studio-grade typography\n5. Shots.so → instant product mockups\n6. PageSpeed → catch mobile layout shifts\n7. Hemingway → cut bloated marketing copy\n\nBookmark this before your next launch.",
+    "Variant 2": "6 free tools that fix 80% of ugly landing pages 📌\n\n1. Realtime Colors → contrast & palette check\n2. Fontshare → clean font pairings\n3. Mobbin → proven UI patterns\n4. Shots.so → crisp product frames\n5. TinyPNG → fast hero images\n6. Squoosh → zero-bloat web assets\n\nSave this for your next redesign.",
+    "Variant 3": "My 5-minute landing page audit stack 📌\n\n- Hero clarity: 5-second test\n- Typography: Fontshare\n- Color contrast: Realtime Colors\n- UI references: Mobbin\n- Copy trim: Hemingway\n\nSimple tools beat complicated frameworks every time.",
+    "Variant 4": "Stop starting every website from a blank Figma canvas.\n\nKeep these 5 tabs pinned instead:\n1. Mobbin (flows)\n2. Godly (visual direction)\n3. Realtime Colors (palettes)\n4. Fontshare (type)\n5. Shots.so (mockups)\n\nBookmark for your next client or launch."
+   },
+   {
+    "Post": "Outside-niche prompt hook · original @FrankyVerse: \"CHATGPT IS A CHEAT CODE FOR ADHD PRODUCTIVITY\"",
+    "Slot": "9",
+    "Type": "Outside-niche format",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "CHATGPT IS A CHEAT CODE FOR ADHD PRODUCTIVITY\n\nMost people don’t realize how powerful AI is for managing ADHD.\n\nIf you’re constantly distracted, stuck in loops, or can’t get started - these 6 prompts will flip the switch: 1/8",
+    "Variant 1": "AI IS A CHEAT CODE FOR LANDING PAGE TEARDOWNS\n\nMost founders don't realize how much conversion data is hiding in plain sight on their homepage.\n\nIf your traffic isn't signing up, your bounce rate is high, or your hero feels vague — these 5 audit prompts will flip the switch: 1/6",
+    "Variant 2": "CLAUDE IS A CHEAT CODE FOR MARKETING POSITIONING\n\nMost people only use AI to write generic tweets.\n\nIf your offer sounds like every competitor, your headlines feel flat, or visitors don't \"get it\" in 5 seconds — run these 5 prompts: 1/6",
+    "Variant 3": "AI IS A CHEAT CODE FOR UI/UX CRITIQUE\n\nMost designers ask AI to \"make it look nicer\" and get slop back.\n\nIf your spacing feels off, your hierarchy is noisy, or your CTA gets ignored — paste your screenshot with these 5 prompts: 1/6",
+    "Variant 4": "Most people use AI to write MORE marketing copy.\n\nThe real cheat code is using it to CUT 50% of your page and sharpen the remaining half.\n\nHere are the 4 teardown prompts I run before every launch: 👇"
+   },
+   {
+    "Post": "X Article / mini-guide teaser · original @0xMovez: \"Robotics is the best-paid skill...\"",
+    "Slot": "10",
+    "Type": "Article teaser",
+    "Status": "Drafted",
+    "Feedback": null,
+    "Draft 1": "Robotics is the best-paid skill almost nobody is learning right now, and 99% of people quit before anything moves.\n\n• 11 free University courses\n• 20+ robotics GitHub repos\n• 100+ engineering resources\n\nall in my 6-month course below - from 0 to 100% ↓ https://t.co/8BSJ6VkMFk",
+    "Variant 1": "Conversion-focused UI design + AI workflows is one of the highest-leverage skills right now, and 99% of people still just prompt generic templates.\n\n• 5 landing page teardowns\n• My exact hero + CTA checklist\n• 10 AI prompts for sharper copy & layout\n\nAll in my full breakdown below — bookmark for your next launch ↓",
+    "Variant 2": "Positioning + landing page design is the highest-ROI skill for solo founders in 2026, yet most spend 90% of their time on features.\n\n• Before/after hero rewrites\n• 7-point above-the-fold checklist\n• The exact AI critique workflow I use\n\nFull guide in the article below ↓",
+    "Variant 3": "Most people use AI tools to move faster in the wrong direction.\n\nI put my entire marketing + UI design workflow into one free guide:\n\n• Research & positioning prompts\n• Wireframe-to-hero checklist\n• Pre-launch conversion audit\n\nRead the full breakdown below ↓",
+    "Variant 4": "I broke down how small accounts and solo builders turn a rough idea into a high-converting landing page in one weekend:\n\n• 3 proven hero formulas\n• 5 free design & copy tools\n• The exact 15-minute AI audit\n\nFull X Article below ↓"
+   }
+  ],
+  "ratings": {
+   "1-D": {
+    "score": 10,
+    "why": "Original viral post by @manu_zurcher (3,323,098 impressions · 723× followers), shown verbatim as the reference. V1-V4 adapt the exact 6-word visual concept for @Tanzim939."
+   },
+   "1-V1": {
+    "score": 9.4,
+    "why": "Direct hit for @Tanzim939's audience (AI tools + UI/UX + marketing). Pair with a 2x2 grid of parody 'honest' AI hero sections (e.g., 'Wrapper around an API' instead of 'AI-Powered Synergy')."
+   },
+   "1-V2": {
+    "score": 9.1,
+    "why": "SaaS pricing pages are universally relatable and trigger huge quote-tweets from founders and designers."
+   },
+   "1-V3": {
+    "score": 8.6,
+    "why": "Strong marketing-Twitter angle; slightly narrower than AI startups or SaaS pricing."
+   },
+   "1-V4": {
+    "score": 8.4,
+    "why": "Punchy and easy to illustrate with 4 funny button redesigns, though slightly smaller scope than full hero sections."
+   },
+   "2-D": {
+    "score": 10,
+    "why": "Original viral post by @UxDamini_ (2,561,552 impressions · 1,903 bookmarks), shown verbatim as the reference. V1-V4 adapt the crisp 1-line design-truth format."
+   },
+   "2-V1": {
+    "score": 9.3,
+    "why": "Bridges UI/UX and marketing conversion in 11 words. Works brilliantly with a side-by-side cluttered vs breathing-room hero visual."
+   },
+   "2-V2": {
+    "score": 9.1,
+    "why": "Sharp, quotable marketing truth that fits @Tanzim939's positioning cleanly."
+   },
+   "2-V3": {
+    "score": 8.7,
+    "why": "Clear and practical, though slightly longer than the punchy 7-word rhythm of the original."
+   },
+   "2-V4": {
+    "score": 8.8,
+    "why": "Memorable framing ('5-second filter') that pairs naturally with a visual hero teardown."
+   },
+   "3-D": {
+    "score": 10,
+    "why": "Original viral post by @astnkennedy (2,020,497 impressions · 1,232 replies · 1,139× followers), shown verbatim as the reference. V1-V4 adapt the honest, reply-magnet confession format."
+   },
+   "3-V1": {
+    "score": 9.4,
+    "why": "Authentic, non-preachy, and hits a nerve every marketer and designer using AI daily is quietly feeling. Built to drive high-quality replies."
+   },
+   "3-V2": {
+    "score": 9,
+    "why": "Strong UI/UX craft take with a crisp closing line ('Use AI to iterate, not to skip thinking')."
+   },
+   "3-V3": {
+    "score": 8.9,
+    "why": "Conversational and relatable; 'taste is a muscle' is a very repostable closing thought."
+   },
+   "3-V4": {
+    "score": 8.7,
+    "why": "Punchy short-form version for fast scrolling, though less conversational than V1."
+   },
+   "4-D": {
+    "score": 10,
+    "why": "Original viral post by @shiri_shh (2,005,234 impressions · 3,856 bookmarks), shown verbatim as the reference. V1-V4 adapt the SaaS/AI repricing angle to marketing + design."
+   },
+   "4-V1": {
+    "score": 9.3,
+    "why": "Clean 3-bullet thesis that connects macro AI news directly to @Tanzim939's three pillars (positioning, UI, distribution)."
+   },
+   "4-V2": {
+    "score": 9,
+    "why": "Strong contrarian reframe ('No — AI is killing bloated, ugly SaaS') that sparks debate in replies."
+   },
+   "4-V3": {
+    "score": 8.8,
+    "why": "Smart contrast between what got cheap (code) and what stayed scarce (attention, trust, UX)."
+   },
+   "4-V4": {
+    "score": 8.6,
+    "why": "Ultra-concise 2-liner — great as a standalone punch or quote-tweet."
+   },
+   "5-D": {
+    "score": 10,
+    "why": "Original viral post by @fromcodetocloud (2,671,416 impressions · 14,755 bookmarks), shown verbatim as the reference. V1-V4 adapt the short visual-warning hook."
+   },
+   "5-V1": {
+    "score": 9.3,
+    "why": "Closest structural match to the original's 10-word curiosity hook. Pair with an annotated screenshot of a broken AI-generated landing page."
+   },
+   "5-V2": {
+    "score": 8.9,
+    "why": "Very relatable for founders and marketers; invites people to look closely at the attached image."
+   },
+   "5-V3": {
+    "score": 8.8,
+    "why": "High bookmark potential when paired with a single clean graphic showing the 3 leaks."
+   },
+   "5-V4": {
+    "score": 8.5,
+    "why": "Solid positioning statement, though slightly less curiosity-gap punch than V1."
+   },
+   "6-D": {
+    "score": 10,
+    "why": "Original viral post by @Cartidise (214,237 impressions · 967 bookmarks · Dec 23, 2026), shown verbatim as the reference. V1-V4 adapt the multi-app UI grid + dry critic punchline."
+   },
+   "6-V1": {
+    "score": 9.5,
+    "why": "Dead-on @Cartidise energy translated to AI marketing + UI/UX. A 6-panel hero screenshot grid will get instant bookmarks and replies."
+   },
+   "6-V2": {
+    "score": 9.2,
+    "why": "Pricing page comparisons always perform well with founders, marketers, and product designers."
+   },
+   "6-V3": {
+    "score": 8.7,
+    "why": "Pure UI/UX craft observation; strong for design-Twitter."
+   },
+   "6-V4": {
+    "score": 9,
+    "why": "High-value UX + growth angle (onboarding friction directly ties to conversion)."
+   },
+   "7-D": {
+    "score": 10,
+    "why": "Original viral post by @Cartidise (233,115 impressions · 3,030 likes · 184 replies), shown verbatim as the reference. V1-V4 adapt the blunt, side-by-side UI critique."
+   },
+   "7-V1": {
+    "score": 9.4,
+    "why": "Sharp, funny, and immediately visual (split screenshot: slick desktop vs broken mobile fold). Huge reply bait for founders and designers."
+   },
+   "7-V2": {
+    "score": 9,
+    "why": "Classic UI/UX hot take ('mystery icons isn't minimalism — it's friction') that gets designers debating."
+   },
+   "7-V3": {
+    "score": 9.1,
+    "why": "Directly ties mobile UI neglect to X traffic conversion — super relevant for @Tanzim939."
+   },
+   "7-V4": {
+    "score": 8.7,
+    "why": "Clean 'Lost / Gained' contrast format; easy to pair with any recent SaaS redesign."
+   },
+   "8-D": {
+    "score": 10,
+    "why": "Original breakout post by small account @MaybeFlorent (2,582 followers · 12,131 impressions · 342 bookmarks > 305 likes), shown verbatim as the reference. V1-V4 adapt the high-bookmark resource stack."
+   },
+   "8-V1": {
+    "score": 9.5,
+    "why": "Zero fluff, real tools marketers and UI designers actually use, and built for a 1:1+ bookmark-to-like ratio."
+   },
+   "8-V2": {
+    "score": 9.1,
+    "why": "Tighter 6-item list focused purely on fixing landing page visuals fast."
+   },
+   "8-V3": {
+    "score": 8.8,
+    "why": "Workflow framing ('5-minute audit stack') feels personal and authoritative."
+   },
+   "8-V4": {
+    "score": 9,
+    "why": "Strong hook ('Stop starting from a blank Figma canvas') with a crisp 5-tab takeaway."
+   },
+   "9-D": {
+    "score": 10,
+    "why": "Original outside-niche breakout post by small account @FrankyVerse (2,925 followers · 34,319 impressions · 737 bookmarks — ~2× likes!), shown verbatim as the reference. V1-V4 transplant the exact hook mechanics into marketing + UI/UX."
+   },
+   "9-V1": {
+    "score": 9.3,
+    "why": "Transplants the exact ALL-CAPS claim + 'Most X don't realize...' + 3 pain points + 'these 5 prompts will flip the switch' engine into landing-page CRO."
+   },
+   "9-V2": {
+    "score": 9.1,
+    "why": "Strong marketing positioning angle; very high save rate if followed by 5 concrete prompts in replies."
+   },
+   "9-V3": {
+    "score": 9,
+    "why": "Great UI/UX + AI angle — specifically calls out the common mistake ('make it look nicer') before offering the fix."
+   },
+   "9-V4": {
+    "score": 8.8,
+    "why": "Cleaner, less shouty tone if Tanzim prefers skipping ALL-CAPS while keeping the 'cheat code' hook."
+   },
+   "10-D": {
+    "score": 10,
+    "why": "Original viral guide teaser by @0xMovez (1,658,371 impressions · 9,396 bookmarks), shown verbatim as the reference. V1-V4 adapt the bold claim + 3-bullet deliverable + arrow-down X Article teaser."
+   },
+   "10-V1": {
+    "score": 9.4,
+    "why": "Directly positions @Tanzim939 at the intersection of UI design, conversion, and AI workflows with 3 concrete deliverables worth bookmarking."
+   },
+   "10-V2": {
+    "score": 9.2,
+    "why": "Strong founder-focused positioning hook ('90% of their time on features') with tangible teardowns."
+   },
+   "10-V3": {
+    "score": 8.9,
+    "why": "Clean, credible personal-workflow framing for a flagship X Article."
+   },
+   "10-V4": {
+    "score": 9.1,
+    "why": "Outcome-driven ('rough idea to high-converting landing page in one weekend') — great for small-account growth."
+   }
+  },
+  "context": {
+   "1": {
+    "text": "Original post on X: https://x.com/manu_zurcher/status/2134568451414909347\n\nAuthor: @manu_zurcher (Manu Zürcher) · 4,597 followers · UI/UX Design · Dec 20, 2026\nSwipe file: #29\nMetrics: 3,323,098 impressions · 40,717 likes · 1,410 reposts · 266 replies · 7,961 bookmarks · viral multiplier 723× followers\n\nWhy it worked: Six words + a clever visual concept everyone immediately gets. Zero explanation needed — the image delivers the punchline and earns massive quote-tweets and saves.\n\nThis slot: Draft card is the exact original post text. V1-V4 adapt the 'redesigned to be honest' concept for @Tanzim939 (AI startup heroes, SaaS pricing pages, agency sites, CTAs). Visual: a clean 2×2 grid of parody UI cards with brutally honest copy.",
+    "xUrl": "https://x.com/manu_zurcher/status/2134568451414909347",
+    "xBy": "manu_zurcher"
+   },
+   "2": {
+    "text": "Original post on X: https://x.com/UxDamini_/status/1941071714152304760\n\nAuthor: @UxDamini_ (Damini Maurya) · 6,841 followers · UI/UX Design · Jul 4, 2025\nSwipe file: #41\nMetrics: 2,561,552 impressions · 1,677 likes · 166 reposts · 23 replies · 1,903 bookmarks · viral multiplier 374× followers\n\nWhy it worked: A 7-word 'X isn't Y — it's Z' principle paired with a single visual proof. Notice bookmarks (1,903) beat likes (1,677) — classic saveable design-craft post.\n\nThis slot: Draft card is the exact original post text. V1-V4 adapt the formula for @Tanzim939 (whitespace/CTA, copy/conversion, hierarchy, hero filter). Visual: one crisp before/after layout diagram.",
+    "xUrl": "https://x.com/UxDamini_/status/1941071714152304760",
+    "xBy": "UxDamini_"
+   },
+   "3": {
+    "text": "Original post on X: https://x.com/astnkennedy/status/2049942673608352236\n\nAuthor: @astnkennedy (Austin Kennedy) · 1,774 followers · AI Coding & DevTools · Apr 30, 2026\nSwipe file: #49\nMetrics: 2,020,497 impressions · 9,190 likes · 367 reposts · 1,232 replies · 2,589 bookmarks · viral multiplier 1,139× followers\n\nWhy it worked: Vulnerable, non-clickbait confession about daily AI reliance. Because it's honest and doesn't blame the tool, 1,232 people jumped into the replies to share their own experience — huge small-account reach driver.\n\nThis slot: Draft card is the exact original post text. V1-V4 adapt the honest AI-dependency reflection for @Tanzim939 (marketing copy, UI taste, creative edge). Text-only works best here.",
+    "xUrl": "https://x.com/astnkennedy/status/2049942673608352236",
+    "xBy": "astnkennedy"
+   },
+   "4": {
+    "text": "Original post on X: https://x.com/shiri_shh/status/2042601476699361432\n\nAuthor: @shiri_shh (shirish) · 48,350 followers · Indie / SaaS · Apr 10, 2026\nSwipe file: #50\nMetrics: 2,005,234 impressions · 8,006 likes · 961 reposts · 420 replies · 3,856 bookmarks · viral multiplier 41× followers\n\nWhy it worked: Tight, data-backed market observation with short lines and a bold thesis about AI repricing software.\n\nThis slot: Draft card is the exact original post text. V1-V4 pivot the 'AI makes code cheap' shift into @Tanzim939's core thesis: positioning, UI taste, and distribution are the new moats.",
+    "xUrl": "https://x.com/shiri_shh/status/2042601476699361432",
+    "xBy": "shiri_shh"
+   },
+   "5": {
+    "text": "Original post on X: https://x.com/fromcodetocloud/status/2123062312617804096\n\nAuthor: @fromcodetocloud (Mashood K) · 14,413 followers · AI Coding & DevTools · Nov 18, 2026\nSwipe file: #46\nMetrics: 2,671,416 impressions · 13,121 likes · 680 reposts · 508 replies · 14,755 bookmarks · viral multiplier 185× followers\n\nWhy it worked: A 9-word warning + skull emoji that forces you to stop and inspect the attached visual. Over 14.7k bookmarks (more bookmarks than likes).\n\nThis slot: Draft card is the exact original post text. V1-V4 adapt the 'blind vibe-X is dangerous' hook to AI-generated landing pages and conversion leaks. Visual: annotated screenshot highlighting 3-4 classic AI landing-page mistakes.",
+    "xUrl": "https://x.com/fromcodetocloud/status/2123062312617804096",
+    "xBy": "fromcodetocloud"
+   },
+   "6": {
+    "text": "Original post on X: https://x.com/Cartidise/status/2135747755486425287\n\nAuthor: @Cartidise (Noah Cat) · 26,897 followers · Tech & UI Critique · Dec 23, 2026\nStyle slot: @Cartidise benchmark #1\nMetrics: 214,237 impressions · 2,913 likes · 150 reposts · 85 replies · 967 bookmarks · viral multiplier 8× followers\n\nWhy it worked: A single comparison grid of the same UI element across major apps + a dry, specific design-critic observation. People zoom in, compare every panel, and argue in the replies.\n\nThis slot: Draft card is the exact original post text. V1-V4 apply the exact @Cartidise grid-comparison format to AI hero sections, SaaS pricing pages, mobile nav bars, and onboarding flows.",
+    "xUrl": "https://x.com/Cartidise/status/2135747755486425287",
+    "xBy": "Cartidise"
+   },
+   "7": {
+    "text": "Original post on X: https://x.com/Cartidise/status/2125476037350105544\n\nAuthor: @Cartidise (Noah Cat) · 26,897 followers · Tech & UI Critique · Nov 25, 2026\nStyle slot: @Cartidise benchmark #2\nMetrics: 233,115 impressions · 3,030 likes · 72 reposts · 184 replies · 241 bookmarks · viral multiplier 8.7× followers\n\nWhy it worked: Two short lines, zero hedging, clear side-by-side visual. Strong point of view triggers instant agree/disagree replies.\n\nThis slot: Draft card is the exact original post text. V1-V4 translate that direct UI-critic tone to desktop-vs-mobile landing pages, 'modern' UI refreshes, and mobile CTA folds.",
+    "xUrl": "https://x.com/Cartidise/status/2125476037350105544",
+    "xBy": "Cartidise"
+   },
+   "8": {
+    "text": "Original post on X: https://x.com/MaybeFlorent/status/2117644473567981581\n\nAuthor: @MaybeFlorent (Florent Ademaj) · 2,582 followers · Web & UI Design · Nov 3, 2026\nSource: Small-account breakout\nMetrics: 12,131 impressions · 305 likes · 51 reposts · 8 replies · 342 bookmarks · 112% bookmark-to-like ratio\n\nWhy it worked: Proven small-account bookmark engine: tight numbered list with 'Tool → 3-word outcome' formatting and a clean bookmark CTA. High save rate signals the algorithm even from a <3k account.\n\nThis slot: Draft card is the exact original post text. V1-V4 adapt the curated resource list for @Tanzim939 (real UI/UX, typography, color, and copywriting tools).",
+    "xUrl": "https://x.com/MaybeFlorent/status/2117644473567981581",
+    "xBy": "MaybeFlorent"
+   },
+   "9": {
+    "text": "Original post on X: https://x.com/FrankyVerse/status/2134804542021853636\n\nAuthor: @FrankyVerse (Franky) · 2,925 followers · Productivity / AI · Dec 21, 2026\nSource: Outside-niche small-account breakout\nMetrics: 34,319 impressions · 384 likes · 34 reposts · 1 reply · 737 bookmarks · viral multiplier 11.7× followers · 192% bookmark-to-like ratio\n\nWhy it worked: Outside-niche (ADHD productivity) format with nearly 2× more bookmarks than likes: ALL-CAPS bold claim → 'Most people don't realize...' → 3 specific pain points → 'these N prompts will flip the switch: 1/N'.\n\nThis slot: Draft card is the exact original post text. V1-V4 transplant that exact high-save structure into landing-page teardowns, marketing positioning, and UI/UX critique prompts.",
+    "xUrl": "https://x.com/FrankyVerse/status/2134804542021853636",
+    "xBy": "FrankyVerse"
+   },
+   "10": {
+    "text": "Original post on X: https://x.com/0xMovez/status/2129225587289890865\n\nAuthor: @0xMovez (Movez) · 60,020 followers · AI & Tech · Dec 5, 2026\nSource: X Article / mini-guide teaser format\nMetrics: 1,658,371 impressions · 4,026 likes · 605 reposts · 82 replies · 9,396 bookmarks · 233% bookmark-to-like ratio\n\nWhy it worked: Bold contrarian claim ('99% of people...') + 3 concrete bulleted deliverables + clean arrow-down CTA to a longer guide/article. Over 9.3k bookmarks (more than 2× likes).\n\nThis slot: Draft card is the exact original post text. V1-V4 adapt the exact X Article / mini-guide teaser structure for @Tanzim939's marketing + UI/UX + AI workflow guides.",
+    "xUrl": "https://x.com/0xMovez/status/2129225587289890865",
+    "xBy": "0xMovez"
+   }
+  }
+ }
 }

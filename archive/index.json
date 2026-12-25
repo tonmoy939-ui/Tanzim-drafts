@@ -8,7 +8,9 @@
    "replies": true
   },
   "2026-12-25": {
-   "replies": true
+   "ui": true,
+   "replies": true,
+   "posts": true
   }
  }
 }

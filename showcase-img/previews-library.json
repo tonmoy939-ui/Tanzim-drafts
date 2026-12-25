@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-24T17:31:53.000Z",
- "note": "Tanzim Drafts · UI tab library. 10 UI slots. Slots 1–2: Figma UI demos (glassmorphism, neumorphism). Slots 3–10: 2026-12-24 test run (3–7 viral Before/After pairs, 8 one-line concept, 9 micro-detail fix, 10 era comparison).",
+ "updated": "2026-12-24T23:13:06.610Z",
+ "note": "Tanzim Drafts · UI tab library (permanent append-only archive). Includes 2026-12-24 and 2026-12-25 daily 10-slot runs.",
  "items": [
   {
    "id": "showcase-img/ui-slot-01.png",
@@ -17,7 +17,7 @@
    "captions": [
     {
      "label": "Draft 1",
-     "text": "Designed this creator growth dashboard in Figma using glassmorphism.\n\nFrosted-glass cards over a gradient with soft color orbs, KPI cards with sparklines, a 14-day impressions chart and a top posts list.",
+     "text": "Designed this creator growth dashboard using glassmorphism.\n\nFrosted-glass cards over a deep obsidian canvas with subtle cool-toned ambient light, KPI cards with sparklines, a 14-day impressions chart and a top posts list.",
      "score": 8
     },
     {
@@ -31,7 +31,7 @@
      "score": 7
     }
    ],
-   "context": "UI demo · Glassmorphism.\nCreator Growth Analytics dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: vibrant gradient backdrop with pink, cyan, amber and violet color orbs; translucent frosted-glass cards with background blur; 1px white highlight borders; clean Inter typography.\nSections: sidebar nav, 7D/30D/90D range switch, 4 KPI cards (followers, impressions, engagement rate, bookmarks) with sparklines, impressions-by-day bar chart, top posts list.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2"
+   "context": "UI demo · Glassmorphism.\nCreator Growth Analytics dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: deep obsidian-midnight architectural canvas (#090B11–#0F1420) with restrained cool-ice, indigo and teal ambient light orbs and a fine grid/noise texture (background redesigned 2026-12-25 after feedback \"I don't like the BG\"); translucent frosted-glass cards with background blur; 1px white highlight borders; clean Inter typography.\nSections: sidebar nav, 7D/30D/90D range switch, 4 KPI cards (followers, impressions, engagement rate, bookmarks) with sparklines, impressions-by-day bar chart, top posts list.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2"
   },
   {
    "id": "showcase-img/ui-slot-02.png",
@@ -427,6 +427,651 @@
     }
    ],
    "context": "Era Comparison (test format) · UI Slot 10.\nThen / now comparison of the same CloudNotes settings page: a 2012-style glossy, gradient, beveled web UI vs a 2026-style flat, spacious account settings UI. Built to spark replies (\"Which era's settings page was easier to use?\").\nSingle image, 1440×900, exported at 4x (5760×3600)."
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-01.png",
+   "date": "2026-12-25",
+   "kind": "ui",
+   "slot": "UI Slot 1",
+   "slotKey": "UI Slot 1",
+   "title": "UI Slot 1 · Liquid Glass · Studio Treasury Command Center (2026 latest style)",
+   "src": "showcase-img/2026-12-25/ui-slot-01.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-01.png",
+   "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ",
+   "todaySlot": "1",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Designed a studio treasury command center in 2026 Liquid Glass.\n\nTranslucent refractive panels over a deep twilight canvas, automated tax vaults, live virtual card controls, and an 18.6-month runway ring.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "The secret to Liquid Glass that stays readable: keep the top 1px specular highlight crisp, let ambient color come from behind the cards, and never blur the numbers.",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Latest-style finance UI study: floating glass rail + tabular numerals + automated smart vaults. Would you use a banking dashboard that looks like this?",
+     "score": 8
+    }
+   ],
+   "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-25).\nLiquid Glass Personal Finance & Studio Treasury Command Center, 1440×900, exported at 4x (5760×3600).\nStyle: deep twilight-slate backdrop with subtle cyan/teal/indigo atmospheric orbs, refractive frosted cards with 1px specular top borders, tabular Inter numerals.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG."
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-02.png",
+   "date": "2026-12-25",
+   "kind": "ui",
+   "slot": "UI Slot 2",
+   "slotKey": "UI Slot 2",
+   "title": "UI Slot 2 · Classic 2011 Skeuomorphic · Leather & Linen Studio Invoice Ledger (old style)",
+   "src": "showcase-img/2026-12-25/ui-slot-02.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-02.png",
+   "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ",
+   "todaySlot": "2",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Brought back 2011 skeuomorphism for a studio invoice ledger.\n\nStitched saddle-leather sidebar, brushed aluminum toolbar, woven linen canvas, flip-clock billable timer, and a stamped paper invoice.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Unpopular opinion: 2011 Mac apps had more soul than 90% of flat SaaS dashboards shipped today.\n\nBuilt this tactile invoice ledger to see if the craft still holds up.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Old-style UI study: leather, linen, brushed metal, and a physical flip-counter timer. Do you miss tactile software or are you glad it's gone?",
+     "score": 8
+    }
+   ],
+   "context": "Old-Style Premium UI · UI Slot 2 (2026-12-25).\nClassic 2011 Skeuomorphic Studio Invoice & Time Ledger, 1440×900, exported at 4x (5760×3600).\nStyle: stitched saddle-leather client sidebar, brushed aluminum macOS titlebar with recessed buttons, woven linen background, crisp cream paper invoice with green PAID stamp and flip-clock session timer.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG."
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-03-set",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "UI Slot 3",
+   "slotKey": "UI Slot 3",
+   "title": "UI Slot 3 · Before / After · UI that ages with brass patina (viral remake)",
+   "src": "showcase-img/2026-12-25/ui-slot-03-slide-01.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-03-slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "3",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "What if your UI aged with use?\n\nSlide 1: normal digital toggles — click #1 and click #48,000 look identical.\nSlide 2: matte ceramic switches that slowly wear down to warm brushed brass.\n\nInspired by @flornkm.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Physical tools earn patina. Software stays sterile forever.\n\nRedesigned a toggle switch across 4 stages: Day 1 → Day 90 → Year 1 → Year 5 (48,210 clicks).",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Before / after: standard flat switches vs heirloom toggles that reveal brass where your thumb lands most.",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 3 (2026-12-25).\nOriginal: \"UI, but it ages: switch\" by @flornkm, 6.01M views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2099530361873051745\nSlide 01 (Before): standard flat green toggles across 4 time periods.\nSlide 02 (After): our tactile patina remake showing matte ceramic wearing down to warm brushed brass at 48,210 clicks.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+   "viralSource": {
+    "author": "@flornkm",
+    "url": "https://x.com/flornkm/status/2099530361873051745",
+    "impressions": 6014946,
+    "followers": 13081,
+    "text": "UI, but it ages: switch"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Standard Flat Switches)",
+     "src": "showcase-img/2026-12-25/ui-slot-03-slide-01.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-03-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Tactile Patina Remake)",
+     "src": "showcase-img/2026-12-25/ui-slot-03-slide-02.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-03-slide-02.png"
+    }
+   ]
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-04-set",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "UI Slot 4",
+   "slotKey": "UI Slot 4",
+   "title": "UI Slot 4 · Before / After · What if your UI had physical mass? (viral remake)",
+   "src": "showcase-img/2026-12-25/ui-slot-04-slide-01.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-04-slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "4",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "What if your UI had physical mass?\n\nBefore: renaming a folder and wiring $142,500 look and feel identical.\nAfter: light edits float at 12g, prod deploys carry 850g, and irreversible wires sink into the canvas at 4.2kg.\n\nInspired by @flornkm.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "High-stakes buttons should feel heavy.\n\nMapped interaction weight to real consequence: 12g tap → 850g slide → 4.2kg hold-for-1.5s.",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Before / after: weightless SaaS cards vs a gravitational UI system where risk has real visual mass.",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 4 (2026-12-25).\nOriginal: \"What if your UI had physical mass?\" by @flornkm, 937K views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2025991708429979780\nSlide 01 (Before): three identical flat cards (Rename Folder, Prod Deploy, $142.5K Wire).\nSlide 02 (After): our gravitational mass remake (12g feather, 850g dense, 4.2kg anchored hold-to-authorize).\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+   "viralSource": {
+    "author": "@flornkm",
+    "url": "https://x.com/flornkm/status/2025991708429979780",
+    "impressions": 937454,
+    "followers": 13081,
+    "text": "What if your UI had physical mass?"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Weightless SaaS Cards)",
+     "src": "showcase-img/2026-12-25/ui-slot-04-slide-01.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-04-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Gravitational Mass System)",
+     "src": "showcase-img/2026-12-25/ui-slot-04-slide-02.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-04-slide-02.png"
+    }
+   ]
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-05-set",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "UI Slot 5",
+   "slotKey": "UI Slot 5",
+   "title": "UI Slot 5 · Before / After · Messaging that heals typos after sending (viral remake)",
+   "src": "showcase-img/2026-12-25/ui-slot-05-slide-01.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-05-slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "5",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "What if messages silently fixed your typos 400ms after you hit send?\n\nBefore: three awkward *correction pings.\nAfter: Quiet Fix heals obvious slips inline with a subtle dotted underline and tap-to-diff.\n\nInspired by @flornkm.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Nobody wants three notifications just because you typed 'teh' instead of 'the'.\n\nRedesigned post-send typo healing with a 3-second grace window and transparent tap-to-diff.",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Before / after: asterisk correction clutter vs calm post-send typo healing. Would you turn Quiet Fix on?",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 5 (2026-12-25).\nOriginal: \"What if iMessage fixes your typos after you sent them?\" by @flornkm, 750K views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2054586464667938880\nSlide 01 (Before): typical thread cluttered with *the and *15 mins follow-up messages.\nSlide 02 (After): our Quiet Fix remake with inline shimmer healing, tap-to-diff pill, and 3 UX rules.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+   "viralSource": {
+    "author": "@flornkm",
+    "url": "https://x.com/flornkm/status/2054586464667938880",
+    "impressions": 750502,
+    "followers": 13081,
+    "text": "What if iMessage fixes your typos after you sent them?"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Asterisk Correction Clutter)",
+     "src": "showcase-img/2026-12-25/ui-slot-05-slide-01.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-05-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Silent Post-Send Typo Healing)",
+     "src": "showcase-img/2026-12-25/ui-slot-05-slide-02.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-05-slide-02.png"
+    }
+   ]
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-06-set",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "UI Slot 6",
+   "slotKey": "UI Slot 6",
+   "title": "UI Slot 6 · Before / After · What if you could see what you copied? (viral remake)",
+   "src": "showcase-img/2026-12-25/ui-slot-06-slide-01.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-06-slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "6",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "You press ⌘C five times because your clipboard is invisible.\n\nRedesigned it as a live corner HUD: color swatches, clean URLs, auto-masked API keys, and ⌘1/⌘2/⌘3 instant paste.\n\nInspired by @flornkm.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "How is it 2026 and desktop OSes still don't show you what's sitting on your clipboard?\n\nBefore / after: blind ⌘C vs a Visible Clipboard Dock with secret shielding.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "One small OS micro-HUD that prevents pasting an old API key into a client channel.",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 6 (2026-12-25).\nOriginal: \"What if you could see what you copied?\" by @flornkm, 258K views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2061831957089321117\nSlide 01 (Before): blind ⌘C buffer and accidental secret paste.\nSlide 02 (After): our Visible Clipboard Dock HUD with live color swatch, stripped link, and auto-masked secret shield.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+   "viralSource": {
+    "author": "@flornkm",
+    "url": "https://x.com/flornkm/status/2061831957089321117",
+    "impressions": 258382,
+    "followers": 13081,
+    "text": "What if you could see what you copied?"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (The Invisible Clipboard)",
+     "src": "showcase-img/2026-12-25/ui-slot-06-slide-01.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-06-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Visible Clipboard Dock HUD)",
+     "src": "showcase-img/2026-12-25/ui-slot-06-slide-02.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-06-slide-02.png"
+    }
+   ]
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-07-set",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "UI Slot 7",
+   "slotKey": "UI Slot 7",
+   "title": "UI Slot 7 · Before / After · One-tap 'Undo Refresh' pill (viral remake)",
+   "src": "showcase-img/2026-12-25/ui-slot-07-slide-01.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-07-slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "7",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Accidental pull-to-refresh is the most annoying bug in mobile UX.\n\nBefore: the post you were reading vanishes forever.\nAfter: a 6-second frosted pill restores your exact scroll position and names the post you left.\n\nInspired by @benjitaylor.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Every feed app should freeze the previous scroll snapshot for 30 seconds on refresh.\n\nOne tap on 'Undo refresh · Return to @alex_design's post' brings it back in 1 frame.",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Before / after: lost feed scroll vs One-Tap Undo Refresh. What other quality-of-life mobile fix should be mandatory?",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 7 (2026-12-25).\nOriginal: \"We're exploring an 'Undo refresh' feature...\" by @benjitaylor, 709K views.\nhttps://x.com/benjitaylor/status/2126721158783680626\nSlide 01 (Before): accidental refresh wiping out a post mid-sentence.\nSlide 02 (After): our One-Tap Undo Refresh frosted pill with author context + 3-step implementation spec.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+   "viralSource": {
+    "author": "@benjitaylor",
+    "url": "https://x.com/benjitaylor/status/2126721158783680626",
+    "impressions": 709227,
+    "followers": 238368,
+    "text": "We’re exploring an ‘Undo refresh’ feature, which lets you easily go back to what you were just looking at in one tap."
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Accidental Pull-to-Refresh)",
+     "src": "showcase-img/2026-12-25/ui-slot-07-slide-01.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-07-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (One-Tap Undo Refresh Pill)",
+     "src": "showcase-img/2026-12-25/ui-slot-07-slide-02.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-07-slide-02.png"
+    }
+   ]
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-08-set",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "UI Slot 8",
+   "slotKey": "UI Slot 8",
+   "title": "UI Slot 8 · One-line visual concept · Loading screens, redesigned to be honest",
+   "src": "showcase-img/2026-12-25/ui-slot-08-slide-01.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-08-slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "8",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Loading screens, redesigned to be honest.\n\nSlide 1: what apps say ('Almost there…' at 99%)\nSlide 2: what the backend is actually doing\nSlide 3: how to design transparent progress UI that users actually trust.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "'Optimizing your workspace' is corporate for 'waiting on an unindexed SQL query.'\n\n3 slides: the lie, the honest version, and the real UX fix.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Named stages + elapsed time + a working Cancel button cut perceived wait time by ~35%. Stop shipping fake 99% bars.",
+     "score": 8
+    }
+   ],
+   "context": "One-Line Visual Concept · UI Slot 8 (2026-12-25).\n\"Loading screens, redesigned to be honest\" — 3-slide punchy breakout format.\nSlide 01: The polite corporate lies ('Almost there...', stuck at 99%).\nSlide 02: Honest engineering truth (slow SQL JOIN, 14.2MB fonts, cold start).\nSlide 03: Transparent Progress UI pattern (named steps, real elapsed seconds, working Cancel, background-notify toggle).\nFormat: 3-slide set, 1440×900 each, 4x (5760×3600).",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · What Apps Say (The Lie)",
+     "src": "showcase-img/2026-12-25/ui-slot-08-slide-01.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-08-slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · Honest Engineering Truth",
+     "src": "showcase-img/2026-12-25/ui-slot-08-slide-02.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-08-slide-02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03 · Transparent Progress UI (The Fix)",
+     "src": "showcase-img/2026-12-25/ui-slot-08-slide-03.png",
+     "url": "./showcase-img/2026-12-25/ui-slot-08-slide-03.png"
+    }
+   ]
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-09.png",
+   "date": "2026-12-25",
+   "kind": "ui",
+   "slot": "UI Slot 9",
+   "slotKey": "UI Slot 9",
+   "title": "UI Slot 9 · Micro-detail fix · How to make Empty States not suck",
+   "src": "showcase-img/2026-12-25/ui-slot-09.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-09.png",
+   "figmaUrl": "",
+   "todaySlot": "9",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "How to make Empty States not suck:\n\n1. Ghost preview rows so users see the layout\n2. Outcome copy instead of 'No data found'\n3. One primary CTA + a 'Load 5 sample rows' escape hatch\n4. Subtle keyboard shortcut hint",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "'No data found' is the fastest way to kill onboarding momentum.\n\nBefore vs After: 4 micro-details that turn a dead screen into activation.",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Empty state checklist: ghost preview, outcome copy, sample sandbox, keyboard hint. Bookmark for your next SaaS dashboard.",
+     "score": 8
+    }
+   ],
+   "context": "Micro-Detail Fix · UI Slot 9 (2026-12-25).\nZoomed-in \"How to make Empty States not suck\" component breakdown comparing a cold 'No data found' box against a high-momentum empty state with ghost rows, outcome copy, sample data button, and keyboard shortcut hint.\nSingle image, 1440×900, 4x (5760×3600)."
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-10.png",
+   "date": "2026-12-25",
+   "kind": "ui",
+   "slot": "UI Slot 10",
+   "slotKey": "UI Slot 10",
+   "title": "UI Slot 10 · AI Workflow UI · Pull Request for Design Tokens (Figma + AI diff review)",
+   "src": "showcase-img/2026-12-25/ui-slot-10.png",
+   "url": "./showcase-img/2026-12-25/ui-slot-10.png",
+   "figmaUrl": "",
+   "todaySlot": "10",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "What if AI design edits opened as a Pull Request instead of overwriting your Figma canvas?\n\nSide-by-side visual diff, exact token deltas, WCAG AA check, and per-layer Accept / Reject.\n\nWould you use this or keep tweaking by hand?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "The reason designers don't trust AI in Figma: it mutates 14 frames silently.\n\nConcept: a Git-style visual diff review for design tokens so the designer keeps final taste.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "AI + Figma workflow idea: let the agent audit contrast and hardcoded px values, then review every change like a code PR.",
+     "score": 8
+    }
+   ],
+   "context": "AI Workflow UI · UI Slot 10 (2026-12-25).\n\"Pull Request for Design Tokens\" — AI + Figma visual diff review concept built to spark designer replies.\nShows 14 frames audited, 6 proposed token fixes, side-by-side Before (hardcoded 3.1:1) vs After (bound tokens, WCAG AA 7.2:1), and granular Reject / Accept & Bind Tokens controls.\nSingle image, 1440×900, 4x (5760×3600)."
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-11-set",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "UI Slot 11",
+   "slotKey": "UI Slot 11",
+   "title": "UI Slot 11 · Sidebar design · 13-slide carousel",
+   "src": "showcase-img/2026-12-25/sidebar-slides/slide-01.png",
+   "url": "./showcase-img/2026-12-25/sidebar-slides/slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "11",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Sidebar design, in 13 slides.\n\nThe left edge decides how fast people move. Group by the job, make one active row impossible to miss, keep the same order in the rail and the expanded sidebar, and pin the person to the footer.\n\nSave the checklist on the last slide.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Most sidebars fail in the quiet details: badges on every row, a third level of nesting, shortcuts that shout, a drawer that reshuffles the order.\n\n13 slides on the sidebar patterns that keep navigation calm.",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "A sidebar is a map of the product.\n\nSwitcher above search. Two levels of nesting, max. Badges only when something is waiting. Same order on the collapsed rail and the mobile drawer.\n\nWhich of these does your sidebar break?",
+     "score": 8
+    }
+   ],
+   "context": "Sidebar design slide set · UI Slot 11 (2026-12-25).\nOriginal 13-image carousel on sidebar design, requested by Tanzim from 5 sidebar reference posts.\nReferences and aspect ratios:\n@zahragr8r · 8 images · 640×2080 · 4:13\nhttps://x.com/zahragr8r/status/2135598779047010314\n@_heyrico · 12 images · 1280×4000 · 8:25\nhttps://x.com/_heyrico/status/2134665689290182668\n@halal_lab · 5 images · 2390×4096 · about 7:12\nhttps://x.com/halal_lab/status/2135985724453441603\n@noman_huge · 5 images · 1149×2406 · about 1:2.09\nhttps://x.com/noman_huge/status/2134958731473641950\n@dobroslav_dev · 10 images · 1258×4096 · about 4:13\nhttps://x.com/dobroslav_dev/status/2133953775572595088\nChosen format: 4:13 tall portrait, matching the dominant reference ratio. Each slide is 1080×3510 designed, exported at 3x (3240×10530).\nOutline:\n01 Cover · The left edge decides how fast people move\n02 Hierarchy and grouping\n03 Active state clarity\n04 Icon and label alignment\n05 Collapsed rail vs expanded width\n06 Workspace switcher and search placement\n07 Nested tree depth limit\n08 Badge and counter restraint\n09 Footer and profile anchoring\n10 Light vs dark contrast\n11 Keyboard shortcut hints\n12 Responsive drawer behavior\n13 Takeaway checklist · @Tanzim939\nStyle: warm paper canvas, Fraunces headlines, persimmon accent, original Northline and Fieldnote sidebar mockups. No slot labels or meta headers baked into the slides.",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Cover · The left edge decides how fast people move",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-01.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · Hierarchy and grouping · Group by the job, not the alphabet",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-02.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03 · Active state · One row should be impossible to miss",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-03.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04 · Icon and label alignment · One column for icons, one edge for labels",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-04.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05 · Collapsed rail and expanded width · Two widths, one order",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-05.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06 · Workspace switcher and search · Identity first, then a way to find",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-06.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07 · Nested trees · Stop nesting at two levels",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-07.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08 · Badges and counters · A badge means something is waiting",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-08.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09 · Footer and profile · Anchor the person at the bottom",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-09.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10 · Light and dark contrast · Contrast is part of the structure",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-10.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11 · Keyboard shortcuts · Show the shortcut, don't shout it",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-11.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12 · Responsive drawer · On a small screen, keep the same order",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-12.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13 · Takeaway · Sidebar design checklist",
+     "src": "showcase-img/2026-12-25/sidebar-slides/slide-13.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-13.png"
+    }
+   ]
+  },
+  {
+   "id": "showcase-img/2026-12-25/ui-slot-12-set",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "UI Slot 12",
+   "slotKey": "UI Slot 12",
+   "title": "UI Slot 12 · Sidebar design · Dark-mode architecture · 13-slide carousel",
+   "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png",
+   "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png",
+   "figmaUrl": "",
+   "todaySlot": "12",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Dark sidebar design, in 13 slides.\n\nA dark sidebar should feel like structure, not a shadow. Keep one row height, put the command field under the workspace, and let pinned favorites stay above the scrolling list.\n\nThe checklist is on the last slide.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Obsidian navigation has its own rules.\n\nHairlines instead of heavy fills. One cool accent for the active row. Status dots only where the state changes a decision. A collapsed rail that still names itself on hover.\n\n13 slides on dark-mode sidebar architecture.",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Switching workspaces should not rebuild the map.\n\nPins stay put. The edge can be dragged, and the width stays. Plan usage sits in the footer, not in the nav. Empty groups hide their heading.\n\nWhich of these does your dark sidebar miss?",
+     "score": 8
+    }
+   ],
+   "context": "Sidebar design slide set · UI Slot 12 (2026-12-25).\nSecond 13-image carousel on sidebar design, a distinct dark-mode variant of Slot 11.\nFormat: 4:13 tall portrait, same as Slot 11. Each slide is 1080×3510 designed, exported at 3x (3240×10530).\nOutline:\n01 Cover · A dark sidebar should feel like structure, not a shadow\n02 Spatial rhythm · Repeat one row height. Let the gaps do the grouping\n03 Command palette · Search is a jump, not a filter buried in a list\n04 Workspace switching · Switching tenants should not rebuild the map\n05 Pinned and scrolling · Pin the few. Let the rest scroll\n06 Status and presence · A dot is enough when the state is live\n07 Hover and focus · Hover lifts. Focus draws a ring\n08 Collapsed rail · Icons alone need a name on hover\n09 Split-pane resize · The edge should be draggable, and it should remember\n10 Footer quota · Plan usage belongs in the footer, not the nav\n11 Empty groups · If a group has nothing in it, hide the heading\n12 Density · Compact rows still need a target you can hit\n13 Takeaway · Build the dark sidebar as a system · @Tanzim939\nStyle: obsidian dark canvas, geometric sans headlines, monospace micro-labels, electric blue and mint accents, original Lumen treasury sidebar mockups. No slot labels or meta headers baked into the slides.",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Cover · A dark sidebar should feel like structure, not a shadow",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · Spatial rhythm · Repeat one row height. Let the gaps do the grouping",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-02.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03 · Command palette · Search is a jump, not a filter buried in a list",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-03.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04 · Workspace switching · Switching tenants should not rebuild the map",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-04.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05 · Pinned and scrolling · Pin the few. Let the rest scroll",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-05.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06 · Status and presence · A dot is enough when the state is live",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-06.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07 · Hover and focus · Hover lifts. Focus draws a ring",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-07.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08 · Collapsed rail · Icons alone need a name on hover",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-08.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09 · Split-pane resize · The edge should be draggable, and it should remember",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-09.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10 · Footer quota · Plan usage belongs in the footer, not the nav",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-10.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11 · Empty groups · If a group has nothing in it, hide the heading",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-11.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12 · Density · Compact rows still need a target you can hit",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-12.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13 · Takeaway · Build the dark sidebar as a system",
+     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-13.png",
+     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-13.png"
+    }
+   ]
   }
  ]
 }
