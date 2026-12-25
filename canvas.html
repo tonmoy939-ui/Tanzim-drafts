@@ -87,6 +87,70 @@ button,select{font:inherit;color:inherit}
   #lightbox img{max-width:calc(100vw - 24px);max-height:calc(100vh - 140px)}
   #lbPrev{left:6px}#lbNext{right:6px}
 }
+
+/* ---------- tabs: My UIs / UI Inspirations ---------- */
+.tabs{display:flex;gap:2px;padding:2px;border-radius:8px;background:#1f1f1f;border:1px solid #3d3d3d;flex:none}
+.tab{border:0;background:transparent;color:#cfcfcf;height:28px;padding:0 12px;border-radius:6px;font-size:12.5px;font-weight:600;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.tab:hover{background:var(--chrome-2)}
+.tab[aria-selected="true"]{background:#fff;color:#111}
+.tab .tab-count{font-weight:500;opacity:.65;font-variant-numeric:tabular-nums}
+.tab:focus-visible,.info-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+body.tab-insp #dateFilter{display:none}
+/* inspiration frames */
+.frame.insp img{object-fit:contain;background:#262626}
+body.light .frame.insp img{background:#e6e6e6}
+.frame.insp .frame-label{display:flex;align-items:center;gap:6px}
+.frame.insp .frame-label .who{overflow:hidden;text-overflow:ellipsis}
+.info-btn{position:absolute;right:0;bottom:100%;margin-bottom:3px;width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:#3a3a3a;color:#fff;font:italic 600 13px/1 Georgia,"Times New Roman",serif;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;z-index:2;box-shadow:0 1px 2px rgba(0,0,0,.35)}
+.info-btn::before{content:"";position:absolute;inset:-12px -12px -4px -12px}
+.info-btn:hover,.info-btn[aria-expanded="true"]{background:var(--accent);border-color:var(--accent)}
+body.light .info-btn{background:#fff;color:#222;border-color:#c8c8c8}
+body.light .info-btn:hover,body.light .info-btn[aria-expanded="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.img-badge{position:absolute;right:8px;top:8px;background:rgba(0,0,0,.72);color:#fff;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;pointer-events:none}
+.vid-badge{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.72);color:#fff;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;pointer-events:none}
+.tier-head{position:absolute;display:flex;align-items:baseline;gap:14px;white-space:nowrap;color:var(--label);font-weight:600}
+.tier-head .count{font-weight:500;border:1px solid currentColor;border-radius:999px;opacity:.55}
+/* info popover */
+#infoPop{position:fixed;z-index:45;width:340px;max-width:calc(100vw - 20px);background:var(--chrome);color:#fff;border:1px solid #4a4a4a;border-radius:12px;box-shadow:0 12px 36px rgba(0,0,0,.5);padding:14px 14px 12px;display:none;font-size:13px}
+#infoPop.show{display:block}
+.ip-top{display:flex;align-items:flex-start;gap:8px}
+.ip-who{flex:1;min-width:0}
+.ip-handle{font-size:15px;font-weight:700;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ip-name{font-size:12px;color:#b3b3b3;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ip-close{border:0;background:transparent;color:#ccc;width:28px;height:28px;border-radius:6px;cursor:pointer;font-size:14px;flex:none}
+.ip-close:hover{background:#3a3a3a}
+.ip-stats{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.ip-stat{background:#242424;border:1px solid #3d3d3d;border-radius:8px;padding:5px 9px;font-size:11.5px;color:#cfcfcf}
+.ip-stat b{display:block;color:#fff;font-size:13px;font-variant-numeric:tabular-nums}
+.ip-text{margin:4px 0 12px;color:#e4e4e4;line-height:1.45;max-height:180px;overflow:auto;white-space:pre-wrap;word-break:break-word;user-select:text;-webkit-user-select:text}
+.ip-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.ip-link{display:inline-flex;align-items:center;gap:6px;background:var(--accent);color:#fff;text-decoration:none;height:32px;padding:0 12px;border-radius:7px;font-size:12.5px;font-weight:600}
+.ip-link:hover{background:#0b87e0}
+.ip-tier{font-size:11px;color:#9a9a9a;margin-left:auto}
+/* lightbox extras for inspirations */
+#lbMeta{position:absolute;left:16px;top:14px;display:none;align-items:center;gap:10px;background:rgba(255,255,255,.1);color:#fff;height:40px;padding:0 8px 0 14px;border-radius:8px;font-size:13px;max-width:calc(100vw - 150px)}
+#lbMeta.show{display:flex}
+#lbMeta .lb-who{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lbMeta .lb-name{color:#bbb;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lbMeta a{color:#fff;background:var(--accent);text-decoration:none;height:28px;padding:0 10px;border-radius:6px;display:inline-flex;align-items:center;font-size:12.5px;font-weight:600;white-space:nowrap}
+#lbMeta a:hover{background:#0b87e0}
+#lbInfo{position:absolute;right:70px;top:14px;display:none;width:auto;border-radius:8px;padding:0 14px;height:40px;font:italic 700 16px Georgia,"Times New Roman",serif}
+#lbInfo.show{display:flex}
+#lbThumbs{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);display:none;gap:6px;background:rgba(0,0,0,.5);padding:6px;border-radius:10px;max-width:90vw;overflow-x:auto}
+#lbThumbs.show{display:flex}
+#lbThumbs button{border:2px solid transparent;background:#222;padding:0;border-radius:6px;width:56px;height:40px;overflow:hidden;cursor:pointer;flex:none}
+#lbThumbs button.on{border-color:var(--accent)}
+#lbThumbs img{width:100%;height:100%;object-fit:cover;max-width:none;max-height:none;box-shadow:none}
+#inspXLink{display:none}
+#inspXLink.show{display:inline-flex}
+@media (max-width: 900px){
+  .tab{padding:0 9px;font-size:12px}
+  .tb-title{display:none}
+  #infoPop{left:10px!important;right:10px;bottom:10px;top:auto!important;width:auto;max-width:none}
+  #lbMeta{left:8px;top:10px;max-width:calc(100vw - 120px)}
+  #lbMeta .lb-name{display:none}
+  #lbInfo{right:60px;top:10px}
+}
 </style>
 </head>
 <body>
@@ -96,6 +160,11 @@ button,select{font:inherit;color:inherit}
   <div class="tb-title" title="Grok Bot UIs">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0D99FF" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
     <span>Grok Bot UIs</span>
+  </div>
+  <span class="tb-sep"></span>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Canvas tabs">
+    <button class="tab" id="tabMine" role="tab" data-tab="mine" aria-selected="true">My UIs</button>
+    <button class="tab" id="tabInsp" role="tab" data-tab="insp" aria-selected="false">UI Inspirations<span class="tab-count" id="inspCount"></span></button>
   </div>
   <span class="tb-sep"></span>
   <nav class="pills" id="pills" aria-label="Categories">
@@ -123,8 +192,28 @@ button,select{font:inherit;color:inherit}
   <div class="insp-meta"><span id="inspTitle"></span><span id="inspSub"></span></div>
   <button class="insp-btn primary" id="inspOpen">Open Fullscreen</button>
   <a class="insp-btn" id="inspDownload" download>Download PNG</a>
+  <a class="insp-btn" id="inspXLink" href="#" target="_blank" rel="noopener noreferrer">Open on X ↗</a>
+  <button class="insp-btn" id="inspInfo" style="display:none">Post info</button>
   <button class="insp-btn" id="inspCopy">Copy Caption</button>
   <button class="insp-btn insp-close" id="inspClose" aria-label="Deselect">✕</button>
+</div>
+
+<div id="infoPop" role="dialog" aria-label="Post details">
+  <div class="ip-top">
+    <div class="ip-who"><span class="ip-handle" id="ipHandle"></span><span class="ip-name" id="ipName"></span></div>
+    <button class="ip-close" id="ipClose" aria-label="Close details">✕</button>
+  </div>
+  <div class="ip-stats">
+    <span class="ip-stat"><b id="ipImpr"></b>Impressions</span>
+    <span class="ip-stat"><b id="ipLikes"></b>Likes</span>
+    <span class="ip-stat"><b id="ipBreak"></b>Breakout</span>
+  </div>
+  <div class="ip-text" id="ipText"></div>
+  <div class="ip-actions">
+    <a class="ip-link" id="ipLink" href="#" target="_blank" rel="noopener noreferrer">Open on X ↗</a>
+    <button class="insp-btn" id="ipView">View image</button>
+    <span class="ip-tier" id="ipTier"></span>
+  </div>
 </div>
 <div id="toast" role="status"></div>
 
@@ -135,6 +224,10 @@ button,select{font:inherit;color:inherit}
   <button class="lb-btn" id="lbClose" aria-label="Close">✕</button>
   <a class="lb-btn" id="lbDownload" download>Download PNG</a>
   <div id="lbCaption"></div>
+  <div id="lbMeta"><span class="lb-who" id="lbWho"></span><span class="lb-name" id="lbName"></span><a id="lbXLink" href="#" target="_blank" rel="noopener noreferrer">Open on X ↗</a></div>
+  <button class="lb-btn" id="lbInfo" aria-label="Post details" title="Post details">i</button>
+  <div id="lbThumbs" aria-label="Images in this post"></div>
+
 </div>
 
 <script>
@@ -484,7 +577,15 @@ button,select{font:inherit;color:inherit}
     viewport.classList.remove("grabbing");
     if (drag && drag.id === e.pointerId) {
       if (!moved && e.type === "pointerup") {
-        if (drag.frame) select(drag.frame);
+        var hitEl = document.elementFromPoint(e.clientX, e.clientY);
+        var infoBtn = hitEl && hitEl.closest && hitEl.closest(".info-btn");
+        if (infoBtn) {
+          var ifr = infoBtn.closest(".frame");
+          if (ifr && ifr.__frame && ifr.__frame.post) openInfo(ifr.__frame.post, infoBtn, ifr);
+        } else if (drag.frame) {
+          select(drag.frame);
+          if (drag.frame.__frame && drag.frame.__frame.insp) openLightbox(frames.indexOf(drag.frame));
+        }
         else if (drag.button === 0 && !spaceDown) select(null);
       }
       drag = null;
@@ -514,7 +615,7 @@ button,select{font:inherit;color:inherit}
 
   window.addEventListener("keydown", function (e) {
     var lb = document.getElementById("lightbox").classList.contains("show");
-    if (e.key === "Escape") { if (lb) closeLightbox(); else select(null); return; }
+    if (e.key === "Escape") { if (infoPop.classList.contains("show")) { closeInfo(); return; } if (lb) closeLightbox(); else select(null); return; }
     if (lb) {
       if (e.key === "ArrowRight") stepLightbox(1);
       if (e.key === "ArrowLeft") stepLightbox(-1);
@@ -542,6 +643,21 @@ button,select{font:inherit;color:inherit}
     if (!selected) { inspector.classList.remove("show"); return; }
     selected.classList.add("selected");
     var f = selected.__frame;
+    var xl = document.getElementById("inspXLink");
+    if (f.insp) {
+      document.getElementById("inspTitle").textContent = "@" + f.post.author_username + (f.post.author_name ? " · " + f.post.author_name : "");
+      var isub = document.getElementById("inspSub");
+      isub.textContent = fmtNum(f.post.impressions) + " impressions · " + fmtNum(f.post.likes) + " likes" + (f.post.images.length > 1 ? " · " + f.post.images.length + " images" : "");
+      xl.href = f.post.url; xl.classList.add("show");
+      document.getElementById("inspInfo").style.display = "";
+      document.getElementById("inspDownload").style.display = "none";
+      document.getElementById("inspCopy").style.display = "none";
+      inspector.classList.add("show");
+      return;
+    }
+    xl.classList.remove("show");
+    document.getElementById("inspInfo").style.display = "none";
+    document.getElementById("inspDownload").style.display = "";
     document.getElementById("inspTitle").textContent = f.label;
     var sub = document.getElementById("inspSub");
     sub.textContent = f.item.__date;
@@ -553,6 +669,10 @@ button,select{font:inherit;color:inherit}
     inspector.classList.add("show");
   }
   document.getElementById("inspClose").addEventListener("click", function () { select(null); });
+  document.getElementById("inspInfo").addEventListener("click", function (e) {
+    e.stopPropagation();
+    if (selected && selected.__frame.insp) openInfo(selected.__frame.post, null, selected);
+  });
   document.getElementById("inspOpen").addEventListener("click", function () { if (selected) openLightbox(frames.indexOf(selected)); });
   document.getElementById("inspCopy").addEventListener("click", function () {
     if (!selected) return;
@@ -569,22 +689,84 @@ button,select{font:inherit;color:inherit}
   /* ---------- lightbox ---------- */
   var lbIndex = -1;
   var lightbox = document.getElementById("lightbox");
+  var imgIdx = 0, lbOpenedFor = -1;
+  function renderLbThumbs(f, i) {
+    var box = document.getElementById("lbThumbs");
+    box.innerHTML = "";
+    if (!f.post || f.post.images.length < 2) { box.classList.remove("show"); return; }
+    f.post.images.forEach(function (im, k) {
+      var b = document.createElement("button");
+      b.type = "button"; if (k === imgIdx) b.className = "on";
+      b.setAttribute("aria-label", "Image " + (k + 1));
+      var t = document.createElement("img"); t.src = xMedium(im.url); t.alt = ""; t.loading = "lazy";
+      b.appendChild(t);
+      b.addEventListener("click", function () { imgIdx = k; openLightbox(i); });
+      box.appendChild(b);
+    });
+    box.classList.add("show");
+  }
+  document.getElementById("lbInfo").addEventListener("click", function (e) {
+    e.stopPropagation();
+    var fel = frames[lbIndex];
+    if (fel && fel.__frame.insp) openInfo(fel.__frame.post, document.getElementById("lbInfo"), fel);
+  });
   function openLightbox(i) {
     if (i < 0 || i >= frames.length) return;
     lbIndex = i;
     var f = frames[i].__frame;
     var img = document.getElementById("lbImg");
-    img.src = bust(f.src); img.alt = f.label;
-    document.getElementById("lbCaption").textContent = f.label + "  ·  " + (i + 1) + " / " + frames.length;
-    var dl = document.getElementById("lbDownload"); dl.href = bust(f.src); dl.setAttribute("download", String(f.src).split("/").pop());
+    var dl = document.getElementById("lbDownload");
+    if (f.insp) {
+      if (typeof imgIdx !== "number" || lbOpenedFor !== i) imgIdx = 0;
+      lbOpenedFor = i;
+      var im = f.post.images[imgIdx] || f.post.images[0];
+      img.src = xFull(im.url); img.alt = "UI by @" + f.post.author_username;
+      img.onerror = function () { img.onerror = null; img.src = im.url; };
+      var extra = f.post.images.length > 1 ? "  ·  image " + (imgIdx + 1) + " / " + f.post.images.length : "";
+      document.getElementById("lbCaption").textContent = "@" + f.post.author_username + extra + "  ·  " + (i + 1) + " / " + frames.length;
+      dl.style.display = "none";
+      document.getElementById("lbWho").textContent = "@" + f.post.author_username;
+      document.getElementById("lbName").textContent = f.post.author_name || "";
+      document.getElementById("lbXLink").href = f.post.url;
+      document.getElementById("lbMeta").classList.add("show");
+      document.getElementById("lbInfo").classList.add("show");
+      renderLbThumbs(f, i);
+    } else {
+      img.onerror = null;
+      img.src = bust(f.src); img.alt = f.label;
+      document.getElementById("lbCaption").textContent = f.label + "  ·  " + (i + 1) + " / " + frames.length;
+      dl.style.display = "";
+      dl.href = bust(f.src); dl.setAttribute("download", String(f.src).split("/").pop());
+      document.getElementById("lbMeta").classList.remove("show");
+      document.getElementById("lbInfo").classList.remove("show");
+      document.getElementById("lbThumbs").classList.remove("show");
+    }
+    lbOpenedAt = Date.now();
     lightbox.classList.add("show");
   }
   function closeLightbox() { lightbox.classList.remove("show"); }
-  function stepLightbox(d) { if (lbIndex < 0) return; openLightbox((lbIndex + d + frames.length) % frames.length); }
+  function stepLightbox(d) {
+    if (lbIndex < 0) return;
+    var f = frames[lbIndex].__frame;
+    if (f.insp && f.post.images.length > 1) {
+      var n = imgIdx + d;
+      if (n >= 0 && n < f.post.images.length) { imgIdx = n; openLightbox(lbIndex); return; }
+      var next = (lbIndex + d + frames.length) % frames.length;
+      lbOpenedFor = -1;
+      openLightbox(next);
+      var nf = frames[next].__frame;
+      if (d < 0 && nf.insp && nf.post.images.length > 1) { imgIdx = nf.post.images.length - 1; openLightbox(next); }
+      return;
+    }
+    lbOpenedFor = -1;
+    openLightbox((lbIndex + d + frames.length) % frames.length);
+  }
   document.getElementById("lbPrev").addEventListener("click", function () { stepLightbox(-1); });
   document.getElementById("lbNext").addEventListener("click", function () { stepLightbox(1); });
   document.getElementById("lbClose").addEventListener("click", closeLightbox);
-  lightbox.addEventListener("click", function (e) { if (e.target === lightbox) closeLightbox(); });
+  // A tap that opens the lightbox is followed by a synthetic click on the backdrop (touch); ignore backdrop clicks right after opening.
+  var lbOpenedAt = 0;
+  lightbox.addEventListener("click", function (e) { if (e.target === lightbox && Date.now() - lbOpenedAt > 450) closeLightbox(); });
 
   /* ---------- toolbar ---------- */
   document.getElementById("zoomIn").addEventListener("click", function () { zoomAt(viewport.clientWidth / 2, viewport.clientHeight / 2, 1.25); });
@@ -598,11 +780,267 @@ button,select{font:inherit;color:inherit}
   try { if (localStorage.getItem("grokbot_canvas_theme") === "light") document.body.classList.add("light"); } catch (e) {}
   document.getElementById("dateFilter").addEventListener("change", function (e) {
     dateFilter = e.target.value;
+    if (tab !== "mine") return;
     select(null);
     layout();
     goTo(activeCat);
   });
   window.addEventListener("resize", function () { goTo(activeCat); });
+
+
+  /* ================= UI Inspirations tab ================= */
+  var TAB_KEY = "grokbot_canvas_tab";
+  var tab = "mine";
+  try { if (localStorage.getItem(TAB_KEY) === "insp") tab = "insp"; } catch (e) {}
+  var inspPosts = null, inspPromise = null, inspError = null;
+  var TIERS = [
+    { key: "t0", name: "1M+ Impressions" },
+    { key: "t1", name: "400K–999K Impressions" },
+    { key: "t2", name: "50K–400K Small-Account Gems" },
+    { key: "t3", name: "50K–400K Larger Accounts" }
+  ];
+  function tierKey(t) {
+    t = String(t || "");
+    if (/^1M/.test(t)) return "t0";
+    if (/^400K/.test(t)) return "t1";
+    if (/Small/i.test(t)) return "t2";
+    return "t3";
+  }
+  function loadInsp() {
+    if (inspPromise) return inspPromise;
+    inspPromise = getJSON("./showcase-img/ui-inspirations.json").then(function (j) {
+      var arr = Array.isArray(j) ? j : (j && Array.isArray(j.posts) ? j.posts : []);
+      inspPosts = arr.filter(function (p) { return p && Array.isArray(p.images) && p.images.length && p.images[0].url; });
+      var c = document.getElementById("inspCount");
+      if (c) c.textContent = String(inspPosts.length);
+      return inspPosts;
+    }).catch(function (err) { inspError = err; inspPosts = []; return inspPosts; });
+    return inspPromise;
+  }
+  function fmtNum(n) {
+    n = Number(n);
+    if (!isFinite(n)) return "–";
+    if (n >= 1e6) return (n / 1e6).toFixed(n >= 1e7 ? 0 : 1).replace(/\.0$/, "") + "M";
+    if (n >= 1e3) return (n / 1e3).toFixed(n >= 1e5 ? 0 : 1).replace(/\.0$/, "") + "K";
+    return String(n);
+  }
+  function fmtFull(n) { n = Number(n); return isFinite(n) ? n.toLocaleString("en-US") : "–"; }
+  // Canvas uses X's medium size for speed; lightbox uses the full-size original.
+  function xMedium(url) {
+    url = String(url || "");
+    if (!/^https:\/\/pbs\.twimg\.com\//.test(url)) return url;
+    var base = url.split("?")[0];
+    if (/\/media\//.test(base)) {
+      var m = base.match(/\.([a-z0-9]+)$/i);
+      var fmt = m ? m[1].toLowerCase() : "jpg";
+      if (fmt === "jpeg") fmt = "jpg";
+      if (!m) base += ".jpg";
+      return base + "?format=" + fmt + "&name=medium";
+    }
+    return base + "?name=medium";
+  }
+  function xFull(url) {
+    url = String(url || "");
+    if (!/^https:\/\/pbs\.twimg\.com\//.test(url)) return url;
+    var base = url.split("?")[0];
+    if (/\/media\//.test(base)) {
+      var m = base.match(/\.([a-z0-9]+)$/i);
+      var fmt = m ? m[1].toLowerCase() : "jpg";
+      if (fmt === "jpeg") fmt = "jpg";
+      if (!m) base += ".jpg";
+      return base + "?format=" + fmt + "&name=orig";
+    }
+    return base + "?name=large";
+  }
+
+  function inspFrameEl(f) {
+    var d = document.createElement("div");
+    d.className = "frame insp";
+    d.style.left = f.x + "px"; d.style.top = f.y + "px"; d.style.width = f.w + "px"; d.style.height = f.h + "px";
+    d.dataset.idx = String(frames.length);
+    var p = f.post;
+    var lab = document.createElement("div");
+    lab.className = "frame-label";
+    lab.style.fontSize = "13px"; lab.style.paddingBottom = "5px"; lab.style.paddingRight = "30px";
+    var who = document.createElement("span");
+    who.className = "who";
+    who.textContent = "@" + p.author_username + " · " + fmtNum(p.impressions) + " views";
+    lab.appendChild(who);
+    var img = document.createElement("img");
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.draggable = false;
+    img.alt = "UI by @" + p.author_username;
+    img.referrerPolicy = "no-referrer";
+    img.src = xMedium(f.src);
+    img.addEventListener("error", function () { if (!img.dataset.full) { img.dataset.full = "1"; img.src = f.src; } });
+    d.appendChild(lab); d.appendChild(img);
+    if (p.images.length > 1) {
+      var b = document.createElement("span"); b.className = "img-badge"; b.textContent = "+" + (p.images.length - 1);
+      b.title = p.images.length + " images in this post";
+      d.appendChild(b);
+    }
+    if (f.image && f.image.type && f.image.type !== "photo") {
+      var v = document.createElement("span"); v.className = "vid-badge"; v.textContent = f.image.type === "animated_gif" ? "GIF" : "▶ Video";
+      d.appendChild(v);
+    }
+    var ib = document.createElement("button");
+    ib.type = "button"; ib.className = "info-btn"; ib.textContent = "i";
+    ib.title = "Post details: @" + p.author_username;
+    ib.setAttribute("aria-label", "Post details for @" + p.author_username);
+    ib.setAttribute("aria-expanded", "false");
+    d.appendChild(ib);
+    ["tl", "tr", "bl", "br"].forEach(function (c) { var h = document.createElement("span"); h.className = "handle " + c; d.appendChild(h); });
+    d.__frame = f;
+    world.appendChild(d);
+    frames.push(d);
+    return d;
+  }
+
+  function layoutInsp() {
+    world.innerHTML = "";
+    frames = []; columns = {};
+    closeInfo();
+    var list = inspPosts || [];
+    text("page-title", "UI Inspirations · " + list.length + " posts from X", 0, 0, 44);
+    var headY = 96;
+    var FW = 440, GAP = 32, ROW_GAP = 76, COLS = 4, SEC_GAP = 160, LABEL_H = 26;
+    var x = 0, maxBottom = headY;
+    TIERS.forEach(function (tier) {
+      var posts = list.filter(function (p) { return tierKey(p.tier) === tier.key; })
+        .sort(function (a, b) { return (Number(b.impressions) || 0) - (Number(a.impressions) || 0); });
+      var cols = Math.max(1, Math.min(COLS, posts.length));
+      var secW = cols * FW + (cols - 1) * GAP;
+      var y = headY + 64;
+      var startFrame = frames.length;
+      for (var i = 0; i < posts.length; i += cols) {
+        var row = posts.slice(i, i + cols);
+        var sizes = row.map(function (p) {
+          var im = p.images[0];
+          var w = Number(im.width) || 16, h = Number(im.height) || 9;
+          var fh = Math.round(FW * h / w);
+          return Math.max(200, Math.min(640, fh));
+        });
+        var rowH = Math.max.apply(null, sizes);
+        row.forEach(function (p, j) {
+          inspFrameEl({ x: x + j * (FW + GAP), y: y + LABEL_H, w: FW, h: sizes[j], src: p.images[0].url, image: p.images[0],
+            post: p, item: p, insp: true, imgIndex: 0,
+            label: "@" + p.author_username, name: "@" + p.author_username });
+        });
+        y += LABEL_H + rowH + ROW_GAP;
+      }
+      if (!posts.length) { text("day-label", "No posts with images in this tier", x, y + 10, 16); y += 60; }
+      var head = text("tier-head", tier.name, x, headY, 30);
+      var badge = document.createElement("span");
+      badge.className = "count"; badge.textContent = posts.length;
+      badge.style.fontSize = "16px"; badge.style.padding = "2px 12px";
+      head.appendChild(badge);
+      var rule = document.createElement("div");
+      rule.className = "col-rule";
+      rule.style.left = x + "px"; rule.style.top = (headY + 48) + "px"; rule.style.width = secW + "px";
+      world.appendChild(rule);
+      columns[tier.key] = { x: x - 40, y: headY - 30, w: secW + 80, h: (y - headY) + 10, frames: frames.slice(startFrame), name: tier.name };
+      maxBottom = Math.max(maxBottom, y);
+      x += secW + SEC_GAP;
+    });
+    contentBounds = { x: -60, y: -40, w: (x - SEC_GAP) + 120, h: maxBottom + 60 };
+    buildInspPills();
+  }
+  function buildInspPills() {
+    var nav = document.getElementById("pills");
+    nav.innerHTML = "";
+    [{ key: "all", name: "All / Fit" }].concat(TIERS.filter(function (t) { return columns[t.key] && columns[t.key].frames.length; })).forEach(function (c) {
+      var b = document.createElement("button");
+      b.className = "pill"; b.dataset.cat = c.key; b.textContent = c.name;
+      b.setAttribute("aria-pressed", String(activeCat === c.key));
+      b.addEventListener("click", function () { goTo(c.key); });
+      nav.appendChild(b);
+    });
+  }
+
+  function setTab(next, save) {
+    tab = next === "insp" ? "insp" : "mine";
+    if (save !== false) { try { localStorage.setItem(TAB_KEY, tab); } catch (e) {} }
+    document.body.classList.toggle("tab-insp", tab === "insp");
+    document.getElementById("tabMine").setAttribute("aria-selected", String(tab === "mine"));
+    document.getElementById("tabInsp").setAttribute("aria-selected", String(tab === "insp"));
+    select(null); closeLightbox(); closeInfo();
+    activeCat = "all";
+    if (tab === "insp") {
+      statusEl.style.display = ""; statusEl.textContent = "Loading UI inspirations…";
+      loadInsp().then(function () {
+        if (tab !== "insp") return;
+        layoutInsp();
+        goTo("all");
+        if (inspError) { statusEl.style.display = ""; statusEl.textContent = "Could not load UI inspirations: " + inspError.message; }
+        else { statusEl.style.display = inspPosts.length ? "none" : ""; if (!inspPosts.length) statusEl.textContent = "No UI inspirations found."; }
+        window.__canvasInspReady = true;
+      });
+    } else {
+      layout();
+      goTo("all");
+      statusEl.style.display = items.length ? "none" : "";
+      if (!items.length) statusEl.textContent = "No UIs found.";
+    }
+  }
+  document.getElementById("tabMine").addEventListener("click", function () { if (tab !== "mine") setTab("mine"); });
+  document.getElementById("tabInsp").addEventListener("click", function () { if (tab !== "insp") setTab("insp"); });
+
+  /* ---------- info popover ---------- */
+  var infoPop = document.getElementById("infoPop");
+  var infoPost = null, infoFrameEl = null;
+  function fillInfo(p) {
+    document.getElementById("ipHandle").textContent = "@" + p.author_username;
+    document.getElementById("ipName").textContent = p.author_name || "";
+    document.getElementById("ipImpr").textContent = fmtFull(p.impressions);
+    document.getElementById("ipImpr").title = fmtNum(p.impressions);
+    document.getElementById("ipLikes").textContent = fmtFull(p.likes);
+    var br = Number(p.breakout_ratio);
+    document.getElementById("ipBreak").textContent = isFinite(br) ? br.toFixed(1).replace(/\.0$/, "") + "×" : "–";
+    document.getElementById("ipText").textContent = p.text || "";
+    var a = document.getElementById("ipLink");
+    a.href = p.url || ("https://x.com/" + p.author_username + "/status/" + p.id);
+    document.getElementById("ipTier").textContent = p.tier || "";
+  }
+  function openInfo(post, anchorEl, frameEl) {
+    if (!post) return;
+    infoPost = post; infoFrameEl = frameEl || null;
+    fillInfo(post);
+    if (infoFrameEl) { var prev = world.querySelector('.info-btn[aria-expanded="true"]'); if (prev) prev.setAttribute("aria-expanded", "false"); var b = infoFrameEl.querySelector(".info-btn"); if (b) b.setAttribute("aria-expanded", "true"); }
+    infoPop.classList.add("show");
+    // position next to the anchor, clamped to the viewport
+    var vw = window.innerWidth, vh = window.innerHeight;
+    var pw = infoPop.offsetWidth, ph = infoPop.offsetHeight;
+    var left = vw - pw - 16, top = 64;
+    if (anchorEl && vw > 900) {
+      var r = anchorEl.getBoundingClientRect();
+      left = r.right + 10; top = r.top;
+      if (left + pw > vw - 10) left = r.left - pw - 10;
+      if (left < 10) left = Math.max(10, Math.min(r.left, vw - pw - 10));
+      if (top + ph > vh - 10) top = vh - ph - 10;
+      if (top < 56) top = 56;
+    }
+    infoPop.style.left = left + "px"; infoPop.style.top = top + "px";
+  }
+  function closeInfo() {
+    if (!infoPop.classList.contains("show")) return;
+    infoPop.classList.remove("show");
+    var prev = world.querySelector('.info-btn[aria-expanded="true"]'); if (prev) prev.setAttribute("aria-expanded", "false");
+    infoPost = null; infoFrameEl = null;
+  }
+  document.getElementById("ipClose").addEventListener("click", closeInfo);
+  document.getElementById("ipView").addEventListener("click", function () {
+    var fel = infoFrameEl;
+    closeInfo();
+    if (fel) { select(fel); openLightbox(frames.indexOf(fel)); }
+  });
+  document.addEventListener("pointerdown", function (e) {
+    if (!infoPop.classList.contains("show")) return;
+    if (infoPop.contains(e.target)) return;
+    if (e.target.closest && (e.target.closest(".info-btn") || e.target.closest("#lbInfo"))) return;
+    closeInfo();
+  }, true);
+  infoPop.addEventListener("pointerdown", function (e) { e.stopPropagation(); });
 
   /* ---------- init ---------- */
   loadAll().then(function (res) {
@@ -613,11 +1051,12 @@ button,select{font:inherit;color:inherit}
       o.value = d; o.textContent = shortDate(d) + ", " + d.slice(0, 4);
       sel.appendChild(o);
     });
-    layout();
-    goTo("all");
-    statusEl.style.display = items.length ? "none" : "";
-    if (!items.length) statusEl.textContent = "No UIs found.";
+    if (tab === "insp") { setTab("insp", false); }
+    else {
+      setTab("mine", false);
+    }
     window.__canvasReady = true;
+    loadInsp();
   }).catch(function (err) {
     statusEl.textContent = "Could not load UIs: " + err.message;
   });
@@ -629,7 +1068,10 @@ button,select{font:inherit;color:inherit}
         view: view, frames: frames.length,
         loaded: frames.filter(function (f) { var i = f.querySelector("img"); return i.complete && i.naturalWidth > 0; }).length,
         columns: Object.keys(columns).map(function (k) { return { key: k, name: columns[k].name, x: columns[k].x, frames: columns[k].frames.length }; }),
-        items: items.length
+        items: items.length,
+        tab: tab,
+        inspPosts: inspPosts ? inspPosts.length : null,
+        infoOpen: infoPop.classList.contains("show")
       };
     }
   };
