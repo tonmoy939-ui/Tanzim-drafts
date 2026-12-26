@@ -11,6 +11,9 @@
    "ui": true,
    "replies": true,
    "posts": true
+  },
+  "2026-12-26": {
+   "posts": true
   }
  }
 }
