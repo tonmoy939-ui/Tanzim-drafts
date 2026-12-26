@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Solar Flare</title>
+<style>
+  html, body { margin:0; padding:0; width:744px; height:4096px; overflow:hidden; background:#000; }
+  .stage { position:relative; width:744px; height:4096px; overflow:hidden; }
+  .bg, .blob, .silk { position:absolute; }
+  .bg { inset:0; }
+  .silk { left:-20%; width:140%; }
+  .stars { position:absolute; left:0; top:0; width:744px; height:3000px; pointer-events:none; }
+  .grain { position:absolute; inset:0; width:100%; height:100%; opacity:.22; mix-blend-mode:overlay; pointer-events:none; }
+  .mark { position:absolute; left:36px; top:56px; display:flex; gap:10px; }
+  .mark i { display:block; width:28px; height:78px; background:#FFFFFF; }
+  .brand { position:absolute; right:48px; top:78px; color:#FFFFFF; font-family:"Inter", sans-serif; font-weight:400; font-size:28px; letter-spacing:-0.02em; }
+  .title { position:absolute; left:52px; top:168px; color:#FFFFFF; font-family:"Inter", sans-serif; font-weight:500; font-size:118px; line-height:0.92; letter-spacing:-0.045em; }
+  .swatches { position:absolute; left:0; right:0; top:3006px; height:1090px; background:linear-gradient(180deg, #FFE2A8 0%, #FFE2A8 14%, #FFB14A 26%, #FFB14A 34%, #F06A32 46%, #F06A32 54%, #C4333A 66%, #C4333A 74%, #3A1024 86%, #3A1024 100%); }
+  .hex { position:absolute; left:54px; display:flex; align-items:center; font-family:"Inter", sans-serif; font-weight:500; font-size:52px; letter-spacing:-0.02em; }
+</style>
+</head>
+<body>
+<div class="stage">
+  
+      <div class="bg" style="background:linear-gradient(180deg,#1A0820 0%,#3A0E28 30%,#7A1E2A 58%,#C4451E 78%,#F0A03A 100%)"></div>
+      <div class="blob" style="left:-220px;top:1680px;width:1200px;height:1100px;background:radial-gradient(closest-side,rgba(255,92,48,.95),rgba(255,140,40,.35) 55%,rgba(255,80,40,0) 74%);filter:blur(8px)"></div>
+      <div class="blob" style="left:40px;top:1980px;width:700px;height:520px;background:radial-gradient(closest-side,rgba(255,214,92,.9),rgba(255,160,50,0) 70%);filter:blur(16px)"></div>
+      <div class="blob" style="left:180px;top:1200px;width:640px;height:700px;background:radial-gradient(closest-side,rgba(255,70,120,.45),rgba(180,20,80,0) 72%);filter:blur(28px)"></div>
+     
+  
+  
+  <div class="mark"><i></i><i></i><i></i></div>
+  <div class="brand">@zimgrids</div>
+  <div class="title">Solar<br>Flare</div>
+  <div class="swatches"></div>
+  <div class="hex" style="top:3006px;height:218px;color:#111111">#FFE2A8</div><div class="hex" style="top:3224px;height:218px;color:#111111">#FFB14A</div><div class="hex" style="top:3442px;height:218px;color:#111111">#F06A32</div><div class="hex" style="top:3660px;height:218px;color:#FFFFFF">#C4333A</div><div class="hex" style="top:3878px;height:218px;color:#FFFFFF">#3A1024</div>
+</div>
+</body>
+</html>

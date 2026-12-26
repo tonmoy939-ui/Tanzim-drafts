@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Sage Current</title>
+<style>
+  html, body { margin:0; padding:0; width:744px; height:4096px; overflow:hidden; background:#000; }
+  .stage { position:relative; width:744px; height:4096px; overflow:hidden; }
+  .bg, .blob, .silk { position:absolute; }
+  .bg { inset:0; }
+  .silk { left:-20%; width:140%; }
+  .stars { position:absolute; left:0; top:0; width:744px; height:3000px; pointer-events:none; }
+  .grain { position:absolute; inset:0; width:100%; height:100%; opacity:.22; mix-blend-mode:overlay; pointer-events:none; }
+  .mark { position:absolute; left:36px; top:56px; display:flex; gap:10px; }
+  .mark i { display:block; width:28px; height:78px; background:#F4F7F2; }
+  .brand { position:absolute; right:48px; top:78px; color:#F4F7F2; font-family:"Inter", sans-serif; font-weight:400; font-size:28px; letter-spacing:-0.02em; }
+  .title { position:absolute; left:52px; top:168px; color:#F4F7F2; font-family:"Inter", sans-serif; font-weight:500; font-size:118px; line-height:0.92; letter-spacing:-0.045em; }
+  .swatches { position:absolute; left:0; right:0; top:3006px; height:1090px; background:linear-gradient(180deg, #E4EDE0 0%, #E4EDE0 14%, #B7CDB4 26%, #B7CDB4 34%, #7FA392 46%, #7FA392 54%, #4C7366 66%, #4C7366 74%, #1C332C 86%, #1C332C 100%); }
+  .hex { position:absolute; left:54px; display:flex; align-items:center; font-family:"Inter", sans-serif; font-weight:500; font-size:52px; letter-spacing:-0.02em; }
+</style>
+</head>
+<body>
+<div class="stage">
+  
+      <div class="bg" style="background:linear-gradient(180deg,#1C332C 0%,#24463C 40%,#1A3832 100%)"></div>
+      <div class="silk" style="top:1200px;transform:rotate(-28deg);height:220px;background:linear-gradient(180deg,rgba(186,214,186,0),rgba(196,220,190,.7),rgba(186,214,186,0))"></div>
+      <div class="silk" style="top:1580px;transform:rotate(-28deg);height:340px;background:linear-gradient(180deg,rgba(90,150,130,0),rgba(120,176,150,.65),rgba(40,80,70,0))"></div>
+      <div class="silk" style="top:2060px;transform:rotate(-28deg);height:260px;background:linear-gradient(180deg,rgba(220,230,200,0),rgba(214,224,196,.5),rgba(220,230,200,0))"></div>
+      <div class="silk" style="top:2420px;transform:rotate(-28deg);height:200px;background:linear-gradient(180deg,rgba(70,120,100,0),rgba(90,140,116,.55),rgba(20,40,36,0))"></div>
+     
+  
+  
+  <div class="mark"><i></i><i></i><i></i></div>
+  <div class="brand">@zimgrids</div>
+  <div class="title">Sage<br>Current</div>
+  <div class="swatches"></div>
+  <div class="hex" style="top:3006px;height:218px;color:#111111">#E4EDE0</div><div class="hex" style="top:3224px;height:218px;color:#111111">#B7CDB4</div><div class="hex" style="top:3442px;height:218px;color:#111111">#7FA392</div><div class="hex" style="top:3660px;height:218px;color:#FFFFFF">#4C7366</div><div class="hex" style="top:3878px;height:218px;color:#FFFFFF">#1C332C</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Date Picker Micro-Detail Comparison</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body {
+    background: #F4F3EF; color: #141413; padding: 44px 52px;
+    display: grid; grid-template-columns: 0.92fr 1.18fr; gap: 36px; align-items: center;
+  }
+  .bad-box {
+    background: #FFFFFF; border: 1px solid #D1D5DB; border-radius: 16px; padding: 30px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.05); opacity: 0.92;
+  }
+  .bad-lbl { font-size: 13px; font-weight: 600; color: #4B5563; margin-bottom: 10px; }
+  .bad-inps { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 18px; }
+  .sel {
+    padding: 11px 12px; border: 1px solid #D1D5DB; border-radius: 8px; background: #F9FAFB;
+    font-size: 13.5px; color: #374151; display: flex; justify-content: space-between;
+  }
+  .bad-cal { border: 1px solid #E5E7EB; border-radius: 10px; padding: 16px; }
+  .bad-cal-hd { display: flex; justify-content: space-between; font-size: 13px; font-weight: 600; color: #6B7280; margin-bottom: 12px; }
+  .bgrid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; font-size: 12px; color: #6B7280; }
+  .bgrid span { padding: 7px 0; border-radius: 4px; }
+  .bgrid span.sel-d { background: #2563EB; color: #fff; font-weight: 700; }
+  .good-box {
+    background: #FFFFFF; border: 1px solid rgba(20,20,19,0.09); border-radius: 26px; padding: 28px;
+    box-shadow: 0 28px 70px rgba(20,20,19,0.11);
+    display: flex; flex-direction: column; gap: 18px;
+  }
+  .nl-bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 13px 16px; border-radius: 14px; background: #FAF9F6;
+    border: 1.5px solid #141413; box-shadow: 0 0 0 4px rgba(20,20,19,0.06);
+  }
+  .nl-txt { font-size: 15px; font-weight: 600; color: #141413; display: flex; align-items: center; gap: 8px; }
+  .nl-parsed { font-size: 12px; font-weight: 600; color: #047857; background: #ECFDF5; border: 1px solid #A7F3D0; padding: 4px 10px; border-radius: 999px; }
+  .good-split { display: grid; grid-template-columns: 188px 1fr; gap: 20px; }
+  .presets { display: flex; flex-direction: column; gap: 6px; border-right: 1px solid #EFECE6; padding-right: 16px; }
+  .pre {
+    display: flex; justify-content: space-between; align-items: center; padding: 10px 12px;
+    border-radius: 11px; font-size: 13px; font-weight: 500; color: #4A4945;
+  }
+  .pre.on { background: #141413; color: #fff; font-weight: 600; }
+  .pre span.k { font-size: 11px; opacity: 0.65; }
+  .cal-hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .cal-hd b { font-size: 15px; font-weight: 700; }
+  .nav-arr { display: flex; gap: 6px; }
+  .nav-arr span { width: 28px; height: 28px; border-radius: 8px; background: #F4F3EF; display: grid; place-items: center; font-size: 12px; font-weight: 700; }
+  .ggrid { display: grid; grid-template-columns: repeat(7, 1fr); row-gap: 6px; text-align: center; font-size: 13px; }
+  .ggrid .dow { font-size: 11px; font-weight: 600; color: #8A8880; padding-bottom: 6px; }
+  .ggrid .d { padding: 9px 0; font-weight: 500; color: #262624; }
+  .ggrid .d.muted { color: #B8B5AC; }
+  .ggrid .d.in { background: #FFF7ED; color: #9A3412; font-weight: 600; }
+  .ggrid .d.edge-l { background: #141413; color: #fff; font-weight: 700; border-radius: 10px 0 0 10px; }
+  .ggrid .d.edge-r { background: #141413; color: #fff; font-weight: 700; border-radius: 0 10px 10px 0; }
+  .cal-foot {
+    display: flex; justify-content: space-between; align-items: center;
+    padding-top: 14px; border-top: 1px solid #EFECE6; font-size: 12px; color: #6E6D68;
+  }
+  .apply-btn { padding: 9px 18px; border-radius: 10px; background: #141413; color: #fff; font-size: 13px; font-weight: 600; }
+
+</style>
+</head>
+<body>
+  <div class="bad-box">
+    <div class="bad-lbl">Start Date (MM / DD / YYYY)</div>
+    <div class="bad-inps">
+      <div class="sel"><span>December</span><span>▾</span></div>
+      <div class="sel"><span>26</span><span>▾</span></div>
+      <div class="sel"><span>2026</span><span>▾</span></div>
+    </div>
+    <div class="bad-lbl">End Date (scroll 14 clicks)</div>
+    <div class="bad-cal">
+      <div class="bad-cal-hd"><span>&lt;</span><span>December 2026</span><span>&gt;</span></div>
+      <div class="bgrid tabular">
+        <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+        <span></span><span></span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+        <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span>
+        <span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
+        <span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span class="sel-d">26</span>
+        <span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+  <div class="good-box">
+    <div class="nl-bar">
+      <div class="nl-txt"><span>⌘</span><span>“Next 10 business days”</span></div>
+      <span class="nl-parsed tabular">Dec 28 → Jan 8</span>
+    </div>
+    <div class="good-split">
+      <div class="presets">
+        <div class="pre"><span>Today</span><span class="k mono">T</span></div>
+        <div class="pre"><span>Next 7 days</span><span class="k mono">W</span></div>
+        <div class="pre on"><span>Next 10 biz days</span><span class="k mono">↵</span></div>
+        <div class="pre"><span>This quarter</span><span class="k mono">Q</span></div>
+        <div class="pre"><span>Custom range</span><span class="k mono">C</span></div>
+      </div>
+      <div>
+        <div class="cal-hd"><b>December 2026 – January 2027</b><div class="nav-arr"><span>‹</span><span>›</span></div></div>
+        <div class="ggrid tabular">
+          <span class="dow">Mo</span><span class="dow">Tu</span><span class="dow">We</span><span class="dow">Th</span><span class="dow">Fr</span><span class="dow">Sa</span><span class="dow">Su</span>
+          <span class="d muted">21</span><span class="d muted">22</span><span class="d muted">23</span><span class="d muted">24</span><span class="d muted">25</span><span class="d">26</span><span class="d">27</span>
+          <span class="d edge-l">28</span><span class="d in">29</span><span class="d in">30</span><span class="d in">31</span><span class="d in">1</span><span class="d in">2</span><span class="d in">3</span>
+          <span class="d in">4</span><span class="d in">5</span><span class="d in">6</span><span class="d in">7</span><span class="d edge-r">8</span><span class="d">9</span><span class="d">10</span>
+          <span class="d">11</span><span class="d">12</span><span class="d">13</span><span class="d">14</span><span class="d">15</span><span class="d">16</span><span class="d">17</span>
+        </div>
+      </div>
+    </div>
+    <div class="cal-foot">
+      <span class="mono">UTC · 10 business days selected</span>
+      <span class="apply-btn">Apply Range</span>
+    </div>
+  </div>
+</body>
+</html>

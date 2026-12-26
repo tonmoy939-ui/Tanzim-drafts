@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Workspace Settings · Hierarchical Vertical Tree</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #0B0B0D; color: #F4F4F5; padding: 28px 34px; display: flex; }
+  .app {
+    flex: 1; background: #111114; border-radius: 20px; border: 1px solid rgba(255,255,255,0.09);
+    display: grid; grid-template-columns: 286px 1fr; overflow: hidden;
+    box-shadow: 0 36px 90px rgba(0,0,0,0.65);
+  }
+  .tree {
+    background: #141418; border-right: 1px solid rgba(255,255,255,0.08); padding: 22px 16px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .tree-top { display: flex; align-items: center; justify-content: space-between; padding: 0 8px 16px; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .ws { font-size: 14px; font-weight: 700; letter-spacing: -0.01em; }
+  .kbd { font-size: 10.5px; color: #A1A1AA; background: rgba(255,255,255,0.06); padding: 3px 7px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.08); }
+  .grp { margin-top: 16px; }
+  .grp-lbl { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #71717A; padding: 0 10px 6px; }
+  .node {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 10px; border-radius: 9px; font-size: 13px; color: #A1A1AA; font-weight: 500;
+  }
+  .node.open { color: #F4F4F5; font-weight: 600; }
+  .branch { margin-left: 16px; padding-left: 12px; border-left: 1px solid rgba(255,255,255,0.1); margin-top: 3px; display: flex; flex-direction: column; gap: 2px; }
+  .leaf { padding: 7px 10px; border-radius: 8px; font-size: 12.5px; color: #8A8A96; display: flex; justify-content: space-between; align-items: center; }
+  .leaf.active {
+    background: rgba(255,255,255,0.1); color: #FFFFFF; font-weight: 600;
+    box-shadow: inset 2px 0 0 #38BDF8;
+  }
+  .tree-foot { padding: 12px 10px 2px; border-top: 1px solid rgba(255,255,255,0.07); font-size: 11.5px; color: #71717A; display: flex; justify-content: space-between; }
+  .pane { padding: 34px 44px; display: flex; flex-direction: column; gap: 24px; }
+  .crumb { font-size: 12px; color: #71717A; display: flex; gap: 8px; align-items: center; }
+  .crumb b { color: #E4E4E7; font-weight: 600; }
+  .pane-hd { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 1px solid rgba(255,255,255,0.08); padding-bottom: 20px; }
+  .pane-hd h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.025em; }
+  .pane-hd p { font-size: 13.5px; color: #8A8A96; margin-top: 5px; }
+  .status-on { padding: 6px 13px; border-radius: 999px; background: rgba(16,185,129,0.15); border: 1px solid rgba(16,185,129,0.35); color: #6EE7B7; font-size: 12px; font-weight: 600; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .fcard { background: #18181D; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 22px; }
+  .fcard h3 { font-size: 14.5px; font-weight: 600; margin-bottom: 6px; }
+  .fcard p { font-size: 12.5px; color: #8A8A96; line-height: 1.5; margin-bottom: 14px; }
+  .f-inp { background: #101014; border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; padding: 11px 14px; font-size: 12.5px; color: #E4E4E7; }
+
+</style>
+</head>
+<body>
+  <div class="app">
+    <aside class="tree">
+      <div>
+        <div class="tree-top"><span class="ws">Zim Cloud</span><span class="kbd mono">⌘K</span></div>
+        <div class="grp">
+          <div class="grp-lbl">Workspace</div>
+          <div class="node"><span>General</span></div>
+          <div class="node"><span>Members &amp; Roles</span><span class="mono" style="font-size:11px;">18</span></div>
+        </div>
+        <div class="grp">
+          <div class="grp-lbl">Access &amp; Security</div>
+          <div class="node open"><span>▾ Security &amp; SSO</span></div>
+          <div class="branch">
+            <div class="leaf active"><span>SAML 2.0 SSO</span><span style="color:#38BDF8;">●</span></div>
+            <div class="leaf"><span>SCIM Provisioning</span></div>
+            <div class="leaf"><span>IP Allowlist</span></div>
+            <div class="leaf"><span>2FA Enforcement</span></div>
+            <div class="leaf"><span>Session Timeout</span></div>
+          </div>
+          <div class="node" style="margin-top:4px;"><span>▸ API Keys &amp; Webhooks</span></div>
+          <div class="node"><span>▸ Audit Log</span></div>
+        </div>
+        <div class="grp">
+          <div class="grp-lbl">Organization</div>
+          <div class="node"><span>▸ Billing &amp; Usage</span></div>
+          <div class="node"><span>▸ Custom Domains</span></div>
+        </div>
+      </div>
+      <div class="tree-foot"><span>All 14 sections indexed</span><span class="mono">[ / ]</span></div>
+    </aside>
+    <main class="pane">
+      <div class="crumb"><span>Workspace</span><span>/</span><span>Security &amp; SSO</span><span>/</span><b>SAML 2.0 SSO</b></div>
+      <div class="pane-hd">
+        <div>
+          <h1>SAML 2.0 Single Sign-On</h1>
+          <p>Enforce enterprise identity authentication and automatic role mapping for @zimgrids.co.</p>
+        </div>
+        <span class="status-on">● Active · Okta</span>
+      </div>
+      <div class="form-grid">
+        <div class="fcard">
+          <h3>Identity Provider Metadata URL</h3>
+          <p>Auto-refreshes signing certificates every 24 hours without downtime.</p>
+          <div class="f-inp mono">https://sso.zimgrids.co/saml/metadata.xml</div>
+        </div>
+        <div class="fcard">
+          <h3>ACS Callback Endpoint</h3>
+          <p>Assertion Consumer Service URL registered with your IdP.</p>
+          <div class="f-inp mono">https://app.zimgrids.co/auth/saml/callback</div>
+        </div>
+        <div class="fcard">
+          <h3>Verified Domains</h3>
+          <p>Email domains routed directly to SAML authentication.</p>
+          <div class="f-inp">zimgrids.co · DNS TXT Verified</div>
+        </div>
+        <div class="fcard">
+          <h3>Just-in-Time Role Mapping</h3>
+          <p>Default workspace permission for newly provisioned members.</p>
+          <div class="f-inp">Editor · Scoped to Design Systems</div>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Mist Garden</title>
+<style>
+  html, body { margin:0; padding:0; width:744px; height:4096px; overflow:hidden; background:#000; }
+  .stage { position:relative; width:744px; height:4096px; overflow:hidden; }
+  .bg, .blob, .silk { position:absolute; }
+  .bg { inset:0; }
+  .silk { left:-20%; width:140%; }
+  .stars { position:absolute; left:0; top:0; width:744px; height:3000px; pointer-events:none; }
+  .grain { position:absolute; inset:0; width:100%; height:100%; opacity:.22; mix-blend-mode:overlay; pointer-events:none; }
+  .mark { position:absolute; left:36px; top:56px; display:flex; gap:10px; }
+  .mark i { display:block; width:28px; height:78px; background:#142018; }
+  .brand { position:absolute; right:48px; top:78px; color:#142018; font-family:"Inter", sans-serif; font-weight:400; font-size:28px; letter-spacing:-0.02em; }
+  .title { position:absolute; left:52px; top:168px; color:#142018; font-family:"Inter", sans-serif; font-weight:500; font-size:118px; line-height:0.92; letter-spacing:-0.045em; }
+  .swatches { position:absolute; left:0; right:0; top:3006px; height:1090px; background:linear-gradient(180deg, #F3F6EE 0%, #F3F6EE 14%, #D5E4C8 26%, #D5E4C8 34%, #A9C9A4 46%, #A9C9A4 54%, #6E9A78 66%, #6E9A78 74%, #2C4A3A 86%, #2C4A3A 100%); }
+  .hex { position:absolute; left:54px; display:flex; align-items:center; font-family:"Inter", sans-serif; font-weight:500; font-size:52px; letter-spacing:-0.02em; }
+</style>
+</head>
+<body>
+<div class="stage">
+  
+      <div class="bg" style="background:linear-gradient(180deg,#E7F0E4 0%,#D5E6D4 35%,#C3DCC8 62%,#E4EFE0 100%)"></div>
+      <div class="blob" style="left:-160px;top:1500px;width:1000px;height:900px;background:radial-gradient(closest-side,rgba(126,176,132,.55),rgba(126,176,132,0) 72%);filter:blur(26px)"></div>
+      <div class="blob" style="left:120px;top:2000px;width:780px;height:780px;background:radial-gradient(closest-side,rgba(232,214,170,.7),rgba(232,214,170,0) 70%);filter:blur(22px)"></div>
+      <div class="blob" style="left:-80px;top:2400px;width:900px;height:640px;background:radial-gradient(closest-side,rgba(90,140,120,.4),rgba(90,140,120,0) 74%);filter:blur(28px)"></div>
+     
+  
+  
+  <div class="mark"><i></i><i></i><i></i></div>
+  <div class="brand">@zimgrids</div>
+  <div class="title">Mist<br>Garden</div>
+  <div class="swatches"></div>
+  <div class="hex" style="top:3006px;height:218px;color:#111111">#F3F6EE</div><div class="hex" style="top:3224px;height:218px;color:#111111">#D5E4C8</div><div class="hex" style="top:3442px;height:218px;color:#111111">#A9C9A4</div><div class="hex" style="top:3660px;height:218px;color:#111111">#6E9A78</div><div class="hex" style="top:3878px;height:218px;color:#FFFFFF">#2C4A3A</div>
+</div>
+</body>
+</html>

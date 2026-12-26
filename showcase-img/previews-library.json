@@ -1,1077 +1,2746 @@
 {
- "version": 1,
- "updated": "2026-12-24T23:13:06.610Z",
- "note": "Tanzim Drafts · UI tab library (permanent append-only archive). Includes 2026-12-24 and 2026-12-25 daily 10-slot runs.",
- "items": [
-  {
-   "id": "showcase-img/ui-slot-01.png",
-   "date": "2026-12-24",
-   "kind": "ui",
-   "slot": "UI Slot 1",
-   "slotKey": "UI Slot 1",
-   "title": "UI Slot 1 · Glassmorphism creator growth dashboard (Figma demo)",
-   "src": "showcase-img/ui-slot-01.png",
-   "url": "./showcase-img/ui-slot-01.png",
-   "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2",
-   "todaySlot": "1",
-   "captions": [
+  "version": 1,
+  "updated": "2026-12-26",
+  "note": "Tanzim Drafts · UI tab library (permanent append-only archive). Includes 2026-12-24 and 2026-12-25 daily 10-slot runs.",
+  "items": [
     {
-     "label": "Draft 1",
-     "text": "Designed this creator growth dashboard using glassmorphism.\n\nFrosted-glass cards over a deep obsidian canvas with subtle cool-toned ambient light, KPI cards with sparklines, a 14-day impressions chart and a top posts list.",
-     "score": 8
+      "id": "showcase-img/ui-slot-01.png",
+      "date": "2026-12-24",
+      "kind": "ui",
+      "slot": "UI Slot 1",
+      "slotKey": "UI Slot 1",
+      "title": "UI Slot 1 · Glassmorphism creator growth dashboard (Figma demo)",
+      "src": "showcase-img/ui-slot-01.png",
+      "url": "./showcase-img/ui-slot-01.png",
+      "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2",
+      "todaySlot": "1",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Designed this creator growth dashboard using glassmorphism.\n\nFrosted-glass cards over a deep obsidian canvas with subtle cool-toned ambient light, KPI cards with sparklines, a 14-day impressions chart and a top posts list.",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "Glassmorphism done right: blur the background, keep a thin 1px light border, and let the color come from behind the cards, not from the cards themselves.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Same dashboard, one rule: every card is translucent white at low opacity with background blur. That is what makes glassmorphism feel like glass instead of fog.",
+          "score": 7
+        }
+      ],
+      "context": "UI demo · Glassmorphism.\nCreator Growth Analytics dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: deep obsidian-midnight architectural canvas (#090B11–#0F1420) with restrained cool-ice, indigo and teal ambient light orbs and a fine grid/noise texture (background redesigned 2026-12-25 after feedback \"I don't like the BG\"); translucent frosted-glass cards with background blur; 1px white highlight borders; clean Inter typography.\nSections: sidebar nav, 7D/30D/90D range switch, 4 KPI cards (followers, impressions, engagement rate, bookmarks) with sparklines, impressions-by-day bar chart, top posts list.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2"
     },
     {
-     "label": "Variant 1",
-     "text": "Glassmorphism done right: blur the background, keep a thin 1px light border, and let the color come from behind the cards, not from the cards themselves.",
-     "score": 8
+      "id": "showcase-img/ui-slot-02.png",
+      "date": "2026-12-24",
+      "kind": "ui",
+      "slot": "UI Slot 2",
+      "slotKey": "UI Slot 2",
+      "title": "UI Slot 2 · Neumorphism AI workflow & habit tracker (Figma demo)",
+      "src": "showcase-img/ui-slot-02.png",
+      "url": "./showcase-img/ui-slot-02.png",
+      "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=4-2",
+      "todaySlot": "2",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Designed this AI workflow and habit tracker in Figma using neumorphism.\n\nOne soft surface (#E6EBF2), raised cards with dual shadows, pressed-in controls, a focus dial, a slider and toggles.",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "Neumorphism in one line: light shadow top-left, soft dark shadow bottom-right, and the same color for the background and the cards. Pressed states just flip the shadows inward.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Soft UI looks calm, but contrast is the trap. Keep text dark and give the active state one strong accent color so users can tell what is on.",
+          "score": 7
+        }
+      ],
+      "context": "UI demo · Neumorphism (soft UI).\nFlowly AI workflow & habit tracker dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: unified cool-light surface #E6EBF2, raised elements with dual drop shadows (light top-left highlight + soft dark bottom-right shadow), inset/pressed wells for the search field, progress track, slider, toggles and week bars, minimal typography with one indigo accent.\nSections: header with search and streak, today's focus dial (72%), stats, daily goal slider, AI workflow steps with status badges, daily habits with toggles, weekly bar chart.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=4-2"
     },
     {
-     "label": "Variant 2",
-     "text": "Same dashboard, one rule: every card is translucent white at low opacity with background blur. That is what makes glassmorphism feel like glass instead of fog.",
-     "score": 7
+      "id": "showcase-img/ui-slot-03-set",
+      "date": "2026-12-24",
+      "kind": "slide-set",
+      "slot": "UI Slot 3",
+      "slotKey": "UI Slot 3",
+      "title": "UI Slot 3 · Before / After · App icons, redesigned to be honest (viral remake)",
+      "src": "showcase-img/ui-slot-03-slide-01.png",
+      "url": "./showcase-img/ui-slot-03-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "3",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "App icons, redesigned to be honest.\n\nBefore: clean icons with tiny badges.\nAfter: Mail says 4,812 unread, Wallet shows $12.40, Storage is 96% full.\n\nSlide 1 before · Slide 2 after.",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "Your apps know exactly how messy things are. Their icons just don't tell you.\n\nSo I redesigned 8 of them to be honest.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: the same 8 app icons, but each one shows the real state inside. Which one hurt the most?",
+          "score": 7
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 3.\nOriginal: \"app icons redesigned to be honest\" by @manu_zurcher, 3.32M views from a 4.6K-follower account.\nhttps://x.com/manu_zurcher/status/2134568451414909347\nSlide 01 (Before): a faithful recreation of the everyday icon grid the concept reacts to: polished icons with small notification badges.\nSlide 02 (After): our remake. The same 8 icons (Mail, Calendar, Cloud Drive, Wallet, Notes, Storage, Health, Messages) show their real state: unread counts, overdue tasks, storage full, balance.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+      "viralSource": {
+        "author": "@manu_zurcher",
+        "url": "https://x.com/manu_zurcher/status/2134568451414909347",
+        "impressions": 3322437,
+        "followers": 4596,
+        "text": "app icons redesigned to be honest"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Original)",
+          "src": "showcase-img/ui-slot-03-slide-01.png",
+          "url": "./showcase-img/ui-slot-03-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Our remake)",
+          "src": "showcase-img/ui-slot-03-slide-02.png",
+          "url": "./showcase-img/ui-slot-03-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/ui-slot-04-set",
+      "date": "2026-12-24",
+      "kind": "slide-set",
+      "slot": "UI Slot 4",
+      "slotKey": "UI Slot 4",
+      "title": "UI Slot 4 · Before / After · Wireframe → final design (viral remake)",
+      "src": "showcase-img/ui-slot-04-slide-01.png",
+      "url": "./showcase-img/ui-slot-04-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "4",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Wireframe → final design.\n\nSame team project dashboard: sidebar, 4 KPIs, chart, task list. The wireframe sets the structure, the final adds hierarchy, color and real content.\n\nSlide 1 wireframe · Slide 2 final.",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "Wireframes aren't ugly. They're just honest about what matters first: structure.\n\nHere's the same dashboard before and after visual design.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: low-fi wireframe vs final UI for a project dashboard. Which stage do you spend more time on?",
+          "score": 7
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 4.\nOriginal format: \"Wireframe to ----- Final design\" by @UxDamini_, 333K views, about 49x the author's follower count.\nhttps://x.com/UxDamini_/status/2122653380019679242\nSlide 01 (Before): low-fidelity wireframe of the Northstar team project dashboard.\nSlide 02 (After): our final design on the same layout: dark sidebar, KPI cards with sparklines, completed-vs-created bar chart, task list with status tags, sprint progress.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+      "viralSource": {
+        "author": "@UxDamini_",
+        "url": "https://x.com/UxDamini_/status/2122653380019679242",
+        "impressions": 333269,
+        "followers": 6820,
+        "text": "Wireframe to ----- Final design"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Original)",
+          "src": "showcase-img/ui-slot-04-slide-01.png",
+          "url": "./showcase-img/ui-slot-04-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Our remake)",
+          "src": "showcase-img/ui-slot-04-slide-02.png",
+          "url": "./showcase-img/ui-slot-04-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/ui-slot-05-set",
+      "date": "2026-12-24",
+      "kind": "slide-set",
+      "slot": "UI Slot 5",
+      "slotKey": "UI Slot 5",
+      "title": "UI Slot 5 · Before / After · How to make scrollbars not suck (viral remake)",
+      "src": "showcase-img/ui-slot-05-slide-01.png",
+      "url": "./showcase-img/ui-slot-05-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "5",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "How to make scrollbars not suck:\n\n* {\n  scrollbar-width: thin;\n  scrollbar-color: gray transparent;\n}\n\nBefore: 17–22px track with arrow buttons. After: 6px rounded thumb, transparent track.",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "The default scrollbar is the loudest small thing on a page.\n\nTwo lines of CSS make it quiet. Before / after with a 3× zoom.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Small UI fix, big difference: thin scrollbars. Save this for your next docs or dashboard layout.",
+          "score": 7
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 5.\nOriginal: \"How to make scrollbars not suck\" by @raunofreiberg, 975K views, 5.2K bookmarks.\nhttps://x.com/raunofreiberg/status/2048057305439039535\nSlide 01 (Before): docs page with a default desktop scrollbar (wide grey track, arrow buttons, hard contrast) plus a 3× zoom and 3 problems.\nSlide 02 (After): our remake with the thin, transparent-track scrollbar, the copy-paste CSS, a 3× zoom and 3 fixes.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+      "viralSource": {
+        "author": "@raunofreiberg",
+        "url": "https://x.com/raunofreiberg/status/2048057305439039535",
+        "impressions": 974985,
+        "followers": 101857,
+        "text": "How to make scrollbars not suck"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Original)",
+          "src": "showcase-img/ui-slot-05-slide-01.png",
+          "url": "./showcase-img/ui-slot-05-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Our remake)",
+          "src": "showcase-img/ui-slot-05-slide-02.png",
+          "url": "./showcase-img/ui-slot-05-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/ui-slot-06-set",
+      "date": "2026-12-24",
+      "kind": "slide-set",
+      "slot": "UI Slot 6",
+      "slotKey": "UI Slot 6",
+      "title": "UI Slot 6 · Before / After · The screen between “Cancel” and cancelled (viral remake)",
+      "src": "showcase-img/ui-slot-06-slide-01.png",
+      "url": "./showcase-img/ui-slot-06-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "6",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "There's one screen between \"Cancel Subscription\" and actually cancelling.\n\nBefore: cancel is buried, guilt copy, a tiny disguised exit.\nAfter: cancel is easy to find, real options (pause, switch, remind), and equal Keep / Cancel buttons.",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "You can keep people who are halfway out the door without tricking them.\n\nShow the end date, offer a real pause, and make both buttons look equal.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: a cancel-subscription flow with dark patterns vs an honest one. Would you stay on the honest version?",
+          "score": 7
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 6.\nOriginal topic: the one screen between \"Cancel Subscription\" and actually cancelling on iOS, by @iwitaly, 282K views.\nhttps://x.com/iwitaly/status/2097709500668989640\nSlide 01 (Before): typical flow on two phone mockups: cancel buried in Settings, then a \"Wait! You'll lose everything!\" screen with a guilt-trip decline link.\nSlide 02 (After): our remake: Cancel visible on the Subscription screen, a \"Before you go\" screen with the end date, pause / switch / remind options, optional reason chips and equal-weight Keep plan / Cancel plan buttons.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+      "viralSource": {
+        "author": "@iwitaly",
+        "url": "https://x.com/iwitaly/status/2097709500668989640",
+        "impressions": 282322,
+        "followers": 4166,
+        "text": "There's one screen between \"Cancel Subscription\" and actually cancelling on iOS."
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Original)",
+          "src": "showcase-img/ui-slot-06-slide-01.png",
+          "url": "./showcase-img/ui-slot-06-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Our remake)",
+          "src": "showcase-img/ui-slot-06-slide-02.png",
+          "url": "./showcase-img/ui-slot-06-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/ui-slot-07-set",
+      "date": "2026-12-24",
+      "kind": "slide-set",
+      "slot": "UI Slot 7",
+      "slotKey": "UI Slot 7",
+      "title": "UI Slot 7 · Before / After · Footer section redesign (viral remake)",
+      "src": "showcase-img/ui-slot-07-slide-01.png",
+      "url": "./showcase-img/ui-slot-07-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "7",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Footer section, before and after.\n\nBefore: 6 columns of tiny grey underlined links.\nAfter: a closing CTA, 4 clear link groups, newsletter, live status and an oversized wordmark.",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "The footer is the last thing people see. Most sites treat it like a sitemap.\n\nGive it one job: tell people what to do next.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after footer redesign. What's the one thing every good footer needs?",
+          "score": 7
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 7.\nOriginal: \"My favorite footer section I've made so far\" by @elayadesigns, 192K views, 3.5K bookmarks.\nhttps://x.com/elayadesigns/status/2101943446789673427\nSlide 01 (Before): generic Ledgerly footer with six columns of small grey links.\nSlide 02 (After): our remake: dark footer with a closing CTA band (Book a demo / Start free trial), brand + newsletter, four link groups with badges, system status and a large background wordmark.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
+      "viralSource": {
+        "author": "@elayadesigns",
+        "url": "https://x.com/elayadesigns/status/2101943446789673427",
+        "impressions": 191684,
+        "followers": 9157,
+        "text": "My favorite footer section I've made so far."
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Original)",
+          "src": "showcase-img/ui-slot-07-slide-01.png",
+          "url": "./showcase-img/ui-slot-07-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Our remake)",
+          "src": "showcase-img/ui-slot-07-slide-02.png",
+          "url": "./showcase-img/ui-slot-07-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/ui-slot-08-set",
+      "date": "2026-12-24",
+      "kind": "slide-set",
+      "slot": "UI Slot 8",
+      "slotKey": "UI Slot 8",
+      "title": "UI Slot 8 · One-line visual concept · SaaS pricing, redesigned to be honest",
+      "src": "showcase-img/ui-slot-08-slide-01.png",
+      "url": "./showcase-img/ui-slot-08-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "8",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "SaaS pricing, redesigned to be honest.\n\nLeft: \"$0 today*\" with the real price in the footnotes.\nRight: $49 / month, trial terms, tax and the cancel path, all up front.",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "Same plan. Same price.\n\nOne pricing card hides the cost. The other one says it out loud.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Honest pricing converts slower on day one and keeps customers longer. Which card would you trust?",
+          "score": 7
+        }
+      ],
+      "context": "One-Line Visual Concept / Clever UI · UI Slot 8.\nConcept: \"SaaS pricing, redesigned to be honest\", a punchy side-by-side built for shares and quotes from a small account, in the format of the viral \"app icons redesigned to be honest\" posts.\nSlide 01: typical SaaS pricing card (dark patterns) vs honest pricing card.\nSlide 02: the 4 tricks on the dark-pattern card: \"$0 today\", fake countdown, \"cancel anytime\" by email only, guilt-trip decline.\nSlide 03: the 4 honest answers: real monthly price, plain trial terms, tax included, named cancel path.\nFormat: 3-slide set, 1440×900 each, exported at 4x (5760×3600).",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Side by side",
+          "src": "showcase-img/ui-slot-08-slide-01.png",
+          "url": "./showcase-img/ui-slot-08-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · Dark pattern breakdown",
+          "src": "showcase-img/ui-slot-08-slide-02.png",
+          "url": "./showcase-img/ui-slot-08-slide-02.png"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · Honest version breakdown",
+          "src": "showcase-img/ui-slot-08-slide-03.png",
+          "url": "./showcase-img/ui-slot-08-slide-03.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/ui-slot-09.png",
+      "date": "2026-12-24",
+      "kind": "ui",
+      "slot": "UI Slot 9",
+      "slotKey": "UI Slot 9",
+      "title": "UI Slot 9 · Micro-detail fix · How to make input fields not suck",
+      "src": "showcase-img/ui-slot-09.png",
+      "url": "./showcase-img/ui-slot-09.png",
+      "figmaUrl": "",
+      "todaySlot": "9",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "How to make input fields not suck:\n\n1. Keep a visible label\n2. Use a clear focus ring\n3. Full-contrast typed text\n4. Error copy that says how to fix it\n5. Readable disabled state with a reason",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "Most input fields fail in the states nobody designs: focus, error and disabled.\n\nBad vs good, 5 states, side by side.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Input field checklist: label, focus ring, contrast, helpful error, honest disabled state. Save it for your next form.",
+          "score": 7
+        }
+      ],
+      "context": "Micro-Detail Fix (test format) · UI Slot 9.\nZoomed-in \"how to make X not suck\" component breakdown: one text input across 5 states (Default, Focus, Filled, Error, Disabled), Before vs After, plus a \"What changed\" panel with the focus-visible CSS.\nFormat inspired by the \"How to make scrollbars not suck\" hook.\nSingle image, 1440×900, exported at 4x (5760×3600)."
+    },
+    {
+      "id": "showcase-img/ui-slot-10.png",
+      "date": "2026-12-24",
+      "kind": "ui",
+      "slot": "UI Slot 10",
+      "slotKey": "UI Slot 10",
+      "title": "UI Slot 10 · Era comparison · Settings page: 2012 vs 2026",
+      "src": "showcase-img/ui-slot-10.png",
+      "url": "./showcase-img/ui-slot-10.png",
+      "figmaUrl": "",
+      "todaySlot": "10",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Settings page: 2012 vs 2026.\n\n2012: glossy gradients, bevels, blue headers, radio buttons.\n2026: flat surfaces, whitespace, toggles, clear hierarchy.\n\nWhich one was easier to use?",
+          "score": 8
+        },
+        {
+          "label": "Variant 1",
+          "text": "2012 UI tried to look like physical buttons. 2026 UI tries to disappear.\n\nSame settings page, fourteen years apart.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "2012 or 2026: which settings page would you rather use? Reply with one.",
+          "score": 7
+        }
+      ],
+      "context": "Era Comparison (test format) · UI Slot 10.\nThen / now comparison of the same CloudNotes settings page: a 2012-style glossy, gradient, beveled web UI vs a 2026-style flat, spacious account settings UI. Built to spark replies (\"Which era's settings page was easier to use?\").\nSingle image, 1440×900, exported at 4x (5760×3600)."
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-01.png",
+      "date": "2026-12-25",
+      "kind": "ui",
+      "slot": "UI Slot 1",
+      "slotKey": "UI Slot 1",
+      "title": "UI Slot 1 · Liquid Glass · Studio Treasury Command Center (2026 latest style)",
+      "src": "showcase-img/2026-12-25/ui-slot-01.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-01.png",
+      "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ",
+      "todaySlot": "1",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Designed a studio treasury command center in 2026 Liquid Glass.\n\nTranslucent refractive panels over a deep twilight canvas, automated tax vaults, live virtual card controls, and an 18.6-month runway ring.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "The secret to Liquid Glass that stays readable: keep the top 1px specular highlight crisp, let ambient color come from behind the cards, and never blur the numbers.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Latest-style finance UI study: floating glass rail + tabular numerals + automated smart vaults. Would you use a banking dashboard that looks like this?",
+          "score": 8
+        }
+      ],
+      "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-25).\nLiquid Glass Personal Finance & Studio Treasury Command Center, 1440×900, exported at 4x (5760×3600).\nStyle: deep twilight-slate backdrop with subtle cyan/teal/indigo atmospheric orbs, refractive frosted cards with 1px specular top borders, tabular Inter numerals.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG."
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-02.png",
+      "date": "2026-12-25",
+      "kind": "ui",
+      "slot": "UI Slot 2",
+      "slotKey": "UI Slot 2",
+      "title": "UI Slot 2 · Classic 2011 Skeuomorphic · Leather & Linen Studio Invoice Ledger (old style)",
+      "src": "showcase-img/2026-12-25/ui-slot-02.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-02.png",
+      "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ",
+      "todaySlot": "2",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Brought back 2011 skeuomorphism for a studio invoice ledger.\n\nStitched saddle-leather sidebar, brushed aluminum toolbar, woven linen canvas, flip-clock billable timer, and a stamped paper invoice.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Unpopular opinion: 2011 Mac apps had more soul than 90% of flat SaaS dashboards shipped today.\n\nBuilt this tactile invoice ledger to see if the craft still holds up.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Old-style UI study: leather, linen, brushed metal, and a physical flip-counter timer. Do you miss tactile software or are you glad it's gone?",
+          "score": 8
+        }
+      ],
+      "context": "Old-Style Premium UI · UI Slot 2 (2026-12-25).\nClassic 2011 Skeuomorphic Studio Invoice & Time Ledger, 1440×900, exported at 4x (5760×3600).\nStyle: stitched saddle-leather client sidebar, brushed aluminum macOS titlebar with recessed buttons, woven linen background, crisp cream paper invoice with green PAID stamp and flip-clock session timer.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG."
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-03-set",
+      "date": "2026-12-25",
+      "kind": "slide-set",
+      "slot": "UI Slot 3",
+      "slotKey": "UI Slot 3",
+      "title": "UI Slot 3 · Before / After · UI that ages with brass patina (viral remake)",
+      "src": "showcase-img/2026-12-25/ui-slot-03-slide-01.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-03-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "3",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "What if your UI aged with use?\n\nSlide 1: normal digital toggles — click #1 and click #48,000 look identical.\nSlide 2: matte ceramic switches that slowly wear down to warm brushed brass.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Physical tools earn patina. Software stays sterile forever.\n\nRedesigned a toggle switch across 4 stages: Day 1 → Day 90 → Year 1 → Year 5 (48,210 clicks).",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: standard flat switches vs heirloom toggles that reveal brass where your thumb lands most.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 3 (2026-12-25).\nOriginal: \"UI, but it ages: switch\" by @flornkm, 6.01M views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2099530361873051745\nSlide 01 (Before): standard flat green toggles across 4 time periods.\nSlide 02 (After): our tactile patina remake showing matte ceramic wearing down to warm brushed brass at 48,210 clicks.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2099530361873051745",
+        "impressions": 6014946,
+        "followers": 13081,
+        "text": "UI, but it ages: switch"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Standard Flat Switches)",
+          "src": "showcase-img/2026-12-25/ui-slot-03-slide-01.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-03-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Tactile Patina Remake)",
+          "src": "showcase-img/2026-12-25/ui-slot-03-slide-02.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-03-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-04-set",
+      "date": "2026-12-25",
+      "kind": "slide-set",
+      "slot": "UI Slot 4",
+      "slotKey": "UI Slot 4",
+      "title": "UI Slot 4 · Before / After · What if your UI had physical mass? (viral remake)",
+      "src": "showcase-img/2026-12-25/ui-slot-04-slide-01.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-04-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "4",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "What if your UI had physical mass?\n\nBefore: renaming a folder and wiring $142,500 look and feel identical.\nAfter: light edits float at 12g, prod deploys carry 850g, and irreversible wires sink into the canvas at 4.2kg.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "High-stakes buttons should feel heavy.\n\nMapped interaction weight to real consequence: 12g tap → 850g slide → 4.2kg hold-for-1.5s.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: weightless SaaS cards vs a gravitational UI system where risk has real visual mass.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 4 (2026-12-25).\nOriginal: \"What if your UI had physical mass?\" by @flornkm, 937K views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2025991708429979780\nSlide 01 (Before): three identical flat cards (Rename Folder, Prod Deploy, $142.5K Wire).\nSlide 02 (After): our gravitational mass remake (12g feather, 850g dense, 4.2kg anchored hold-to-authorize).\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2025991708429979780",
+        "impressions": 937454,
+        "followers": 13081,
+        "text": "What if your UI had physical mass?"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Weightless SaaS Cards)",
+          "src": "showcase-img/2026-12-25/ui-slot-04-slide-01.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-04-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Gravitational Mass System)",
+          "src": "showcase-img/2026-12-25/ui-slot-04-slide-02.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-04-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-05-set",
+      "date": "2026-12-25",
+      "kind": "slide-set",
+      "slot": "UI Slot 5",
+      "slotKey": "UI Slot 5",
+      "title": "UI Slot 5 · Before / After · Messaging that heals typos after sending (viral remake)",
+      "src": "showcase-img/2026-12-25/ui-slot-05-slide-01.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-05-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "5",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "What if messages silently fixed your typos 400ms after you hit send?\n\nBefore: three awkward *correction pings.\nAfter: Quiet Fix heals obvious slips inline with a subtle dotted underline and tap-to-diff.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Nobody wants three notifications just because you typed 'teh' instead of 'the'.\n\nRedesigned post-send typo healing with a 3-second grace window and transparent tap-to-diff.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: asterisk correction clutter vs calm post-send typo healing. Would you turn Quiet Fix on?",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 5 (2026-12-25).\nOriginal: \"What if iMessage fixes your typos after you sent them?\" by @flornkm, 750K views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2054586464667938880\nSlide 01 (Before): typical thread cluttered with *the and *15 mins follow-up messages.\nSlide 02 (After): our Quiet Fix remake with inline shimmer healing, tap-to-diff pill, and 3 UX rules.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2054586464667938880",
+        "impressions": 750502,
+        "followers": 13081,
+        "text": "What if iMessage fixes your typos after you sent them?"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Asterisk Correction Clutter)",
+          "src": "showcase-img/2026-12-25/ui-slot-05-slide-01.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-05-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Silent Post-Send Typo Healing)",
+          "src": "showcase-img/2026-12-25/ui-slot-05-slide-02.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-05-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-06-set",
+      "date": "2026-12-25",
+      "kind": "slide-set",
+      "slot": "UI Slot 6",
+      "slotKey": "UI Slot 6",
+      "title": "UI Slot 6 · Before / After · What if you could see what you copied? (viral remake)",
+      "src": "showcase-img/2026-12-25/ui-slot-06-slide-01.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-06-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "6",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "You press ⌘C five times because your clipboard is invisible.\n\nRedesigned it as a live corner HUD: color swatches, clean URLs, auto-masked API keys, and ⌘1/⌘2/⌘3 instant paste.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "How is it 2026 and desktop OSes still don't show you what's sitting on your clipboard?\n\nBefore / after: blind ⌘C vs a Visible Clipboard Dock with secret shielding.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "One small OS micro-HUD that prevents pasting an old API key into a client channel.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 6 (2026-12-25).\nOriginal: \"What if you could see what you copied?\" by @flornkm, 258K views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2061831957089321117\nSlide 01 (Before): blind ⌘C buffer and accidental secret paste.\nSlide 02 (After): our Visible Clipboard Dock HUD with live color swatch, stripped link, and auto-masked secret shield.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2061831957089321117",
+        "impressions": 258382,
+        "followers": 13081,
+        "text": "What if you could see what you copied?"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (The Invisible Clipboard)",
+          "src": "showcase-img/2026-12-25/ui-slot-06-slide-01.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-06-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Visible Clipboard Dock HUD)",
+          "src": "showcase-img/2026-12-25/ui-slot-06-slide-02.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-06-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-07-set",
+      "date": "2026-12-25",
+      "kind": "slide-set",
+      "slot": "UI Slot 7",
+      "slotKey": "UI Slot 7",
+      "title": "UI Slot 7 · Before / After · One-tap 'Undo Refresh' pill (viral remake)",
+      "src": "showcase-img/2026-12-25/ui-slot-07-slide-01.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-07-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "7",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Accidental pull-to-refresh is the most annoying bug in mobile UX.\n\nBefore: the post you were reading vanishes forever.\nAfter: a 6-second frosted pill restores your exact scroll position and names the post you left.\n\nInspired by @benjitaylor.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Every feed app should freeze the previous scroll snapshot for 30 seconds on refresh.\n\nOne tap on 'Undo refresh · Return to @alex_design's post' brings it back in 1 frame.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: lost feed scroll vs One-Tap Undo Refresh. What other quality-of-life mobile fix should be mandatory?",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 7 (2026-12-25).\nOriginal: \"We're exploring an 'Undo refresh' feature...\" by @benjitaylor, 709K views.\nhttps://x.com/benjitaylor/status/2126721158783680626\nSlide 01 (Before): accidental refresh wiping out a post mid-sentence.\nSlide 02 (After): our One-Tap Undo Refresh frosted pill with author context + 3-step implementation spec.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
+      "viralSource": {
+        "author": "@benjitaylor",
+        "url": "https://x.com/benjitaylor/status/2126721158783680626",
+        "impressions": 709227,
+        "followers": 238368,
+        "text": "We’re exploring an ‘Undo refresh’ feature, which lets you easily go back to what you were just looking at in one tap."
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Accidental Pull-to-Refresh)",
+          "src": "showcase-img/2026-12-25/ui-slot-07-slide-01.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-07-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (One-Tap Undo Refresh Pill)",
+          "src": "showcase-img/2026-12-25/ui-slot-07-slide-02.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-07-slide-02.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-08-set",
+      "date": "2026-12-25",
+      "kind": "slide-set",
+      "slot": "UI Slot 8",
+      "slotKey": "UI Slot 8",
+      "title": "UI Slot 8 · One-line visual concept · Loading screens, redesigned to be honest",
+      "src": "showcase-img/2026-12-25/ui-slot-08-slide-01.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-08-slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "8",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Loading screens, redesigned to be honest.\n\nSlide 1: what apps say ('Almost there…' at 99%)\nSlide 2: what the backend is actually doing\nSlide 3: how to design transparent progress UI that users actually trust.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "'Optimizing your workspace' is corporate for 'waiting on an unindexed SQL query.'\n\n3 slides: the lie, the honest version, and the real UX fix.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Named stages + elapsed time + a working Cancel button cut perceived wait time by ~35%. Stop shipping fake 99% bars.",
+          "score": 8
+        }
+      ],
+      "context": "One-Line Visual Concept · UI Slot 8 (2026-12-25).\n\"Loading screens, redesigned to be honest\" — 3-slide punchy breakout format.\nSlide 01: The polite corporate lies ('Almost there...', stuck at 99%).\nSlide 02: Honest engineering truth (slow SQL JOIN, 14.2MB fonts, cold start).\nSlide 03: Transparent Progress UI pattern (named steps, real elapsed seconds, working Cancel, background-notify toggle).\nFormat: 3-slide set, 1440×900 each, 4x (5760×3600).",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · What Apps Say (The Lie)",
+          "src": "showcase-img/2026-12-25/ui-slot-08-slide-01.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-08-slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · Honest Engineering Truth",
+          "src": "showcase-img/2026-12-25/ui-slot-08-slide-02.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-08-slide-02.png"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · Transparent Progress UI (The Fix)",
+          "src": "showcase-img/2026-12-25/ui-slot-08-slide-03.png",
+          "url": "./showcase-img/2026-12-25/ui-slot-08-slide-03.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-09.png",
+      "date": "2026-12-25",
+      "kind": "ui",
+      "slot": "UI Slot 9",
+      "slotKey": "UI Slot 9",
+      "title": "UI Slot 9 · Micro-detail fix · How to make Empty States not suck",
+      "src": "showcase-img/2026-12-25/ui-slot-09.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-09.png",
+      "figmaUrl": "",
+      "todaySlot": "9",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "How to make Empty States not suck:\n\n1. Ghost preview rows so users see the layout\n2. Outcome copy instead of 'No data found'\n3. One primary CTA + a 'Load 5 sample rows' escape hatch\n4. Subtle keyboard shortcut hint",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "'No data found' is the fastest way to kill onboarding momentum.\n\nBefore vs After: 4 micro-details that turn a dead screen into activation.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Empty state checklist: ghost preview, outcome copy, sample sandbox, keyboard hint. Bookmark for your next SaaS dashboard.",
+          "score": 8
+        }
+      ],
+      "context": "Micro-Detail Fix · UI Slot 9 (2026-12-25).\nZoomed-in \"How to make Empty States not suck\" component breakdown comparing a cold 'No data found' box against a high-momentum empty state with ghost rows, outcome copy, sample data button, and keyboard shortcut hint.\nSingle image, 1440×900, 4x (5760×3600)."
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-10.png",
+      "date": "2026-12-25",
+      "kind": "ui",
+      "slot": "UI Slot 10",
+      "slotKey": "UI Slot 10",
+      "title": "UI Slot 10 · AI Workflow UI · Pull Request for Design Tokens (Figma + AI diff review)",
+      "src": "showcase-img/2026-12-25/ui-slot-10.png",
+      "url": "./showcase-img/2026-12-25/ui-slot-10.png",
+      "figmaUrl": "",
+      "todaySlot": "10",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "What if AI design edits opened as a Pull Request instead of overwriting your Figma canvas?\n\nSide-by-side visual diff, exact token deltas, WCAG AA check, and per-layer Accept / Reject.\n\nWould you use this or keep tweaking by hand?",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "The reason designers don't trust AI in Figma: it mutates 14 frames silently.\n\nConcept: a Git-style visual diff review for design tokens so the designer keeps final taste.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "AI + Figma workflow idea: let the agent audit contrast and hardcoded px values, then review every change like a code PR.",
+          "score": 8
+        }
+      ],
+      "context": "AI Workflow UI · UI Slot 10 (2026-12-25).\n\"Pull Request for Design Tokens\" — AI + Figma visual diff review concept built to spark designer replies.\nShows 14 frames audited, 6 proposed token fixes, side-by-side Before (hardcoded 3.1:1) vs After (bound tokens, WCAG AA 7.2:1), and granular Reject / Accept & Bind Tokens controls.\nSingle image, 1440×900, 4x (5760×3600)."
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-11-set",
+      "date": "2026-12-25",
+      "kind": "slide-set",
+      "slot": "UI Slot 11",
+      "slotKey": "UI Slot 11",
+      "title": "UI Slot 11 · Sidebar design · 13-slide carousel",
+      "src": "showcase-img/2026-12-25/sidebar-slides/slide-01.png",
+      "url": "./showcase-img/2026-12-25/sidebar-slides/slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "11",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Sidebar design, in 13 slides.\n\nThe left edge decides how fast people move. Group by the job, make one active row impossible to miss, keep the same order in the rail and the expanded sidebar, and pin the person to the footer.\n\nSave the checklist on the last slide.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Most sidebars fail in the quiet details: badges on every row, a third level of nesting, shortcuts that shout, a drawer that reshuffles the order.\n\n13 slides on the sidebar patterns that keep navigation calm.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "A sidebar is a map of the product.\n\nSwitcher above search. Two levels of nesting, max. Badges only when something is waiting. Same order on the collapsed rail and the mobile drawer.\n\nWhich of these does your sidebar break?",
+          "score": 8
+        }
+      ],
+      "context": "Sidebar design slide set · UI Slot 11 (2026-12-25).\nOriginal 13-image carousel on sidebar design, requested by Tanzim from 5 sidebar reference posts.\nReferences and aspect ratios:\n@zahragr8r · 8 images · 640×2080 · 4:13\nhttps://x.com/zahragr8r/status/2135598779047010314\n@_heyrico · 12 images · 1280×4000 · 8:25\nhttps://x.com/_heyrico/status/2134665689290182668\n@halal_lab · 5 images · 2390×4096 · about 7:12\nhttps://x.com/halal_lab/status/2135985724453441603\n@noman_huge · 5 images · 1149×2406 · about 1:2.09\nhttps://x.com/noman_huge/status/2134958731473641950\n@dobroslav_dev · 10 images · 1258×4096 · about 4:13\nhttps://x.com/dobroslav_dev/status/2133953775572595088\nChosen format: 4:13 tall portrait, matching the dominant reference ratio. Each slide is 1080×3510 designed, exported at 3x (3240×10530).\nOutline:\n01 Cover · The left edge decides how fast people move\n02 Hierarchy and grouping\n03 Active state clarity\n04 Icon and label alignment\n05 Collapsed rail vs expanded width\n06 Workspace switcher and search placement\n07 Nested tree depth limit\n08 Badge and counter restraint\n09 Footer and profile anchoring\n10 Light vs dark contrast\n11 Keyboard shortcut hints\n12 Responsive drawer behavior\n13 Takeaway checklist · @Tanzim939\nStyle: warm paper canvas, Fraunces headlines, persimmon accent, original Northline and Fieldnote sidebar mockups. No slot labels or meta headers baked into the slides.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Cover · The left edge decides how fast people move",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-01.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · Hierarchy and grouping · Group by the job, not the alphabet",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-02.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-02.png"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · Active state · One row should be impossible to miss",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-03.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-03.png"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04 · Icon and label alignment · One column for icons, one edge for labels",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-04.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-04.png"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05 · Collapsed rail and expanded width · Two widths, one order",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-05.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-05.png"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06 · Workspace switcher and search · Identity first, then a way to find",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-06.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-06.png"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07 · Nested trees · Stop nesting at two levels",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-07.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-07.png"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08 · Badges and counters · A badge means something is waiting",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-08.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-08.png"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09 · Footer and profile · Anchor the person at the bottom",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-09.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-09.png"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10 · Light and dark contrast · Contrast is part of the structure",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-10.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-10.png"
+        },
+        {
+          "index": 11,
+          "title": "Slide 11 · Keyboard shortcuts · Show the shortcut, don't shout it",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-11.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-11.png"
+        },
+        {
+          "index": 12,
+          "title": "Slide 12 · Responsive drawer · On a small screen, keep the same order",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-12.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-12.png"
+        },
+        {
+          "index": 13,
+          "title": "Slide 13 · Takeaway · Sidebar design checklist",
+          "src": "showcase-img/2026-12-25/sidebar-slides/slide-13.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides/slide-13.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-25/ui-slot-12-set",
+      "date": "2026-12-25",
+      "kind": "slide-set",
+      "slot": "UI Slot 12",
+      "slotKey": "UI Slot 12",
+      "title": "UI Slot 12 · Sidebar design · Dark-mode architecture · 13-slide carousel",
+      "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png",
+      "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png",
+      "figmaUrl": "",
+      "todaySlot": "12",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Dark sidebar design, in 13 slides.\n\nA dark sidebar should feel like structure, not a shadow. Keep one row height, put the command field under the workspace, and let pinned favorites stay above the scrolling list.\n\nThe checklist is on the last slide.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Obsidian navigation has its own rules.\n\nHairlines instead of heavy fills. One cool accent for the active row. Status dots only where the state changes a decision. A collapsed rail that still names itself on hover.\n\n13 slides on dark-mode sidebar architecture.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Switching workspaces should not rebuild the map.\n\nPins stay put. The edge can be dragged, and the width stays. Plan usage sits in the footer, not in the nav. Empty groups hide their heading.\n\nWhich of these does your dark sidebar miss?",
+          "score": 8
+        }
+      ],
+      "context": "Sidebar design slide set · UI Slot 12 (2026-12-25).\nSecond 13-image carousel on sidebar design, a distinct dark-mode variant of Slot 11.\nFormat: 4:13 tall portrait, same as Slot 11. Each slide is 1080×3510 designed, exported at 3x (3240×10530).\nOutline:\n01 Cover · A dark sidebar should feel like structure, not a shadow\n02 Spatial rhythm · Repeat one row height. Let the gaps do the grouping\n03 Command palette · Search is a jump, not a filter buried in a list\n04 Workspace switching · Switching tenants should not rebuild the map\n05 Pinned and scrolling · Pin the few. Let the rest scroll\n06 Status and presence · A dot is enough when the state is live\n07 Hover and focus · Hover lifts. Focus draws a ring\n08 Collapsed rail · Icons alone need a name on hover\n09 Split-pane resize · The edge should be draggable, and it should remember\n10 Footer quota · Plan usage belongs in the footer, not the nav\n11 Empty groups · If a group has nothing in it, hide the heading\n12 Density · Compact rows still need a target you can hit\n13 Takeaway · Build the dark sidebar as a system · @Tanzim939\nStyle: obsidian dark canvas, geometric sans headlines, monospace micro-labels, electric blue and mint accents, original Lumen treasury sidebar mockups. No slot labels or meta headers baked into the slides.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Cover · A dark sidebar should feel like structure, not a shadow",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · Spatial rhythm · Repeat one row height. Let the gaps do the grouping",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-02.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-02.png"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · Command palette · Search is a jump, not a filter buried in a list",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-03.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-03.png"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04 · Workspace switching · Switching tenants should not rebuild the map",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-04.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-04.png"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05 · Pinned and scrolling · Pin the few. Let the rest scroll",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-05.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-05.png"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06 · Status and presence · A dot is enough when the state is live",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-06.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-06.png"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07 · Hover and focus · Hover lifts. Focus draws a ring",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-07.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-07.png"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08 · Collapsed rail · Icons alone need a name on hover",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-08.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-08.png"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09 · Split-pane resize · The edge should be draggable, and it should remember",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-09.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-09.png"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10 · Footer quota · Plan usage belongs in the footer, not the nav",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-10.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-10.png"
+        },
+        {
+          "index": 11,
+          "title": "Slide 11 · Empty groups · If a group has nothing in it, hide the heading",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-11.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-11.png"
+        },
+        {
+          "index": 12,
+          "title": "Slide 12 · Density · Compact rows still need a target you can hit",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-12.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-12.png"
+        },
+        {
+          "index": 13,
+          "title": "Slide 13 · Takeaway · Build the dark sidebar as a system",
+          "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-13.png",
+          "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-13.png"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-01.png",
+      "date": "2026-12-26",
+      "kind": "ui",
+      "slot": "UI Slot 1",
+      "slotKey": "UI Slot 1",
+      "title": "UI Slot 1 · Spatial Bento · AI Product Research & Signal Hub (2026 latest style)",
+      "src": "showcase-img/2026-12-26/ui-slot-01.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-01.html",
+      "figmaUrl": "",
+      "todaySlot": "1",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Designed an AI product research & signal hub in 2026 Spatial Bento.\n\nWarm alabaster canvas, razor-sharp 1px hairlines, live friction clusters, and interview quotes that link straight to roadmap priority.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Light-mode SaaS doesn’t have to look clinical.\n\nSwap pure #FFFFFF backgrounds for warm #F4F3EF stone, keep cards crisp, and let one high-contrast orange bar carry the eye.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Latest-style dashboard study: 12-week signal density chart + impact-scored friction clusters + verified user quotes. Clean enough to live in all day?",
+          "score": 8
+        }
+      ],
+      "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-26).\nSpatial Bento AI Product Research & Signal Hub for Zim Studio, 1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free."
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-02.png",
+      "date": "2026-12-26",
+      "kind": "ui",
+      "slot": "UI Slot 2",
+      "slotKey": "UI Slot 2",
+      "title": "UI Slot 2 · Classic 2009 Mac OS X Aqua · Studio Type & Glyph Inspector (old style)",
+      "src": "showcase-img/2026-12-26/ui-slot-02.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-02.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-02.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-02.html",
+      "figmaUrl": "",
+      "todaySlot": "2",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Rebuilt a 2009 Mac OS X Aqua Type Specimen Inspector.\n\nBrushed-metal titlebar, glossy blue pill CTA, pinstripe specimen well, and recessed linen sidebar. Old-school craft had serious weight.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Hot take: 2009 desktop software made every button look clickable without needing a hover state.\n\nStudied classic Aqua specular gradients + beveled glyph cells in this Type Book concept.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Old-style UI study: Aqua traffic lights, glossy segmented controls, and optical kerning sliders. Would you miss flat UI if apps felt this tactile again?",
+          "score": 8
+        }
+      ],
+      "context": "Old-Style Premium UI · UI Slot 2 (2026-12-26).\nClassic 2009 Mac OS X Aqua Type & Glyph Specimen Inspector for Zim Foundry, 1440×900 exported at 4x (5760×3600) with standalone HTML source."
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-03-set",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 3",
+      "slotKey": "UI Slot 3",
+      "title": "UI Slot 3 · Before / After · Not every error needs a message, sometimes a nudge is enough (viral remake)",
+      "src": "showcase-img/2026-12-26/ui-slot-03-slide-01.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-03-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-03-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-03-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "3",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Not every form error needs a screaming red banner.\n\nSlide 1: 3 red validation boxes + a dead submit button.\nSlide 2: a gentle amber nudge + one-click ‘Use max $4,250’ chip.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Most error states punish the user instead of helping them finish.\n\nBefore / after: turning ‘Error 509: Insufficient funds’ into a one-tap autofix.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Good form UX doesn’t lecture you in red—it nudges the exact field and hands you the fix.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 3 (2026-12-26).\nOriginal: \"Tip: not every error needs a message. Sometimes a nudge is enough\" by @flornkm (401.7K views, 4.6K likes).\nhttps://x.com/flornkm/status/2072346223189631437",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2072346223189631437",
+        "impressions": 401710,
+        "likes": 4619,
+        "text": "Tip: not every error needs a message. Sometimes a nudge is enough"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Harsh Red Error Banner)",
+          "src": "showcase-img/2026-12-26/ui-slot-03-slide-01.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-03-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-03-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-03-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Calm Tactile Nudge + Autofix)",
+          "src": "showcase-img/2026-12-26/ui-slot-03-slide-02.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-03-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-03-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-03-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-04-set",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 4",
+      "slotKey": "UI Slot 4",
+      "title": "UI Slot 4 · Before / After · Switches feel better when they stretch on press (viral remake)",
+      "src": "showcase-img/2026-12-26/ui-slot-04-slide-01.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-04-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-04-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-04-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "4",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Switches feel 10x better when the thumb stretches on press.\n\nSlide 1: rigid binary toggles with zero press state.\nSlide 2: elastic hardware switches showing resting, 1.47x press stretch, and spring recoil.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "The smallest micro-interaction upgrade you can ship today: widen the toggle knob by 40% on pointer-down before it snaps across.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: lifeless flat switches vs tactile spring-physics controls you actually want to click.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 4 (2026-12-26).\nOriginal: \"Switches feel better when they stretch on press\" by @flornkm (340.8K views, 2.4K likes).\nhttps://x.com/flornkm/status/2089749302960615875",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2089749302960615875",
+        "impressions": 340837,
+        "likes": 2385,
+        "text": "Switches feel better when they stretch on press"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Rigid Binary Toggles)",
+          "src": "showcase-img/2026-12-26/ui-slot-04-slide-01.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-04-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-04-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-04-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Elastic Press-Stretch Switches)",
+          "src": "showcase-img/2026-12-26/ui-slot-04-slide-02.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-04-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-04-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-04-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-05-set",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 5",
+      "slotKey": "UI Slot 5",
+      "title": "UI Slot 5 · Before / After · Vertical tree navigation vs overflowing horizontal tabs (viral remake)",
+      "src": "showcase-img/2026-12-26/ui-slot-05-slide-01.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-05-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-05-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-05-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "5",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Stop cramming 15 settings into horizontal tabs.\n\nSlide 1: overflowing two-row tab soup.\nSlide 2: collapsible vertical tree with clear hierarchy, breadcrumbs, and ⌘K jump.\n\nInspired by @shadcn.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Horizontal tabs break the moment a product grows past 5 sections.\n\nVertical trees scale cleanly, show parent-child structure, and give your main canvas room to breathe.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: double-row settings tabs vs a quiet dark-mode vertical tree.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 5 (2026-12-26).\nOriginal: \"Why horizontal tabs? Vertical is navigation. Organizational. Hierarchical. A tree.\" by @shadcn (440.9K views, 3.8K likes).\nhttps://x.com/shadcn/status/2104873649702387819",
+      "viralSource": {
+        "author": "@shadcn",
+        "url": "https://x.com/shadcn/status/2104873649702387819",
+        "impressions": 440856,
+        "likes": 3796,
+        "text": "Why horizontal tabs? Vertical is navigation. Organizational. Hierarchical. A tree."
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Overflowing Horizontal Tabs)",
+          "src": "showcase-img/2026-12-26/ui-slot-05-slide-01.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-05-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-05-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-05-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Hierarchical Vertical Tree)",
+          "src": "showcase-img/2026-12-26/ui-slot-05-slide-02.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-05-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-05-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-05-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-06-set",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 6",
+      "slotKey": "UI Slot 6",
+      "title": "UI Slot 6 · Before / After · Screenshot to Design System Tokens in seconds (viral remake)",
+      "src": "showcase-img/2026-12-26/ui-slot-06-slide-01.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-06-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-06-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-06-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "6",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Design handoff is changing fast.\n\nSlide 1: manually eyedropping hex codes into a messy spreadsheet.\nSlide 2: drop a screenshot, get semantic Figma variables + WCAG contrast checks + CSS tokens in 0.4s.\n\nInspired by @precogpunk.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Every team still has a ‘brand-colors-final-v3-NEW.xlsx’ full of duplicate blues.\n\nReimagined Screenshot-to-Tokens as a live visual bounding-box inspector.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: manual style-guide spreadsheets vs instant Screenshot-to-Tokens extraction.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 6 (2026-12-26).\nOriginal: \"Screenshot to Tokens. A design system from a screenshot in seconds.\" by @precogpunk (4.52M views, 16.2K likes).\nhttps://x.com/precogpunk/status/2117740495526834365",
+      "viralSource": {
+        "author": "@precogpunk",
+        "url": "https://x.com/precogpunk/status/2117740495526834365",
+        "impressions": 4520102,
+        "likes": 16178,
+        "text": "Screenshot to Tokens. A design system from a screenshot in seconds."
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Manual Eyedropper Spreadsheet)",
+          "src": "showcase-img/2026-12-26/ui-slot-06-slide-01.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-06-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-06-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-06-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Live Screenshot-to-Tokens Extractor)",
+          "src": "showcase-img/2026-12-26/ui-slot-06-slide-02.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-06-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-06-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-06-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-07-set",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 7",
+      "slotKey": "UI Slot 7",
+      "title": "UI Slot 7 · Before / After · A personal website that feels like leaving the rest of the internet (viral remake)",
+      "src": "showcase-img/2026-12-26/ui-slot-07-slide-01.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-07-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-07-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-07-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "7",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "A personal website should feel like stepping into someone’s studio, not a SaaS template.\n\nSlide 1: generic ‘Hi, I’m a Designer’ + 3 gray cards.\nSlide 2: warm paper desk, serif craft, live studio clock, and pinned artifacts.\n\nInspired by @benjitaylor.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "90% of portfolios look identical because they copy SaaS landing pages.\n\nBefore / after: trading sterile gray cards for a tactile personal desk.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Your personal site is the one corner of the internet where you don’t need a ‘Hire Me’ hero template.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 7 (2026-12-26).\nOriginal: \"A personal website should feel like you’ve briefly left the rest of the internet\" by @benjitaylor (6.08M views, 12.8K likes).\nhttps://x.com/benjitaylor/status/2096656821591413161",
+      "viralSource": {
+        "author": "@benjitaylor",
+        "url": "https://x.com/benjitaylor/status/2096656821591413161",
+        "impressions": 6077061,
+        "likes": 12763,
+        "text": "A personal website should feel like you’ve briefly left the rest of the internet"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Sterile SaaS Portfolio Template)",
+          "src": "showcase-img/2026-12-26/ui-slot-07-slide-01.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-07-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-07-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-07-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Warm Editorial Studio Desk)",
+          "src": "showcase-img/2026-12-26/ui-slot-07-slide-02.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-07-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-07-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-07-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-08-set",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 8",
+      "slotKey": "UI Slot 8",
+      "title": "UI Slot 8 · One-line visual concept · Notification badges, redesigned to be honest",
+      "src": "showcase-img/2026-12-26/ui-slot-08-slide-01.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-08-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-08-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-08-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "8",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Notification badges, redesigned to be honest.\n\nSlide 1: 1,284 emergency-red alerts screaming from your dock.\nSlide 2: what those 99+ badges actually are (74 promos, 19 bots, 1 human).\nSlide 3: a calm inbox that only lights up for real people.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Why does a 20% off coupon use the same fire-alarm red as a message from your teammate?\n\n3 slides: the anxiety trap, the honest math, and the calm UI fix.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Reserve bright indicator dots strictly for humans. Bundle bots and promos silently.",
+          "score": 8
+        }
+      ],
+      "context": "One-Line Visual Concept · UI Slot 8 (2026-12-26).\n\"Notification badges, redesigned to be honest\" — 3-slide breakout format, 1440×900 each at 4x (5760×3600) with standalone HTML sources.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · The Red-Badge Anxiety Trap",
+          "src": "showcase-img/2026-12-26/ui-slot-08-slide-01.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-08-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-08-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-08-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · Inside Your 99+ Badge (Honest Math)",
+          "src": "showcase-img/2026-12-26/ui-slot-08-slide-02.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-08-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-08-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-08-slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · Calm Priority Inbox (The Fix)",
+          "src": "showcase-img/2026-12-26/ui-slot-08-slide-03.png",
+          "url": "./showcase-img/2026-12-26/ui-slot-08-slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-26/ui-slot-08-slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-26/ui-slot-08-slide-03.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-09.png",
+      "date": "2026-12-26",
+      "kind": "ui",
+      "slot": "UI Slot 9",
+      "slotKey": "UI Slot 9",
+      "title": "UI Slot 9 · Micro-detail fix · How to make Date Pickers not suck",
+      "src": "showcase-img/2026-12-26/ui-slot-09.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-09.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-09.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-09.html",
+      "figmaUrl": "",
+      "todaySlot": "9",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "How to make Date Pickers not suck:\n\n1. Support natural language (“Next 10 business days”)\n2. Put one-click presets + keyboard shortcuts on the left\n3. Show the exact parsed range + timezone before Apply",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Nobody wants to click a tiny ‘>’ arrow 14 times just to pick a sprint window.\n\nNatural-language input + smart presets turn a 12-second chore into 1 keystroke.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Micro-detail fix: 3 clunky dropdowns vs a keyboard-first natural-language date range picker.",
+          "score": 8
+        }
+      ],
+      "context": "Micro-Detail Fix · UI Slot 9 (2026-12-26).\nZoomed-in side-by-side pure UI breakdown of Date Pickers: clunky dropdown/arrow-scroll calendar vs natural-language + quick-preset + smart-range picker. 1440×900 at 4x (5760×3600) with standalone HTML source."
+    },
+    {
+      "id": "showcase-img/2026-12-26/ui-slot-10.png",
+      "date": "2026-12-26",
+      "kind": "ui",
+      "slot": "UI Slot 10",
+      "slotKey": "UI Slot 10",
+      "title": "UI Slot 10 · Era comparison · Design Critique: 2012 Redline PDF vs 2026 AI Spatial Review",
+      "src": "showcase-img/2026-12-26/ui-slot-10.png",
+      "url": "./showcase-img/2026-12-26/ui-slot-10.png",
+      "htmlSrc": "showcase-img/2026-12-26/ui-slot-10.html",
+      "htmlUrl": "./showcase-img/2026-12-26/ui-slot-10.html",
+      "figmaUrl": "",
+      "todaySlot": "10",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Design handoff: 2012 vs 2026.\n\nLeft: 42-page ‘Checkout_Redline_FINAL_v9.pdf’ with manual red pixel arrows.\nRight: live Figma + Code diff with instant WCAG contrast audit and one-click token fixes.\n\nWhich era felt more fun to build in?",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "If you never manually drew red ‘padding: 24px’ arrows in Photoshop and emailed a 15MB PDF to engineering, you missed a wild era of UI design.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "2012 redline spec sheets vs 2026 AI spatial design review. Zero drift, instant contrast checks, one-click radius fixes.",
+          "score": 8
+        }
+      ],
+      "context": "Era Comparison / AI Workflow UI · UI Slot 10 (2026-12-26).\nSplit-screen comparison of a 2012 static redline PDF spec sheet vs a 2026 AI-assisted Figma + Code live spatial review. 1440×900 at 4x (5760×3600) with standalone HTML source."
+    },
+    {
+      "id": "showcase-img/2026-12-26/palette-row-01",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 11",
+      "slotKey": "UI Slot 11",
+      "title": "UI Slot 11 · Palette slides · Arctic Mountain Dawn · 20-slide shade row",
+      "src": "showcase-img/2026-12-26/palette-row-01/slide-01.png",
+      "url": "./showcase-img/2026-12-26/palette-row-01/slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "11",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Arctic Mountain Dawn, in 20 shades.\n\nDeep navy climbs through slate blue and powder periwinkle into ice sky, then warms into soft blush — one tall strip per slide, light to color, nothing else.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "A palette reads better as a sequence than as a swatch card.\n\n20 narrow vertical slides, each one flat color, stepping from #1D3156 to #FED6CE.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Cold blues, one blush at the end.\n\nArctic Mountain Dawn shade row: navy, slate, periwinkle, ice, blush.",
+          "score": 8
+        }
+      ],
+      "context": "Palette shade row · UI Slot 11 (2026-12-26).\nArctic Mountain Dawn: Deep Navy #1D3156, Slate Blue #496894, Powder Periwinkle #A4B5D1, Ice Sky #B0CBE6, Soft Blush #FED6CE.\n20 tall slides, each one flat color, aspect ratio 5:48 (125×1200 reference), exported at 4x (500×4800). Standalone HTML/SVG source beside every PNG.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · #1D3156",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-01.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · #253C62",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-02.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · #2E466E",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-03.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-03.html"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04 · #37517B",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-04.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-04.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-04.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-04.html"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05 · #405D87",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-05.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-05.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-05.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-05.html"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06 · #496894",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-06.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-06.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-06.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-06.html"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07 · #5B77A0",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-07.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-07.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-07.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-07.html"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08 · #6C86AC",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-08.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-08.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-08.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-08.html"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09 · #7F96B8",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-09.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-09.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-09.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-09.html"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10 · #91A5C5",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-10.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-10.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-10.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-10.html"
+        },
+        {
+          "index": 11,
+          "title": "Slide 11 · #A4B5D1",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-11.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-11.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-11.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-11.html"
+        },
+        {
+          "index": 12,
+          "title": "Slide 12 · #A6B9D5",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-12.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-12.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-12.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-12.html"
+        },
+        {
+          "index": 13,
+          "title": "Slide 13 · #A9BED9",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-13.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-13.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-13.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-13.html"
+        },
+        {
+          "index": 14,
+          "title": "Slide 14 · #ABC2DE",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-14.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-14.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-14.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-14.html"
+        },
+        {
+          "index": 15,
+          "title": "Slide 15 · #AEC7E2",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-15.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-15.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-15.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-15.html"
+        },
+        {
+          "index": 16,
+          "title": "Slide 16 · #B0CBE6",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-16.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-16.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-16.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-16.html"
+        },
+        {
+          "index": 17,
+          "title": "Slide 17 · #C4CEE0",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-17.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-17.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-17.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-17.html"
+        },
+        {
+          "index": 18,
+          "title": "Slide 18 · #D8D1DB",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-18.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-18.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-18.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-18.html"
+        },
+        {
+          "index": 19,
+          "title": "Slide 19 · #EBD4D5",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-19.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-19.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-19.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-19.html"
+        },
+        {
+          "index": 20,
+          "title": "Slide 20 · #FED6CE",
+          "src": "showcase-img/2026-12-26/palette-row-01/slide-20.png",
+          "url": "./showcase-img/2026-12-26/palette-row-01/slide-20.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-20.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-20.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/palette-row-02",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 12",
+      "slotKey": "UI Slot 12",
+      "title": "UI Slot 12 · Palette slides · Retro Coastal · 20-slide shade row",
+      "src": "showcase-img/2026-12-26/palette-row-02/slide-01.png",
+      "url": "./showcase-img/2026-12-26/palette-row-02/slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "12",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Retro Coastal, stretched into 20 slides.\n\nBlue Dianne, Crusta, Bright Sun, Olivine, Patina — a warm coastal walk from deep teal through orange and sun yellow into sage.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Five named colors, twenty steps.\n\nEach slide is a single tall field, so the shift from #233C4B to #5F9B8C happens one swipe at a time.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Orange against teal is the whole mood.\n\nRetro Coastal shade row, 20 slides, same tall strip format.",
+          "score": 8
+        }
+      ],
+      "context": "Palette shade row · UI Slot 12 (2026-12-26).\nRetro Coastal: Blue Dianne #233C4B, Crusta #FF7D2D, Bright Sun #FAC846, Olivine #A0C382, Patina #5F9B8C.\n20 tall slides, each one flat color, aspect ratio 5:48 (125×1200 reference), exported at 4x (500×4800). Standalone HTML/SVG source beside every PNG.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · #233C4B",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-01.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · #504C4D",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-02.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · #7A5A4C",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-03.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-03.html"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04 · #A56748",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-04.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-04.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-04.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-04.html"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05 · #D2723F",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-05.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-05.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-05.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-05.html"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06 · #FF7D2D",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-06.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-06.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-06.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-06.html"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07 · #FF8D32",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-07.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-07.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-07.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-07.html"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08 · #FF9C37",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-08.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-08.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-08.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-08.html"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09 · #FEAB3C",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-09.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-09.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-09.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-09.html"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10 · #FCBA41",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-10.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-10.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-10.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-10.html"
+        },
+        {
+          "index": 11,
+          "title": "Slide 11 · #FAC846",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-11.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-11.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-11.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-11.html"
+        },
+        {
+          "index": 12,
+          "title": "Slide 12 · #E9C857",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-12.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-12.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-12.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-12.html"
+        },
+        {
+          "index": 13,
+          "title": "Slide 13 · #D8C764",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-13.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-13.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-13.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-13.html"
+        },
+        {
+          "index": 14,
+          "title": "Slide 14 · #C6C66F",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-14.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-14.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-14.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-14.html"
+        },
+        {
+          "index": 15,
+          "title": "Slide 15 · #B3C579",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-15.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-15.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-15.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-15.html"
+        },
+        {
+          "index": 16,
+          "title": "Slide 16 · #A0C382",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-16.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-16.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-16.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-16.html"
+        },
+        {
+          "index": 17,
+          "title": "Slide 17 · #90B985",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-17.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-17.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-17.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-17.html"
+        },
+        {
+          "index": 18,
+          "title": "Slide 18 · #80AF88",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-18.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-18.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-18.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-18.html"
+        },
+        {
+          "index": 19,
+          "title": "Slide 19 · #70A58A",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-19.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-19.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-19.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-19.html"
+        },
+        {
+          "index": 20,
+          "title": "Slide 20 · #5F9B8C",
+          "src": "showcase-img/2026-12-26/palette-row-02/slide-20.png",
+          "url": "./showcase-img/2026-12-26/palette-row-02/slide-20.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-20.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-20.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/palette-row-03",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 13",
+      "slotKey": "UI Slot 13",
+      "title": "UI Slot 13 · Palette slides · Desert Sage · 20-slide shade row",
+      "src": "showcase-img/2026-12-26/palette-row-03/slide-01.png",
+      "url": "./showcase-img/2026-12-26/palette-row-03/slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "13",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Desert Sage, 20 quiet steps.\n\nJuniper, Napa, Cameo, Geraldine, Russett — muted green into warm sand, then clay and a dusty plum.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Low saturation, high calm.\n\nA 20-slide shade row built only from the Desert Sage palette, each slide one flat color.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "From juniper to russett.\n\nTwenty tall strips, no labels, just the color moving.",
+          "score": 8
+        }
+      ],
+      "context": "Palette shade row · UI Slot 13 (2026-12-26).\nDesert Sage: Juniper #6D9891, Napa #AFAC9B, Cameo #E0C1A5, Geraldine #F69F83, Russett #76575D.\n20 tall slides, each one flat color, aspect ratio 5:48 (125×1200 reference), exported at 4x (500×4800). Standalone HTML/SVG source beside every PNG.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · #6D9891",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-01.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · #7B9C93",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-02.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · #88A095",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-03.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-03.html"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04 · #95A497",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-04.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-04.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-04.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-04.html"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05 · #A2A899",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-05.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-05.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-05.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-05.html"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06 · #AFAC9B",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-06.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-06.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-06.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-06.html"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07 · #B9B09D",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-07.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-07.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-07.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-07.html"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08 · #C3B49F",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-08.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-08.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-08.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-08.html"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09 · #CCB9A1",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-09.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-09.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-09.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-09.html"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10 · #D6BDA3",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-10.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-10.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-10.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-10.html"
+        },
+        {
+          "index": 11,
+          "title": "Slide 11 · #E0C1A5",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-11.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-11.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-11.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-11.html"
+        },
+        {
+          "index": 12,
+          "title": "Slide 12 · #E5BA9E",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-12.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-12.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-12.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-12.html"
+        },
+        {
+          "index": 13,
+          "title": "Slide 13 · #EAB497",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-13.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-13.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-13.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-13.html"
+        },
+        {
+          "index": 14,
+          "title": "Slide 14 · #EEAD91",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-14.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-14.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-14.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-14.html"
+        },
+        {
+          "index": 15,
+          "title": "Slide 15 · #F2A68A",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-15.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-15.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-15.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-15.html"
+        },
+        {
+          "index": 16,
+          "title": "Slide 16 · #F69F83",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-16.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-16.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-16.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-16.html"
+        },
+        {
+          "index": 17,
+          "title": "Slide 17 · #D58D7A",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-17.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-17.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-17.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-17.html"
+        },
+        {
+          "index": 18,
+          "title": "Slide 18 · #B47A71",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-18.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-18.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-18.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-18.html"
+        },
+        {
+          "index": 19,
+          "title": "Slide 19 · #946867",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-19.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-19.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-19.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-19.html"
+        },
+        {
+          "index": 20,
+          "title": "Slide 20 · #76575D",
+          "src": "showcase-img/2026-12-26/palette-row-03/slide-20.png",
+          "url": "./showcase-img/2026-12-26/palette-row-03/slide-20.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-20.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-20.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/palette-row-04",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 14",
+      "slotKey": "UI Slot 14",
+      "title": "UI Slot 14 · Palette slides · Botanical Monstera · 20-slide shade row",
+      "src": "showcase-img/2026-12-26/palette-row-04/slide-01.png",
+      "url": "./showcase-img/2026-12-26/palette-row-04/slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "14",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Botanical Monstera, from mist to deep pine.\n\nMist, sage leaf, forest, deep pine, then a turn into slate teal — 20 tall slides, one shade each.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Greens that go almost black before they cool off.\n\nBotanical Monstera shade row: #D0D4C5 down to #00261B, then back up to #6D9492.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "A leaf palette, told as a sequence.\n\n20 narrow slides, flat color, same tall format.",
+          "score": 8
+        }
+      ],
+      "context": "Palette shade row · UI Slot 14 (2026-12-26).\nBotanical Monstera: Mist #D0D4C5, Sage Leaf #769E77, Forest #406E49, Deep Pine #00261B, Slate Teal #6D9492.\n20 tall slides, each one flat color, aspect ratio 5:48 (125×1200 reference), exported at 4x (500×4800). Standalone HTML/SVG source beside every PNG.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · #D0D4C5",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-01.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · #BEC9B5",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-02.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · #ACBEA5",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-03.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-03.html"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04 · #9AB396",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-04.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-04.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-04.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-04.html"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05 · #88A986",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-05.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-05.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-05.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-05.html"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06 · #769E77",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-06.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-06.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-06.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-06.html"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07 · #6B946E",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-07.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-07.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-07.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-07.html"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08 · #608A64",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-08.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-08.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-08.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-08.html"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09 · #55815B",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-09.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-09.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-09.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-09.html"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10 · #4B7752",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-10.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-10.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-10.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-10.html"
+        },
+        {
+          "index": 11,
+          "title": "Slide 11 · #406E49",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-11.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-11.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-11.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-11.html"
+        },
+        {
+          "index": 12,
+          "title": "Slide 12 · #335F3F",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-12.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-12.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-12.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-12.html"
+        },
+        {
+          "index": 13,
+          "title": "Slide 13 · #265036",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-13.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-13.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-13.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-13.html"
+        },
+        {
+          "index": 14,
+          "title": "Slide 14 · #19412D",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-14.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-14.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-14.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-14.html"
+        },
+        {
+          "index": 15,
+          "title": "Slide 15 · #0B3324",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-15.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-15.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-15.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-15.html"
+        },
+        {
+          "index": 16,
+          "title": "Slide 16 · #00261B",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-16.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-16.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-16.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-16.html"
+        },
+        {
+          "index": 17,
+          "title": "Slide 17 · #1A3F36",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-17.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-17.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-17.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-17.html"
+        },
+        {
+          "index": 18,
+          "title": "Slide 18 · #355A53",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-18.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-18.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-18.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-18.html"
+        },
+        {
+          "index": 19,
+          "title": "Slide 19 · #517672",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-19.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-19.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-19.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-19.html"
+        },
+        {
+          "index": 20,
+          "title": "Slide 20 · #6D9492",
+          "src": "showcase-img/2026-12-26/palette-row-04/slide-20.png",
+          "url": "./showcase-img/2026-12-26/palette-row-04/slide-20.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-20.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-20.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/palette-row-05",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 15",
+      "slotKey": "UI Slot 15",
+      "title": "UI Slot 15 · Palette slides · Curated Editorial Synthesis · 20-slide shade row",
+      "src": "showcase-img/2026-12-26/palette-row-05/slide-01.png",
+      "url": "./showcase-img/2026-12-26/palette-row-05/slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "15",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "One row that borrows from all four palettes.\n\nDeep pine into cameo, a hit of crusta, then ice sky easing into mist. 20 slides, one color each.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Synthesis, not a fifth palette pulled from nowhere.\n\nDeep Pine #00261B, Cameo #E0C1A5, Crusta #FF7D2D, Ice Sky #B0CBE6, Mist #D0D4C5.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Dark green, warm clay, orange, cold blue, pale mist.\n\nCurated editorial shade row, 20 tall slides.",
+          "score": 8
+        }
+      ],
+      "context": "Palette shade row · UI Slot 15 (2026-12-26).\nCurated Editorial Synthesis: Deep Pine #00261B, Cameo #E0C1A5, Crusta #FF7D2D, Ice Sky #B0CBE6, Mist #D0D4C5.\n20 tall slides, each one flat color, aspect ratio 5:48 (125×1200 reference), exported at 4x (500×4800). Standalone HTML/SVG source beside every PNG.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · #00261B",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-01.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · #2D4233",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-02.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · #57604E",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-03.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-03.html"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04 · #837F69",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-04.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-04.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-04.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-04.html"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05 · #B09F87",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-05.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-05.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-05.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-05.html"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06 · #E0C1A5",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-06.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-06.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-06.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-06.html"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07 · #E8B591",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-07.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-07.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-07.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-07.html"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08 · #EFA87C",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-08.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-08.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-08.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-08.html"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09 · #F59B66",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-09.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-09.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-09.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-09.html"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10 · #FA8C4D",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-10.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-10.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-10.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-10.html"
+        },
+        {
+          "index": 11,
+          "title": "Slide 11 · #FF7D2D",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-11.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-11.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-11.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-11.html"
+        },
+        {
+          "index": 12,
+          "title": "Slide 12 · #F39160",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-12.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-12.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-12.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-12.html"
+        },
+        {
+          "index": 13,
+          "title": "Slide 13 · #E6A285",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-13.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-13.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-13.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-13.html"
+        },
+        {
+          "index": 14,
+          "title": "Slide 14 · #D7B1A7",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-14.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-14.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-14.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-14.html"
+        },
+        {
+          "index": 15,
+          "title": "Slide 15 · #C5BEC7",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-15.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-15.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-15.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-15.html"
+        },
+        {
+          "index": 16,
+          "title": "Slide 16 · #B0CBE6",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-16.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-16.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-16.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-16.html"
+        },
+        {
+          "index": 17,
+          "title": "Slide 17 · #B8CDDE",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-17.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-17.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-17.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-17.html"
+        },
+        {
+          "index": 18,
+          "title": "Slide 18 · #C0D0D6",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-18.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-18.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-18.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-18.html"
+        },
+        {
+          "index": 19,
+          "title": "Slide 19 · #C8D2CE",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-19.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-19.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-19.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-19.html"
+        },
+        {
+          "index": 20,
+          "title": "Slide 20 · #D0D4C5",
+          "src": "showcase-img/2026-12-26/palette-row-05/slide-20.png",
+          "url": "./showcase-img/2026-12-26/palette-row-05/slide-20.png",
+          "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-20.html",
+          "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-20.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/gradient-post-01",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 16",
+      "slotKey": "UI Slot 16",
+      "title": "UI Slot 16 · Gradient slides · Deep Field · 10 tall gradient posters",
+      "src": "showcase-img/2026-12-26/gradient-post-01/slide-01.png",
+      "url": "./showcase-img/2026-12-26/gradient-post-01/slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "16",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "10 gradients that make a product feel lit from inside.\n\nLunar Tide, Velvet Hour, Solar Flare, Mist Garden, Cobalt Drift, Amber Glass, Polar Haze, Ember Fold, Sage Current, Orchid Night. Each tall poster carries its five-color stack at the bottom.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "A glow is a gradient with a direction.\n\nTen tall studies, from a lunar horizon to an orchid night, each one ending in the five colors that built it.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Save the stack, not just the screenshot.\n\nEvery slide in this set names the five hex values behind the glow.",
+          "score": 8
+        }
+      ],
+      "context": "Gradient poster set · UI Slot 16 (2026-12-26).\nDeep Field: 10 original tall gradient posters in the same format as a 10-image gradient carousel. Each slide is 744×4096, exported at 4x (2976×16384), with a standalone HTML source beside every PNG.\nSlides: Lunar Tide, Velvet Hour, Solar Flare, Mist Garden, Cobalt Drift, Amber Glass, Polar Haze, Ember Fold, Sage Current, Orchid Night.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Lunar Tide",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-01.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · Velvet Hour",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-02.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · Solar Flare",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-03.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-03.html"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04 · Mist Garden",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-04.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-04.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-04.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-04.html"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05 · Cobalt Drift",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-05.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-05.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-05.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-05.html"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06 · Amber Glass",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-06.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-06.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-06.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-06.html"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07 · Polar Haze",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-07.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-07.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-07.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-07.html"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08 · Ember Fold",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-08.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-08.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-08.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-08.html"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09 · Sage Current",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-09.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-09.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-09.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-09.html"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10 · Orchid Night",
+          "src": "showcase-img/2026-12-26/gradient-post-01/slide-10.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-01/slide-10.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-10.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-10.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-26/gradient-post-02",
+      "date": "2026-12-26",
+      "kind": "slide-set",
+      "slot": "UI Slot 17",
+      "slotKey": "UI Slot 17",
+      "title": "UI Slot 17 · Gradient slides · Soft Signal · 10 tall gradient posters",
+      "src": "showcase-img/2026-12-26/gradient-post-02/slide-01.png",
+      "url": "./showcase-img/2026-12-26/gradient-post-02/slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "17",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "10 softer gradients for product surfaces that should feel calm.\n\nMilk Light, Lagoon Pulse, Rose Quartz, Citrus Haze, Deep Current, Lavender Fog, Copper Field, Mint Signal, Plum Smoke, Clear Sky. Same tall poster, five labeled colors on every slide.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Soft does not mean flat.\n\nMilk, lagoon, rose quartz, citrus, and a deep current — ten tall gradient posters with the palette written into the bottom of each one.",
+          "score": 8
+        },
+        {
+          "label": "Variant 2",
+          "text": "Which glow would you put behind a product shot?\n\nTen tall gradient posters, each with its five-color stack.",
+          "score": 8
+        }
+      ],
+      "context": "Gradient poster set · UI Slot 17 (2026-12-26).\nSoft Signal: 10 original tall gradient posters, same 744×4096 format, exported at 4x (2976×16384), with a standalone HTML source beside every PNG.\nSlides: Milk Light, Lagoon Pulse, Rose Quartz, Citrus Haze, Deep Current, Lavender Fog, Copper Field, Mint Signal, Plum Smoke, Clear Sky.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Milk Light",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-01.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · Lagoon Pulse",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-02.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · Rose Quartz",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-03.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-03.html"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04 · Citrus Haze",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-04.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-04.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-04.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-04.html"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05 · Deep Current",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-05.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-05.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-05.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-05.html"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06 · Lavender Fog",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-06.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-06.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-06.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-06.html"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07 · Copper Field",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-07.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-07.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-07.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-07.html"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08 · Mint Signal",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-08.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-08.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-08.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-08.html"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09 · Plum Smoke",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-09.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-09.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-09.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-09.html"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10 · Clear Sky",
+          "src": "showcase-img/2026-12-26/gradient-post-02/slide-10.png",
+          "url": "./showcase-img/2026-12-26/gradient-post-02/slide-10.png",
+          "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-10.html",
+          "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-10.html"
+        }
+      ]
     }
-   ],
-   "context": "UI demo · Glassmorphism.\nCreator Growth Analytics dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: deep obsidian-midnight architectural canvas (#090B11–#0F1420) with restrained cool-ice, indigo and teal ambient light orbs and a fine grid/noise texture (background redesigned 2026-12-25 after feedback \"I don't like the BG\"); translucent frosted-glass cards with background blur; 1px white highlight borders; clean Inter typography.\nSections: sidebar nav, 7D/30D/90D range switch, 4 KPI cards (followers, impressions, engagement rate, bookmarks) with sparklines, impressions-by-day bar chart, top posts list.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2"
-  },
-  {
-   "id": "showcase-img/ui-slot-02.png",
-   "date": "2026-12-24",
-   "kind": "ui",
-   "slot": "UI Slot 2",
-   "slotKey": "UI Slot 2",
-   "title": "UI Slot 2 · Neumorphism AI workflow & habit tracker (Figma demo)",
-   "src": "showcase-img/ui-slot-02.png",
-   "url": "./showcase-img/ui-slot-02.png",
-   "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=4-2",
-   "todaySlot": "2",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Designed this AI workflow and habit tracker in Figma using neumorphism.\n\nOne soft surface (#E6EBF2), raised cards with dual shadows, pressed-in controls, a focus dial, a slider and toggles.",
-     "score": 8
-    },
-    {
-     "label": "Variant 1",
-     "text": "Neumorphism in one line: light shadow top-left, soft dark shadow bottom-right, and the same color for the background and the cards. Pressed states just flip the shadows inward.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Soft UI looks calm, but contrast is the trap. Keep text dark and give the active state one strong accent color so users can tell what is on.",
-     "score": 7
-    }
-   ],
-   "context": "UI demo · Neumorphism (soft UI).\nFlowly AI workflow & habit tracker dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: unified cool-light surface #E6EBF2, raised elements with dual drop shadows (light top-left highlight + soft dark bottom-right shadow), inset/pressed wells for the search field, progress track, slider, toggles and week bars, minimal typography with one indigo accent.\nSections: header with search and streak, today's focus dial (72%), stats, daily goal slider, AI workflow steps with status badges, daily habits with toggles, weekly bar chart.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=4-2"
-  },
-  {
-   "id": "showcase-img/ui-slot-03-set",
-   "date": "2026-12-24",
-   "kind": "slide-set",
-   "slot": "UI Slot 3",
-   "slotKey": "UI Slot 3",
-   "title": "UI Slot 3 · Before / After · App icons, redesigned to be honest (viral remake)",
-   "src": "showcase-img/ui-slot-03-slide-01.png",
-   "url": "./showcase-img/ui-slot-03-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "3",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "App icons, redesigned to be honest.\n\nBefore: clean icons with tiny badges.\nAfter: Mail says 4,812 unread, Wallet shows $12.40, Storage is 96% full.\n\nSlide 1 before · Slide 2 after.",
-     "score": 8
-    },
-    {
-     "label": "Variant 1",
-     "text": "Your apps know exactly how messy things are. Their icons just don't tell you.\n\nSo I redesigned 8 of them to be honest.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Before / after: the same 8 app icons, but each one shows the real state inside. Which one hurt the most?",
-     "score": 7
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 3.\nOriginal: \"app icons redesigned to be honest\" by @manu_zurcher, 3.32M views from a 4.6K-follower account.\nhttps://x.com/manu_zurcher/status/2134568451414909347\nSlide 01 (Before): a faithful recreation of the everyday icon grid the concept reacts to: polished icons with small notification badges.\nSlide 02 (After): our remake. The same 8 icons (Mail, Calendar, Cloud Drive, Wallet, Notes, Storage, Health, Messages) show their real state: unread counts, overdue tasks, storage full, balance.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
-   "viralSource": {
-    "author": "@manu_zurcher",
-    "url": "https://x.com/manu_zurcher/status/2134568451414909347",
-    "impressions": 3322437,
-    "followers": 4596,
-    "text": "app icons redesigned to be honest"
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (Original)",
-     "src": "showcase-img/ui-slot-03-slide-01.png",
-     "url": "./showcase-img/ui-slot-03-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (Our remake)",
-     "src": "showcase-img/ui-slot-03-slide-02.png",
-     "url": "./showcase-img/ui-slot-03-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/ui-slot-04-set",
-   "date": "2026-12-24",
-   "kind": "slide-set",
-   "slot": "UI Slot 4",
-   "slotKey": "UI Slot 4",
-   "title": "UI Slot 4 · Before / After · Wireframe → final design (viral remake)",
-   "src": "showcase-img/ui-slot-04-slide-01.png",
-   "url": "./showcase-img/ui-slot-04-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "4",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Wireframe → final design.\n\nSame team project dashboard: sidebar, 4 KPIs, chart, task list. The wireframe sets the structure, the final adds hierarchy, color and real content.\n\nSlide 1 wireframe · Slide 2 final.",
-     "score": 8
-    },
-    {
-     "label": "Variant 1",
-     "text": "Wireframes aren't ugly. They're just honest about what matters first: structure.\n\nHere's the same dashboard before and after visual design.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Before / after: low-fi wireframe vs final UI for a project dashboard. Which stage do you spend more time on?",
-     "score": 7
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 4.\nOriginal format: \"Wireframe to ----- Final design\" by @UxDamini_, 333K views, about 49x the author's follower count.\nhttps://x.com/UxDamini_/status/2122653380019679242\nSlide 01 (Before): low-fidelity wireframe of the Northstar team project dashboard.\nSlide 02 (After): our final design on the same layout: dark sidebar, KPI cards with sparklines, completed-vs-created bar chart, task list with status tags, sprint progress.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
-   "viralSource": {
-    "author": "@UxDamini_",
-    "url": "https://x.com/UxDamini_/status/2122653380019679242",
-    "impressions": 333269,
-    "followers": 6820,
-    "text": "Wireframe to ----- Final design"
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (Original)",
-     "src": "showcase-img/ui-slot-04-slide-01.png",
-     "url": "./showcase-img/ui-slot-04-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (Our remake)",
-     "src": "showcase-img/ui-slot-04-slide-02.png",
-     "url": "./showcase-img/ui-slot-04-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/ui-slot-05-set",
-   "date": "2026-12-24",
-   "kind": "slide-set",
-   "slot": "UI Slot 5",
-   "slotKey": "UI Slot 5",
-   "title": "UI Slot 5 · Before / After · How to make scrollbars not suck (viral remake)",
-   "src": "showcase-img/ui-slot-05-slide-01.png",
-   "url": "./showcase-img/ui-slot-05-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "5",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "How to make scrollbars not suck:\n\n* {\n  scrollbar-width: thin;\n  scrollbar-color: gray transparent;\n}\n\nBefore: 17–22px track with arrow buttons. After: 6px rounded thumb, transparent track.",
-     "score": 8
-    },
-    {
-     "label": "Variant 1",
-     "text": "The default scrollbar is the loudest small thing on a page.\n\nTwo lines of CSS make it quiet. Before / after with a 3× zoom.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Small UI fix, big difference: thin scrollbars. Save this for your next docs or dashboard layout.",
-     "score": 7
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 5.\nOriginal: \"How to make scrollbars not suck\" by @raunofreiberg, 975K views, 5.2K bookmarks.\nhttps://x.com/raunofreiberg/status/2048057305439039535\nSlide 01 (Before): docs page with a default desktop scrollbar (wide grey track, arrow buttons, hard contrast) plus a 3× zoom and 3 problems.\nSlide 02 (After): our remake with the thin, transparent-track scrollbar, the copy-paste CSS, a 3× zoom and 3 fixes.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
-   "viralSource": {
-    "author": "@raunofreiberg",
-    "url": "https://x.com/raunofreiberg/status/2048057305439039535",
-    "impressions": 974985,
-    "followers": 101857,
-    "text": "How to make scrollbars not suck"
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (Original)",
-     "src": "showcase-img/ui-slot-05-slide-01.png",
-     "url": "./showcase-img/ui-slot-05-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (Our remake)",
-     "src": "showcase-img/ui-slot-05-slide-02.png",
-     "url": "./showcase-img/ui-slot-05-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/ui-slot-06-set",
-   "date": "2026-12-24",
-   "kind": "slide-set",
-   "slot": "UI Slot 6",
-   "slotKey": "UI Slot 6",
-   "title": "UI Slot 6 · Before / After · The screen between “Cancel” and cancelled (viral remake)",
-   "src": "showcase-img/ui-slot-06-slide-01.png",
-   "url": "./showcase-img/ui-slot-06-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "6",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "There's one screen between \"Cancel Subscription\" and actually cancelling.\n\nBefore: cancel is buried, guilt copy, a tiny disguised exit.\nAfter: cancel is easy to find, real options (pause, switch, remind), and equal Keep / Cancel buttons.",
-     "score": 8
-    },
-    {
-     "label": "Variant 1",
-     "text": "You can keep people who are halfway out the door without tricking them.\n\nShow the end date, offer a real pause, and make both buttons look equal.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Before / after: a cancel-subscription flow with dark patterns vs an honest one. Would you stay on the honest version?",
-     "score": 7
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 6.\nOriginal topic: the one screen between \"Cancel Subscription\" and actually cancelling on iOS, by @iwitaly, 282K views.\nhttps://x.com/iwitaly/status/2097709500668989640\nSlide 01 (Before): typical flow on two phone mockups: cancel buried in Settings, then a \"Wait! You'll lose everything!\" screen with a guilt-trip decline link.\nSlide 02 (After): our remake: Cancel visible on the Subscription screen, a \"Before you go\" screen with the end date, pause / switch / remind options, optional reason chips and equal-weight Keep plan / Cancel plan buttons.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
-   "viralSource": {
-    "author": "@iwitaly",
-    "url": "https://x.com/iwitaly/status/2097709500668989640",
-    "impressions": 282322,
-    "followers": 4166,
-    "text": "There's one screen between \"Cancel Subscription\" and actually cancelling on iOS."
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (Original)",
-     "src": "showcase-img/ui-slot-06-slide-01.png",
-     "url": "./showcase-img/ui-slot-06-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (Our remake)",
-     "src": "showcase-img/ui-slot-06-slide-02.png",
-     "url": "./showcase-img/ui-slot-06-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/ui-slot-07-set",
-   "date": "2026-12-24",
-   "kind": "slide-set",
-   "slot": "UI Slot 7",
-   "slotKey": "UI Slot 7",
-   "title": "UI Slot 7 · Before / After · Footer section redesign (viral remake)",
-   "src": "showcase-img/ui-slot-07-slide-01.png",
-   "url": "./showcase-img/ui-slot-07-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "7",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Footer section, before and after.\n\nBefore: 6 columns of tiny grey underlined links.\nAfter: a closing CTA, 4 clear link groups, newsletter, live status and an oversized wordmark.",
-     "score": 8
-    },
-    {
-     "label": "Variant 1",
-     "text": "The footer is the last thing people see. Most sites treat it like a sitemap.\n\nGive it one job: tell people what to do next.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Before / after footer redesign. What's the one thing every good footer needs?",
-     "score": 7
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 7.\nOriginal: \"My favorite footer section I've made so far\" by @elayadesigns, 192K views, 3.5K bookmarks.\nhttps://x.com/elayadesigns/status/2101943446789673427\nSlide 01 (Before): generic Ledgerly footer with six columns of small grey links.\nSlide 02 (After): our remake: dark footer with a closing CTA band (Book a demo / Start free trial), brand + newsletter, four link groups with badges, system status and a large background wordmark.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600).",
-   "viralSource": {
-    "author": "@elayadesigns",
-    "url": "https://x.com/elayadesigns/status/2101943446789673427",
-    "impressions": 191684,
-    "followers": 9157,
-    "text": "My favorite footer section I've made so far."
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (Original)",
-     "src": "showcase-img/ui-slot-07-slide-01.png",
-     "url": "./showcase-img/ui-slot-07-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (Our remake)",
-     "src": "showcase-img/ui-slot-07-slide-02.png",
-     "url": "./showcase-img/ui-slot-07-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/ui-slot-08-set",
-   "date": "2026-12-24",
-   "kind": "slide-set",
-   "slot": "UI Slot 8",
-   "slotKey": "UI Slot 8",
-   "title": "UI Slot 8 · One-line visual concept · SaaS pricing, redesigned to be honest",
-   "src": "showcase-img/ui-slot-08-slide-01.png",
-   "url": "./showcase-img/ui-slot-08-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "8",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "SaaS pricing, redesigned to be honest.\n\nLeft: \"$0 today*\" with the real price in the footnotes.\nRight: $49 / month, trial terms, tax and the cancel path, all up front.",
-     "score": 8
-    },
-    {
-     "label": "Variant 1",
-     "text": "Same plan. Same price.\n\nOne pricing card hides the cost. The other one says it out loud.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Honest pricing converts slower on day one and keeps customers longer. Which card would you trust?",
-     "score": 7
-    }
-   ],
-   "context": "One-Line Visual Concept / Clever UI · UI Slot 8.\nConcept: \"SaaS pricing, redesigned to be honest\", a punchy side-by-side built for shares and quotes from a small account, in the format of the viral \"app icons redesigned to be honest\" posts.\nSlide 01: typical SaaS pricing card (dark patterns) vs honest pricing card.\nSlide 02: the 4 tricks on the dark-pattern card: \"$0 today\", fake countdown, \"cancel anytime\" by email only, guilt-trip decline.\nSlide 03: the 4 honest answers: real monthly price, plain trial terms, tax included, named cancel path.\nFormat: 3-slide set, 1440×900 each, exported at 4x (5760×3600).",
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Side by side",
-     "src": "showcase-img/ui-slot-08-slide-01.png",
-     "url": "./showcase-img/ui-slot-08-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · Dark pattern breakdown",
-     "src": "showcase-img/ui-slot-08-slide-02.png",
-     "url": "./showcase-img/ui-slot-08-slide-02.png"
-    },
-    {
-     "index": 3,
-     "title": "Slide 03 · Honest version breakdown",
-     "src": "showcase-img/ui-slot-08-slide-03.png",
-     "url": "./showcase-img/ui-slot-08-slide-03.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/ui-slot-09.png",
-   "date": "2026-12-24",
-   "kind": "ui",
-   "slot": "UI Slot 9",
-   "slotKey": "UI Slot 9",
-   "title": "UI Slot 9 · Micro-detail fix · How to make input fields not suck",
-   "src": "showcase-img/ui-slot-09.png",
-   "url": "./showcase-img/ui-slot-09.png",
-   "figmaUrl": "",
-   "todaySlot": "9",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "How to make input fields not suck:\n\n1. Keep a visible label\n2. Use a clear focus ring\n3. Full-contrast typed text\n4. Error copy that says how to fix it\n5. Readable disabled state with a reason",
-     "score": 8
-    },
-    {
-     "label": "Variant 1",
-     "text": "Most input fields fail in the states nobody designs: focus, error and disabled.\n\nBad vs good, 5 states, side by side.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Input field checklist: label, focus ring, contrast, helpful error, honest disabled state. Save it for your next form.",
-     "score": 7
-    }
-   ],
-   "context": "Micro-Detail Fix (test format) · UI Slot 9.\nZoomed-in \"how to make X not suck\" component breakdown: one text input across 5 states (Default, Focus, Filled, Error, Disabled), Before vs After, plus a \"What changed\" panel with the focus-visible CSS.\nFormat inspired by the \"How to make scrollbars not suck\" hook.\nSingle image, 1440×900, exported at 4x (5760×3600)."
-  },
-  {
-   "id": "showcase-img/ui-slot-10.png",
-   "date": "2026-12-24",
-   "kind": "ui",
-   "slot": "UI Slot 10",
-   "slotKey": "UI Slot 10",
-   "title": "UI Slot 10 · Era comparison · Settings page: 2012 vs 2026",
-   "src": "showcase-img/ui-slot-10.png",
-   "url": "./showcase-img/ui-slot-10.png",
-   "figmaUrl": "",
-   "todaySlot": "10",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Settings page: 2012 vs 2026.\n\n2012: glossy gradients, bevels, blue headers, radio buttons.\n2026: flat surfaces, whitespace, toggles, clear hierarchy.\n\nWhich one was easier to use?",
-     "score": 8
-    },
-    {
-     "label": "Variant 1",
-     "text": "2012 UI tried to look like physical buttons. 2026 UI tries to disappear.\n\nSame settings page, fourteen years apart.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "2012 or 2026: which settings page would you rather use? Reply with one.",
-     "score": 7
-    }
-   ],
-   "context": "Era Comparison (test format) · UI Slot 10.\nThen / now comparison of the same CloudNotes settings page: a 2012-style glossy, gradient, beveled web UI vs a 2026-style flat, spacious account settings UI. Built to spark replies (\"Which era's settings page was easier to use?\").\nSingle image, 1440×900, exported at 4x (5760×3600)."
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-01.png",
-   "date": "2026-12-25",
-   "kind": "ui",
-   "slot": "UI Slot 1",
-   "slotKey": "UI Slot 1",
-   "title": "UI Slot 1 · Liquid Glass · Studio Treasury Command Center (2026 latest style)",
-   "src": "showcase-img/2026-12-25/ui-slot-01.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-01.png",
-   "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ",
-   "todaySlot": "1",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Designed a studio treasury command center in 2026 Liquid Glass.\n\nTranslucent refractive panels over a deep twilight canvas, automated tax vaults, live virtual card controls, and an 18.6-month runway ring.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "The secret to Liquid Glass that stays readable: keep the top 1px specular highlight crisp, let ambient color come from behind the cards, and never blur the numbers.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Latest-style finance UI study: floating glass rail + tabular numerals + automated smart vaults. Would you use a banking dashboard that looks like this?",
-     "score": 8
-    }
-   ],
-   "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-25).\nLiquid Glass Personal Finance & Studio Treasury Command Center, 1440×900, exported at 4x (5760×3600).\nStyle: deep twilight-slate backdrop with subtle cyan/teal/indigo atmospheric orbs, refractive frosted cards with 1px specular top borders, tabular Inter numerals.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG."
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-02.png",
-   "date": "2026-12-25",
-   "kind": "ui",
-   "slot": "UI Slot 2",
-   "slotKey": "UI Slot 2",
-   "title": "UI Slot 2 · Classic 2011 Skeuomorphic · Leather & Linen Studio Invoice Ledger (old style)",
-   "src": "showcase-img/2026-12-25/ui-slot-02.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-02.png",
-   "figmaUrl": "https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ",
-   "todaySlot": "2",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Brought back 2011 skeuomorphism for a studio invoice ledger.\n\nStitched saddle-leather sidebar, brushed aluminum toolbar, woven linen canvas, flip-clock billable timer, and a stamped paper invoice.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "Unpopular opinion: 2011 Mac apps had more soul than 90% of flat SaaS dashboards shipped today.\n\nBuilt this tactile invoice ledger to see if the craft still holds up.",
-     "score": 9
-    },
-    {
-     "label": "Variant 2",
-     "text": "Old-style UI study: leather, linen, brushed metal, and a physical flip-counter timer. Do you miss tactile software or are you glad it's gone?",
-     "score": 8
-    }
-   ],
-   "context": "Old-Style Premium UI · UI Slot 2 (2026-12-25).\nClassic 2011 Skeuomorphic Studio Invoice & Time Ledger, 1440×900, exported at 4x (5760×3600).\nStyle: stitched saddle-leather client sidebar, brushed aluminum macOS titlebar with recessed buttons, woven linen background, crisp cream paper invoice with green PAID stamp and flip-clock session timer.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG."
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-03-set",
-   "date": "2026-12-25",
-   "kind": "slide-set",
-   "slot": "UI Slot 3",
-   "slotKey": "UI Slot 3",
-   "title": "UI Slot 3 · Before / After · UI that ages with brass patina (viral remake)",
-   "src": "showcase-img/2026-12-25/ui-slot-03-slide-01.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-03-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "3",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "What if your UI aged with use?\n\nSlide 1: normal digital toggles — click #1 and click #48,000 look identical.\nSlide 2: matte ceramic switches that slowly wear down to warm brushed brass.\n\nInspired by @flornkm.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "Physical tools earn patina. Software stays sterile forever.\n\nRedesigned a toggle switch across 4 stages: Day 1 → Day 90 → Year 1 → Year 5 (48,210 clicks).",
-     "score": 9
-    },
-    {
-     "label": "Variant 2",
-     "text": "Before / after: standard flat switches vs heirloom toggles that reveal brass where your thumb lands most.",
-     "score": 8
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 3 (2026-12-25).\nOriginal: \"UI, but it ages: switch\" by @flornkm, 6.01M views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2099530361873051745\nSlide 01 (Before): standard flat green toggles across 4 time periods.\nSlide 02 (After): our tactile patina remake showing matte ceramic wearing down to warm brushed brass at 48,210 clicks.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
-   "viralSource": {
-    "author": "@flornkm",
-    "url": "https://x.com/flornkm/status/2099530361873051745",
-    "impressions": 6014946,
-    "followers": 13081,
-    "text": "UI, but it ages: switch"
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (Standard Flat Switches)",
-     "src": "showcase-img/2026-12-25/ui-slot-03-slide-01.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-03-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (Tactile Patina Remake)",
-     "src": "showcase-img/2026-12-25/ui-slot-03-slide-02.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-03-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-04-set",
-   "date": "2026-12-25",
-   "kind": "slide-set",
-   "slot": "UI Slot 4",
-   "slotKey": "UI Slot 4",
-   "title": "UI Slot 4 · Before / After · What if your UI had physical mass? (viral remake)",
-   "src": "showcase-img/2026-12-25/ui-slot-04-slide-01.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-04-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "4",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "What if your UI had physical mass?\n\nBefore: renaming a folder and wiring $142,500 look and feel identical.\nAfter: light edits float at 12g, prod deploys carry 850g, and irreversible wires sink into the canvas at 4.2kg.\n\nInspired by @flornkm.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "High-stakes buttons should feel heavy.\n\nMapped interaction weight to real consequence: 12g tap → 850g slide → 4.2kg hold-for-1.5s.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Before / after: weightless SaaS cards vs a gravitational UI system where risk has real visual mass.",
-     "score": 8
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 4 (2026-12-25).\nOriginal: \"What if your UI had physical mass?\" by @flornkm, 937K views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2025991708429979780\nSlide 01 (Before): three identical flat cards (Rename Folder, Prod Deploy, $142.5K Wire).\nSlide 02 (After): our gravitational mass remake (12g feather, 850g dense, 4.2kg anchored hold-to-authorize).\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
-   "viralSource": {
-    "author": "@flornkm",
-    "url": "https://x.com/flornkm/status/2025991708429979780",
-    "impressions": 937454,
-    "followers": 13081,
-    "text": "What if your UI had physical mass?"
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (Weightless SaaS Cards)",
-     "src": "showcase-img/2026-12-25/ui-slot-04-slide-01.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-04-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (Gravitational Mass System)",
-     "src": "showcase-img/2026-12-25/ui-slot-04-slide-02.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-04-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-05-set",
-   "date": "2026-12-25",
-   "kind": "slide-set",
-   "slot": "UI Slot 5",
-   "slotKey": "UI Slot 5",
-   "title": "UI Slot 5 · Before / After · Messaging that heals typos after sending (viral remake)",
-   "src": "showcase-img/2026-12-25/ui-slot-05-slide-01.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-05-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "5",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "What if messages silently fixed your typos 400ms after you hit send?\n\nBefore: three awkward *correction pings.\nAfter: Quiet Fix heals obvious slips inline with a subtle dotted underline and tap-to-diff.\n\nInspired by @flornkm.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "Nobody wants three notifications just because you typed 'teh' instead of 'the'.\n\nRedesigned post-send typo healing with a 3-second grace window and transparent tap-to-diff.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Before / after: asterisk correction clutter vs calm post-send typo healing. Would you turn Quiet Fix on?",
-     "score": 8
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 5 (2026-12-25).\nOriginal: \"What if iMessage fixes your typos after you sent them?\" by @flornkm, 750K views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2054586464667938880\nSlide 01 (Before): typical thread cluttered with *the and *15 mins follow-up messages.\nSlide 02 (After): our Quiet Fix remake with inline shimmer healing, tap-to-diff pill, and 3 UX rules.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
-   "viralSource": {
-    "author": "@flornkm",
-    "url": "https://x.com/flornkm/status/2054586464667938880",
-    "impressions": 750502,
-    "followers": 13081,
-    "text": "What if iMessage fixes your typos after you sent them?"
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (Asterisk Correction Clutter)",
-     "src": "showcase-img/2026-12-25/ui-slot-05-slide-01.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-05-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (Silent Post-Send Typo Healing)",
-     "src": "showcase-img/2026-12-25/ui-slot-05-slide-02.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-05-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-06-set",
-   "date": "2026-12-25",
-   "kind": "slide-set",
-   "slot": "UI Slot 6",
-   "slotKey": "UI Slot 6",
-   "title": "UI Slot 6 · Before / After · What if you could see what you copied? (viral remake)",
-   "src": "showcase-img/2026-12-25/ui-slot-06-slide-01.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-06-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "6",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "You press ⌘C five times because your clipboard is invisible.\n\nRedesigned it as a live corner HUD: color swatches, clean URLs, auto-masked API keys, and ⌘1/⌘2/⌘3 instant paste.\n\nInspired by @flornkm.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "How is it 2026 and desktop OSes still don't show you what's sitting on your clipboard?\n\nBefore / after: blind ⌘C vs a Visible Clipboard Dock with secret shielding.",
-     "score": 9
-    },
-    {
-     "label": "Variant 2",
-     "text": "One small OS micro-HUD that prevents pasting an old API key into a client channel.",
-     "score": 8
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 6 (2026-12-25).\nOriginal: \"What if you could see what you copied?\" by @flornkm, 258K views from a 13.1K-follower account.\nhttps://x.com/flornkm/status/2061831957089321117\nSlide 01 (Before): blind ⌘C buffer and accidental secret paste.\nSlide 02 (After): our Visible Clipboard Dock HUD with live color swatch, stripped link, and auto-masked secret shield.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
-   "viralSource": {
-    "author": "@flornkm",
-    "url": "https://x.com/flornkm/status/2061831957089321117",
-    "impressions": 258382,
-    "followers": 13081,
-    "text": "What if you could see what you copied?"
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (The Invisible Clipboard)",
-     "src": "showcase-img/2026-12-25/ui-slot-06-slide-01.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-06-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (Visible Clipboard Dock HUD)",
-     "src": "showcase-img/2026-12-25/ui-slot-06-slide-02.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-06-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-07-set",
-   "date": "2026-12-25",
-   "kind": "slide-set",
-   "slot": "UI Slot 7",
-   "slotKey": "UI Slot 7",
-   "title": "UI Slot 7 · Before / After · One-tap 'Undo Refresh' pill (viral remake)",
-   "src": "showcase-img/2026-12-25/ui-slot-07-slide-01.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-07-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "7",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Accidental pull-to-refresh is the most annoying bug in mobile UX.\n\nBefore: the post you were reading vanishes forever.\nAfter: a 6-second frosted pill restores your exact scroll position and names the post you left.\n\nInspired by @benjitaylor.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "Every feed app should freeze the previous scroll snapshot for 30 seconds on refresh.\n\nOne tap on 'Undo refresh · Return to @alex_design's post' brings it back in 1 frame.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Before / after: lost feed scroll vs One-Tap Undo Refresh. What other quality-of-life mobile fix should be mandatory?",
-     "score": 8
-    }
-   ],
-   "context": "Before / After viral remake · UI Slot 7 (2026-12-25).\nOriginal: \"We're exploring an 'Undo refresh' feature...\" by @benjitaylor, 709K views.\nhttps://x.com/benjitaylor/status/2126721158783680626\nSlide 01 (Before): accidental refresh wiping out a post mid-sentence.\nSlide 02 (After): our One-Tap Undo Refresh frosted pill with author context + 3-step implementation spec.\nFormat: 2-slide set, 1440×900 each, 4x (5760×3600).",
-   "viralSource": {
-    "author": "@benjitaylor",
-    "url": "https://x.com/benjitaylor/status/2126721158783680626",
-    "impressions": 709227,
-    "followers": 238368,
-    "text": "We’re exploring an ‘Undo refresh’ feature, which lets you easily go back to what you were just looking at in one tap."
-   },
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Before (Accidental Pull-to-Refresh)",
-     "src": "showcase-img/2026-12-25/ui-slot-07-slide-01.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-07-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · After (One-Tap Undo Refresh Pill)",
-     "src": "showcase-img/2026-12-25/ui-slot-07-slide-02.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-07-slide-02.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-08-set",
-   "date": "2026-12-25",
-   "kind": "slide-set",
-   "slot": "UI Slot 8",
-   "slotKey": "UI Slot 8",
-   "title": "UI Slot 8 · One-line visual concept · Loading screens, redesigned to be honest",
-   "src": "showcase-img/2026-12-25/ui-slot-08-slide-01.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-08-slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "8",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Loading screens, redesigned to be honest.\n\nSlide 1: what apps say ('Almost there…' at 99%)\nSlide 2: what the backend is actually doing\nSlide 3: how to design transparent progress UI that users actually trust.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "'Optimizing your workspace' is corporate for 'waiting on an unindexed SQL query.'\n\n3 slides: the lie, the honest version, and the real UX fix.",
-     "score": 9
-    },
-    {
-     "label": "Variant 2",
-     "text": "Named stages + elapsed time + a working Cancel button cut perceived wait time by ~35%. Stop shipping fake 99% bars.",
-     "score": 8
-    }
-   ],
-   "context": "One-Line Visual Concept · UI Slot 8 (2026-12-25).\n\"Loading screens, redesigned to be honest\" — 3-slide punchy breakout format.\nSlide 01: The polite corporate lies ('Almost there...', stuck at 99%).\nSlide 02: Honest engineering truth (slow SQL JOIN, 14.2MB fonts, cold start).\nSlide 03: Transparent Progress UI pattern (named steps, real elapsed seconds, working Cancel, background-notify toggle).\nFormat: 3-slide set, 1440×900 each, 4x (5760×3600).",
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · What Apps Say (The Lie)",
-     "src": "showcase-img/2026-12-25/ui-slot-08-slide-01.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-08-slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · Honest Engineering Truth",
-     "src": "showcase-img/2026-12-25/ui-slot-08-slide-02.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-08-slide-02.png"
-    },
-    {
-     "index": 3,
-     "title": "Slide 03 · Transparent Progress UI (The Fix)",
-     "src": "showcase-img/2026-12-25/ui-slot-08-slide-03.png",
-     "url": "./showcase-img/2026-12-25/ui-slot-08-slide-03.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-09.png",
-   "date": "2026-12-25",
-   "kind": "ui",
-   "slot": "UI Slot 9",
-   "slotKey": "UI Slot 9",
-   "title": "UI Slot 9 · Micro-detail fix · How to make Empty States not suck",
-   "src": "showcase-img/2026-12-25/ui-slot-09.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-09.png",
-   "figmaUrl": "",
-   "todaySlot": "9",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "How to make Empty States not suck:\n\n1. Ghost preview rows so users see the layout\n2. Outcome copy instead of 'No data found'\n3. One primary CTA + a 'Load 5 sample rows' escape hatch\n4. Subtle keyboard shortcut hint",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "'No data found' is the fastest way to kill onboarding momentum.\n\nBefore vs After: 4 micro-details that turn a dead screen into activation.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Empty state checklist: ghost preview, outcome copy, sample sandbox, keyboard hint. Bookmark for your next SaaS dashboard.",
-     "score": 8
-    }
-   ],
-   "context": "Micro-Detail Fix · UI Slot 9 (2026-12-25).\nZoomed-in \"How to make Empty States not suck\" component breakdown comparing a cold 'No data found' box against a high-momentum empty state with ghost rows, outcome copy, sample data button, and keyboard shortcut hint.\nSingle image, 1440×900, 4x (5760×3600)."
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-10.png",
-   "date": "2026-12-25",
-   "kind": "ui",
-   "slot": "UI Slot 10",
-   "slotKey": "UI Slot 10",
-   "title": "UI Slot 10 · AI Workflow UI · Pull Request for Design Tokens (Figma + AI diff review)",
-   "src": "showcase-img/2026-12-25/ui-slot-10.png",
-   "url": "./showcase-img/2026-12-25/ui-slot-10.png",
-   "figmaUrl": "",
-   "todaySlot": "10",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "What if AI design edits opened as a Pull Request instead of overwriting your Figma canvas?\n\nSide-by-side visual diff, exact token deltas, WCAG AA check, and per-layer Accept / Reject.\n\nWould you use this or keep tweaking by hand?",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "The reason designers don't trust AI in Figma: it mutates 14 frames silently.\n\nConcept: a Git-style visual diff review for design tokens so the designer keeps final taste.",
-     "score": 9
-    },
-    {
-     "label": "Variant 2",
-     "text": "AI + Figma workflow idea: let the agent audit contrast and hardcoded px values, then review every change like a code PR.",
-     "score": 8
-    }
-   ],
-   "context": "AI Workflow UI · UI Slot 10 (2026-12-25).\n\"Pull Request for Design Tokens\" — AI + Figma visual diff review concept built to spark designer replies.\nShows 14 frames audited, 6 proposed token fixes, side-by-side Before (hardcoded 3.1:1) vs After (bound tokens, WCAG AA 7.2:1), and granular Reject / Accept & Bind Tokens controls.\nSingle image, 1440×900, 4x (5760×3600)."
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-11-set",
-   "date": "2026-12-25",
-   "kind": "slide-set",
-   "slot": "UI Slot 11",
-   "slotKey": "UI Slot 11",
-   "title": "UI Slot 11 · Sidebar design · 13-slide carousel",
-   "src": "showcase-img/2026-12-25/sidebar-slides/slide-01.png",
-   "url": "./showcase-img/2026-12-25/sidebar-slides/slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "11",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Sidebar design, in 13 slides.\n\nThe left edge decides how fast people move. Group by the job, make one active row impossible to miss, keep the same order in the rail and the expanded sidebar, and pin the person to the footer.\n\nSave the checklist on the last slide.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "Most sidebars fail in the quiet details: badges on every row, a third level of nesting, shortcuts that shout, a drawer that reshuffles the order.\n\n13 slides on the sidebar patterns that keep navigation calm.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "A sidebar is a map of the product.\n\nSwitcher above search. Two levels of nesting, max. Badges only when something is waiting. Same order on the collapsed rail and the mobile drawer.\n\nWhich of these does your sidebar break?",
-     "score": 8
-    }
-   ],
-   "context": "Sidebar design slide set · UI Slot 11 (2026-12-25).\nOriginal 13-image carousel on sidebar design, requested by Tanzim from 5 sidebar reference posts.\nReferences and aspect ratios:\n@zahragr8r · 8 images · 640×2080 · 4:13\nhttps://x.com/zahragr8r/status/2135598779047010314\n@_heyrico · 12 images · 1280×4000 · 8:25\nhttps://x.com/_heyrico/status/2134665689290182668\n@halal_lab · 5 images · 2390×4096 · about 7:12\nhttps://x.com/halal_lab/status/2135985724453441603\n@noman_huge · 5 images · 1149×2406 · about 1:2.09\nhttps://x.com/noman_huge/status/2134958731473641950\n@dobroslav_dev · 10 images · 1258×4096 · about 4:13\nhttps://x.com/dobroslav_dev/status/2133953775572595088\nChosen format: 4:13 tall portrait, matching the dominant reference ratio. Each slide is 1080×3510 designed, exported at 3x (3240×10530).\nOutline:\n01 Cover · The left edge decides how fast people move\n02 Hierarchy and grouping\n03 Active state clarity\n04 Icon and label alignment\n05 Collapsed rail vs expanded width\n06 Workspace switcher and search placement\n07 Nested tree depth limit\n08 Badge and counter restraint\n09 Footer and profile anchoring\n10 Light vs dark contrast\n11 Keyboard shortcut hints\n12 Responsive drawer behavior\n13 Takeaway checklist · @Tanzim939\nStyle: warm paper canvas, Fraunces headlines, persimmon accent, original Northline and Fieldnote sidebar mockups. No slot labels or meta headers baked into the slides.",
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Cover · The left edge decides how fast people move",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-01.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · Hierarchy and grouping · Group by the job, not the alphabet",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-02.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-02.png"
-    },
-    {
-     "index": 3,
-     "title": "Slide 03 · Active state · One row should be impossible to miss",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-03.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-03.png"
-    },
-    {
-     "index": 4,
-     "title": "Slide 04 · Icon and label alignment · One column for icons, one edge for labels",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-04.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-04.png"
-    },
-    {
-     "index": 5,
-     "title": "Slide 05 · Collapsed rail and expanded width · Two widths, one order",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-05.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-05.png"
-    },
-    {
-     "index": 6,
-     "title": "Slide 06 · Workspace switcher and search · Identity first, then a way to find",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-06.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-06.png"
-    },
-    {
-     "index": 7,
-     "title": "Slide 07 · Nested trees · Stop nesting at two levels",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-07.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-07.png"
-    },
-    {
-     "index": 8,
-     "title": "Slide 08 · Badges and counters · A badge means something is waiting",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-08.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-08.png"
-    },
-    {
-     "index": 9,
-     "title": "Slide 09 · Footer and profile · Anchor the person at the bottom",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-09.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-09.png"
-    },
-    {
-     "index": 10,
-     "title": "Slide 10 · Light and dark contrast · Contrast is part of the structure",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-10.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-10.png"
-    },
-    {
-     "index": 11,
-     "title": "Slide 11 · Keyboard shortcuts · Show the shortcut, don't shout it",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-11.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-11.png"
-    },
-    {
-     "index": 12,
-     "title": "Slide 12 · Responsive drawer · On a small screen, keep the same order",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-12.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-12.png"
-    },
-    {
-     "index": 13,
-     "title": "Slide 13 · Takeaway · Sidebar design checklist",
-     "src": "showcase-img/2026-12-25/sidebar-slides/slide-13.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides/slide-13.png"
-    }
-   ]
-  },
-  {
-   "id": "showcase-img/2026-12-25/ui-slot-12-set",
-   "date": "2026-12-25",
-   "kind": "slide-set",
-   "slot": "UI Slot 12",
-   "slotKey": "UI Slot 12",
-   "title": "UI Slot 12 · Sidebar design · Dark-mode architecture · 13-slide carousel",
-   "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png",
-   "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png",
-   "figmaUrl": "",
-   "todaySlot": "12",
-   "captions": [
-    {
-     "label": "Draft 1",
-     "text": "Dark sidebar design, in 13 slides.\n\nA dark sidebar should feel like structure, not a shadow. Keep one row height, put the command field under the workspace, and let pinned favorites stay above the scrolling list.\n\nThe checklist is on the last slide.",
-     "score": 9
-    },
-    {
-     "label": "Variant 1",
-     "text": "Obsidian navigation has its own rules.\n\nHairlines instead of heavy fills. One cool accent for the active row. Status dots only where the state changes a decision. A collapsed rail that still names itself on hover.\n\n13 slides on dark-mode sidebar architecture.",
-     "score": 8
-    },
-    {
-     "label": "Variant 2",
-     "text": "Switching workspaces should not rebuild the map.\n\nPins stay put. The edge can be dragged, and the width stays. Plan usage sits in the footer, not in the nav. Empty groups hide their heading.\n\nWhich of these does your dark sidebar miss?",
-     "score": 8
-    }
-   ],
-   "context": "Sidebar design slide set · UI Slot 12 (2026-12-25).\nSecond 13-image carousel on sidebar design, a distinct dark-mode variant of Slot 11.\nFormat: 4:13 tall portrait, same as Slot 11. Each slide is 1080×3510 designed, exported at 3x (3240×10530).\nOutline:\n01 Cover · A dark sidebar should feel like structure, not a shadow\n02 Spatial rhythm · Repeat one row height. Let the gaps do the grouping\n03 Command palette · Search is a jump, not a filter buried in a list\n04 Workspace switching · Switching tenants should not rebuild the map\n05 Pinned and scrolling · Pin the few. Let the rest scroll\n06 Status and presence · A dot is enough when the state is live\n07 Hover and focus · Hover lifts. Focus draws a ring\n08 Collapsed rail · Icons alone need a name on hover\n09 Split-pane resize · The edge should be draggable, and it should remember\n10 Footer quota · Plan usage belongs in the footer, not the nav\n11 Empty groups · If a group has nothing in it, hide the heading\n12 Density · Compact rows still need a target you can hit\n13 Takeaway · Build the dark sidebar as a system · @Tanzim939\nStyle: obsidian dark canvas, geometric sans headlines, monospace micro-labels, electric blue and mint accents, original Lumen treasury sidebar mockups. No slot labels or meta headers baked into the slides.",
-   "slides": [
-    {
-     "index": 1,
-     "title": "Slide 01 · Cover · A dark sidebar should feel like structure, not a shadow",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-01.png"
-    },
-    {
-     "index": 2,
-     "title": "Slide 02 · Spatial rhythm · Repeat one row height. Let the gaps do the grouping",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-02.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-02.png"
-    },
-    {
-     "index": 3,
-     "title": "Slide 03 · Command palette · Search is a jump, not a filter buried in a list",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-03.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-03.png"
-    },
-    {
-     "index": 4,
-     "title": "Slide 04 · Workspace switching · Switching tenants should not rebuild the map",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-04.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-04.png"
-    },
-    {
-     "index": 5,
-     "title": "Slide 05 · Pinned and scrolling · Pin the few. Let the rest scroll",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-05.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-05.png"
-    },
-    {
-     "index": 6,
-     "title": "Slide 06 · Status and presence · A dot is enough when the state is live",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-06.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-06.png"
-    },
-    {
-     "index": 7,
-     "title": "Slide 07 · Hover and focus · Hover lifts. Focus draws a ring",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-07.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-07.png"
-    },
-    {
-     "index": 8,
-     "title": "Slide 08 · Collapsed rail · Icons alone need a name on hover",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-08.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-08.png"
-    },
-    {
-     "index": 9,
-     "title": "Slide 09 · Split-pane resize · The edge should be draggable, and it should remember",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-09.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-09.png"
-    },
-    {
-     "index": 10,
-     "title": "Slide 10 · Footer quota · Plan usage belongs in the footer, not the nav",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-10.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-10.png"
-    },
-    {
-     "index": 11,
-     "title": "Slide 11 · Empty groups · If a group has nothing in it, hide the heading",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-11.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-11.png"
-    },
-    {
-     "index": 12,
-     "title": "Slide 12 · Density · Compact rows still need a target you can hit",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-12.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-12.png"
-    },
-    {
-     "index": 13,
-     "title": "Slide 13 · Takeaway · Build the dark sidebar as a system",
-     "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-13.png",
-     "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-13.png"
-    }
-   ]
-  }
- ]
+  ]
 }

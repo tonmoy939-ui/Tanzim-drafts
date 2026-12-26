@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Design Critique · 2012 Redline PDF vs 2026 AI Spatial Review</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body {
+    background: #111216; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden;
+  }
+  .era-old {
+    background: #D6D8DC; padding: 30px 32px; display: flex; flex-direction: column; gap: 16px;
+    border-right: 2px solid #2A2D36;
+  }
+  .pdf-bar {
+    background: linear-gradient(180deg, #525659 0%, #3C3F41 100%); color: #E5E7EB;
+    padding: 10px 16px; border-radius: 6px; font-size: 12px; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+  }
+  .pdf-page {
+    flex: 1; background: #FFFFFF; border: 1px solid #9CA3AF; box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    padding: 36px; position: relative; color: #1F2937; display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .red-box {
+    border: 2px dashed #DC2626; padding: 24px; position: relative; background: rgba(220,38,38,0.03);
+  }
+  .red-dim {
+    position: absolute; background: #DC2626; color: #fff; font-size: 10.5px; font-weight: 700;
+    padding: 2px 6px; border-radius: 2px;
+  }
+  .old-btn {
+    display: inline-block; margin-top: 16px; padding: 11px 22px; border-radius: 5px;
+    background: linear-gradient(180deg, #4B91F7 0%, #1C64D1 100%); color: #fff; font-size: 13px; font-weight: 700;
+    border: 1px solid #13489C; position: relative;
+  }
+  .sticky-old {
+    background: #FEF08A; border: 1px solid #CA8A04; padding: 12px 14px; font-size: 12px; color: #422006;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.12); line-height: 1.45;
+  }
+  .era-new {
+    background: radial-gradient(700px 540px at 70% 20%, #1B2234 0%, #0B0D13 78%);
+    padding: 30px 32px; display: flex; flex-direction: column; gap: 16px; color: #F8FAFC;
+  }
+  .ai-bar {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    padding: 10px 16px; border-radius: 12px; font-size: 12px; font-weight: 600;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .ai-pill { background: rgba(56,189,248,0.16); color: #7DD3FC; border: 1px solid rgba(56,189,248,0.35); padding: 3px 10px; border-radius: 999px; font-size: 11px; }
+  .ai-stage {
+    flex: 1; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 18px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
+    position: relative;
+  }
+  .live-card {
+    background: #141824; border: 1px solid rgba(56,189,248,0.45); border-radius: 18px; padding: 24px;
+    box-shadow: 0 0 0 4px rgba(56,189,248,0.1), 0 20px 50px rgba(0,0,0,0.45);
+  }
+  .ai-checks { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+  .chk {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
+    font-size: 12.5px;
+  }
+  .chk-fix { padding: 5px 11px; border-radius: 8px; background: #38BDF8; color: #04131E; font-weight: 700; font-size: 11.5px; }
+  .chk-ok { color: #6EE7B7; font-weight: 600; font-size: 11.5px; }
+
+</style>
+</head>
+<body>
+  <section class="era-old">
+    <div class="pdf-bar">
+      <span class="mono">Checkout_Redline_FINAL_v9.pdf (14.8 MB)</span>
+      <span class="mono">Page 14 / 42</span>
+    </div>
+    <div class="pdf-page">
+      <div>
+        <div style="font-size:11px;color:#6B7280;margin-bottom:16px;" class="mono">SPECIFICATION SHEET · HAND-ANNOTATED</div>
+        <div class="red-box">
+          <span class="red-dim mono" style="top:-11px;left:18px;">padding: 24px</span>
+          <span class="red-dim mono" style="right:-12px;top:40%;">h: 174px</span>
+          <div style="font-size:20px;font-weight:700;">Upgrade to Studio Plan</div>
+          <div style="font-size:13px;color:#6B7280;margin-top:6px;">Helvetica Neue 13px · #6B7280 · line-height 18px</div>
+          <div class="old-btn">
+            Confirm Payment
+            <span class="red-dim mono" style="bottom:-22px;left:0;">#1C64D1 · 5px radius</span>
+          </div>
+        </div>
+      </div>
+      <div class="sticky-old">
+        <b>Comment #38 (Dev Handoff):</b><br/>
+        “Can you re-export the button PNG at @2x? Also the redline says 24px padding but the PSD layer is 21px. Please email updated PDF.”
+      </div>
+    </div>
+  </section>
+  <section class="era-new">
+    <div class="ai-bar">
+      <span>Zim Review · Live Figma + Code Diff</span>
+      <span class="ai-pill mono">AI Audit · 0.2s</span>
+    </div>
+    <div class="ai-stage">
+      <div class="live-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span style="font-size:20px;font-weight:700;letter-spacing:-0.02em;">Upgrade to Studio Plan</span>
+          <span class="mono" style="font-size:11px;color:#7DD3FC;">var(--space-6)</span>
+        </div>
+        <p style="font-size:13.5px;color:#94A3B8;margin-top:6px;">Synced directly with <span class="mono" style="color:#E2E8F0;">BillingCard.tsx</span> · 0 drift</p>
+        <div style="margin-top:16px;display:inline-flex;align-items:center;gap:10px;padding:11px 20px;border-radius:11px;background:#38BDF8;color:#04131E;font-size:13.5px;font-weight:700;">
+          Confirm Payment
+        </div>
+      </div>
+      <div class="ai-checks">
+        <div class="chk">
+          <span><b>Contrast Audit</b> · Subtitle vs #141824 (7.4:1 AAA)</span>
+          <span class="chk-ok">✓ Passed</span>
+        </div>
+        <div class="chk">
+          <span><b>Token Drift</b> · Button radius 11px → <span class="mono">--radius-md (12px)</span></span>
+          <span class="chk-fix">Apply Fix</span>
+        </div>
+        <div class="chk">
+          <span><b>Touch Target</b> · CTA height 44px · WCAG 2.2 AA</span>
+          <span class="chk-ok">✓ Passed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Mint Signal</title>
+<style>
+  html, body { margin:0; padding:0; width:744px; height:4096px; overflow:hidden; background:#000; }
+  .stage { position:relative; width:744px; height:4096px; overflow:hidden; }
+  .bg, .blob, .silk { position:absolute; }
+  .bg { inset:0; }
+  .silk { left:-20%; width:140%; }
+  .stars { position:absolute; left:0; top:0; width:744px; height:3000px; pointer-events:none; }
+  .grain { position:absolute; inset:0; width:100%; height:100%; opacity:.22; mix-blend-mode:overlay; pointer-events:none; }
+  .mark { position:absolute; left:36px; top:56px; display:flex; gap:10px; }
+  .mark i { display:block; width:28px; height:78px; background:#10241C; }
+  .brand { position:absolute; right:48px; top:78px; color:#10241C; font-family:"Inter", sans-serif; font-weight:400; font-size:28px; letter-spacing:-0.02em; }
+  .title { position:absolute; left:52px; top:168px; color:#10241C; font-family:"Inter", sans-serif; font-weight:500; font-size:118px; line-height:0.92; letter-spacing:-0.045em; }
+  .swatches { position:absolute; left:0; right:0; top:3006px; height:1090px; background:linear-gradient(180deg, #F2FBF6 0%, #F2FBF6 14%, #CDEADB 26%, #CDEADB 34%, #96D2B6 46%, #96D2B6 54%, #4EA888 66%, #4EA888 74%, #1C4A3A 86%, #1C4A3A 100%); }
+  .hex { position:absolute; left:54px; display:flex; align-items:center; font-family:"Inter", sans-serif; font-weight:500; font-size:52px; letter-spacing:-0.02em; }
+</style>
+</head>
+<body>
+<div class="stage">
+  
+      <div class="bg" style="background:linear-gradient(180deg,#E5F6EE 0%,#CDEEDD 36%,#B7E4D0 64%,#DDF3E8 100%)"></div>
+      <div class="blob" style="left:-100px;top:1460px;width:960px;height:820px;background:radial-gradient(closest-side,rgba(255,255,255,.85),rgba(230,250,240,0) 70%);filter:blur(12px)"></div>
+      <div class="blob" style="left:100px;top:1960px;width:780px;height:800px;background:radial-gradient(closest-side,rgba(70,180,140,.4),rgba(90,190,150,0) 72%);filter:blur(22px)"></div>
+      <div class="blob" style="left:-60px;top:2400px;width:880px;height:580px;background:radial-gradient(closest-side,rgba(160,220,196,.55),rgba(190,230,214,0) 74%);filter:blur(18px)"></div>
+     
+  
+  
+  <div class="mark"><i></i><i></i><i></i></div>
+  <div class="brand">@zimgrids</div>
+  <div class="title">Mint<br>Signal</div>
+  <div class="swatches"></div>
+  <div class="hex" style="top:3006px;height:218px;color:#111111">#F2FBF6</div><div class="hex" style="top:3224px;height:218px;color:#111111">#CDEADB</div><div class="hex" style="top:3442px;height:218px;color:#111111">#96D2B6</div><div class="hex" style="top:3660px;height:218px;color:#111111">#4EA888</div><div class="hex" style="top:3878px;height:218px;color:#FFFFFF">#1C4A3A</div>
+</div>
+</body>
+</html>

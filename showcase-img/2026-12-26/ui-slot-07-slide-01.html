@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Generic Portfolio · Sterile SaaS Template</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #FFFFFF; color: #111827; padding: 34px 72px; display: flex; flex-direction: column; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid #E5E7EB; }
+  .logo { font-weight: 700; font-size: 16px; }
+  .links { display: flex; gap: 24px; font-size: 13.5px; color: #6B7280; }
+  .hero { text-align: center; padding: 64px 0 50px; }
+  .hero h1 { font-size: 46px; font-weight: 800; letter-spacing: -0.03em; }
+  .hero p { font-size: 17px; color: #6B7280; margin-top: 14px; max-width: 580px; margin-inline: auto; line-height: 1.5; }
+  .btns { display: flex; gap: 12px; justify-content: center; margin-top: 26px; }
+  .b1 { padding: 12px 24px; border-radius: 8px; background: #2563EB; color: #fff; font-weight: 600; font-size: 14px; }
+  .b2 { padding: 12px 24px; border-radius: 8px; border: 1px solid #D1D5DB; color: #374151; font-weight: 600; font-size: 14px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 20px; flex: 1; }
+  .card { border: 1px solid #E5E7EB; border-radius: 12px; padding: 22px; background: #F9FAFB; display: flex; flex-direction: column; gap: 12px; }
+  .thumb { height: 150px; border-radius: 8px; background: #E5E7EB; }
+  .card h3 { font-size: 16px; font-weight: 700; }
+  .card p { font-size: 13px; color: #6B7280; line-height: 1.5; }
+
+</style>
+</head>
+<body>
+  <nav><div class="logo">Zim Portfolio</div><div class="links"><span>About</span><span>Projects</span><span>Resume</span><span>Contact</span></div></nav>
+  <section class="hero">
+    <h1>Hi, I’m Zim — Product Designer</h1>
+    <p>Passionate about crafting clean, user-centric digital experiences and scalable design systems for modern startups.</p>
+    <div class="btns"><span class="b1">Hire Me</span><span class="b2">View Projects</span></div>
+  </section>
+  <section class="cards">
+    <div class="card"><div class="thumb"></div><h3>Project One</h3><p>Redesigned the onboarding experience and improved user engagement metrics across web and mobile.</p></div>
+    <div class="card"><div class="thumb"></div><h3>Project Two</h3><p>Created a comprehensive component library and design tokens for an enterprise SaaS platform.</p></div>
+    <div class="card"><div class="thumb"></div><h3>Project Three</h3><p>Built an analytics dashboard with intuitive data visualization and responsive layouts.</p></div>
+  </section>
+</body>
+</html>

@@ -411,7 +411,11 @@ body.light .info-btn:hover,body.light .info-btn[aria-expanded="true"]{background
           var gl = text("group-label", base + " · " + cleanTitle(it.title).replace(/^UI Slot \d+ · /, ""), x, y, 15);
           y += 30;
           var tall = slides.every(function (s) { return /sidebar/.test(s.src); }) || cat.key === "sidebar";
+          var palette = slides.some(function (s) { return /palette-row/.test(s.src || ""); });
           var sw = tall ? L.SW : 300, sh = tall ? Math.round(L.SW * 10530 / 3240) : Math.round(300 * 900 / 1440);
+          if (palette) { sw = 78; sh = Math.round(78 * 4800 / 500); }
+          var gradient = slides.some(function (s) { return /gradient-post/.test(s.src || ""); });
+          if (gradient) { sw = 112; sh = Math.round(112 * 4096 / 744); }
           slides.forEach(function (s, i) {
             frameEl({ x: x + i * (sw + L.SGAP), y: y + L.LABEL_H, w: sw, h: sh, tall: true, src: s.src, item: it,
               label: String(s.index).padStart(2, "0") + (s.title ? " · " + s.title.replace(/^Slide \d+ · /, "") : ""),

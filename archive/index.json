@@ -13,7 +13,8 @@
    "posts": true
   },
   "2026-12-26": {
-   "posts": true
+   "posts": true,
+   "ui": true
   }
  }
 }

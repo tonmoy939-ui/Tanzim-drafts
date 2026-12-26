@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Editorial Studio Desk · Personal Website</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body {
+    background: radial-gradient(1000px 700px at 18% 12%, #FAF6EE 0%, #EFE9DC 65%, #E5DDCD 100%);
+    color: #1E1C19; padding: 42px 58px; position: relative;
+    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 46px; align-items: center;
+  }
+  .paper-grain {
+    position: absolute; inset: 0; pointer-events: none;
+    background-image: radial-gradient(rgba(30,28,25,0.045) 1px, transparent 0);
+    background-size: 18px 18px;
+  }
+  .left { position: relative; z-index: 2; display: flex; flex-direction: column; gap: 28px; }
+  .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 600; color: #6E675C; letter-spacing: 0.04em; }
+  .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #D97706; box-shadow: 0 0 0 4px rgba(217,119,6,0.16); }
+  .headline { font-size: 76px; line-height: 0.98; letter-spacing: -0.025em; color: #191714; font-weight: 400; }
+  .headline em { font-style: italic; color: #B45309; }
+  .bio { font-size: 17px; line-height: 1.65; color: #4A453D; max-width: 560px; }
+  .index-list { display: flex; flex-direction: column; border-top: 1px solid rgba(30,28,25,0.14); max-width: 560px; }
+  .idx-row {
+    display: flex; justify-content: space-between; align-items: center; padding: 14px 4px;
+    border-bottom: 1px solid rgba(30,28,25,0.12); font-size: 14.5px;
+  }
+  .idx-row b { font-weight: 600; }
+  .idx-row span { color: #787063; font-size: 12.5px; }
+  .desk { position: relative; z-index: 2; height: 780px; }
+  .polaroid {
+    position: absolute; top: 24px; right: 16px; width: 350px; background: #FFFDF9;
+    padding: 16px 16px 26px; border-radius: 6px; transform: rotate(2.5deg);
+    box-shadow: 0 24px 55px rgba(30,28,25,0.16), 0 1px 2px rgba(0,0,0,0.08);
+    border: 1px solid rgba(30,28,25,0.08);
+  }
+  .pol-img {
+    height: 240px; border-radius: 3px;
+    background: linear-gradient(145deg, #1E293B 0%, #334155 48%, #D97706 135%);
+    display: flex; flex-direction: column; justify-content: flex-end; padding: 18px; color: #fff;
+  }
+  .pol-cap { margin-top: 14px; font-size: 13px; color: #5C5549; display: flex; justify-content: space-between; }
+  .clock-card {
+    position: absolute; top: 340px; left: 10px; width: 256px;
+    background: #1C1A17; color: #F7F3EA; border-radius: 24px; padding: 24px;
+    box-shadow: 0 24px 50px rgba(25,23,20,0.28); transform: rotate(-2deg);
+  }
+  .clock-time { font-size: 40px; font-weight: 700; letter-spacing: -0.03em; margin-top: 8px; }
+  .sticky {
+    position: absolute; bottom: 44px; right: 32px; width: 274px;
+    background: #FEF3C7; color: #451A03; padding: 22px 24px; border-radius: 4px 4px 22px 4px;
+    box-shadow: 0 18px 36px rgba(120,80,20,0.16); transform: rotate(1.5deg);
+    border-top: 4px solid #F59E0B;
+  }
+  .sticky p { font-size: 15px; line-height: 1.5; font-weight: 500; margin-top: 6px; }
+
+</style>
+</head>
+<body>
+  <div class="paper-grain"></div>
+  <section class="left">
+    <div class="eyebrow"><span class="live-dot"></span><span>ZIM STUDIO · ROOM 04 · OPEN FOR COLLAB</span></div>
+    <h1 class="headline serif">Interfaces that feel<br/><em>quietly handmade.</em></h1>
+    <p class="bio">I’m Zim. I design tactile software, miniature interaction studies, and calm developer tools. Everything on this desk is built in the open.</p>
+    <div class="index-list">
+      <div class="idx-row"><b>01 · Tactile Switch Physics</b><span class="mono">Essay · 2026</span></div>
+      <div class="idx-row"><b>02 · Zim Signals Research OS</b><span class="mono">Product · Shipped</span></div>
+      <div class="idx-row"><b>03 · Token Vision Extractor</b><span class="mono">Tool · Open Source</span></div>
+      <div class="idx-row"><b>04 · Notes on Quiet Software</b><span class="mono">Archive · 18 entries</span></div>
+    </div>
+  </section>
+  <section class="desk">
+    <div class="polaroid">
+      <div class="pol-img">
+        <div style="font-size:11px;opacity:0.75;" class="mono">STUDY #42 · INTERACTION</div>
+        <div style="font-size:22px;font-weight:700;margin-top:4px;">Refractive Glass Dial</div>
+      </div>
+      <div class="pol-cap"><span>Weekend prototype</span><span class="mono">Dec 2026</span></div>
+    </div>
+    <div class="clock-card">
+      <div style="font-size:11px;color:#A8A095;letter-spacing:0.08em;text-transform:uppercase;" class="mono">Studio Local Time</div>
+      <div class="clock-time tabular">06:24 <span style="font-size:18px;color:#D97706;">AM</span></div>
+      <div style="font-size:12px;color:#A8A095;margin-top:10px;">Rainy morning · Lo-fi ambient</div>
+    </div>
+    <div class="sticky">
+      <div class="mono" style="font-size:10.5px;text-transform:uppercase;letter-spacing:0.08em;color:#92400E;">Pinned Note</div>
+      <p>“Good software respects your nervous system. Leave room to breathe.”</p>
+      <div style="font-size:12px;color:#92400E;margin-top:12px;font-weight:600;">— @zimgrids</div>
+    </div>
+  </section>
+</body>
+</html>

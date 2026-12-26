@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Spatial Bento · Signal Hub</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body {
+    background: #F4F3EF;
+    color: #141413;
+    display: grid;
+    grid-template-columns: 236px 1fr;
+    padding: 20px;
+    gap: 18px;
+  }
+  .sidebar {
+    background: #FFFFFF;
+    border: 1px solid rgba(20,20,19,0.08);
+    border-radius: 22px;
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.03), 0 10px 30px rgba(0,0,0,0.03);
+  }
+  .brand { display: flex; align-items: center; gap: 10px; padding: 4px 8px 18px; }
+  .brand-mark {
+    width: 32px; height: 32px; border-radius: 10px;
+    background: linear-gradient(135deg, #141413 0%, #3F3F3C 100%);
+    color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.25);
+  }
+  .brand-name { font-weight: 700; font-size: 15px; letter-spacing: -0.02em; }
+  .brand-sub { font-size: 11px; color: #787772; }
+  .nav-sec { font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9A9891; padding: 10px 10px 6px; }
+  .nav-item {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 9px 11px; border-radius: 11px; font-size: 13px; font-weight: 500; color: #4A4945; margin-bottom: 2px;
+  }
+  .nav-item.active {
+    background: #141413; color: #FFFFFF; font-weight: 600;
+    box-shadow: 0 4px 12px rgba(20,20,19,0.16);
+  }
+  .nav-badge { font-size: 11px; padding: 2px 7px; border-radius: 999px; background: #F1F0EC; color: #575650; font-weight: 600; }
+  .nav-item.active .nav-badge { background: rgba(255,255,255,0.18); color: #fff; }
+  .user-card {
+    display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 14px;
+    background: #F8F7F4; border: 1px solid rgba(20,20,19,0.06);
+  }
+  .u-av { width: 34px; height: 34px; border-radius: 50%; background: #E4E2DA; display: grid; place-items: center; font-weight: 700; font-size: 12px; color: #141413; }
+  .main { display: flex; flex-direction: column; gap: 16px; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; padding: 4px 6px; }
+  .topbar h1 { font-size: 24px; font-weight: 700; letter-spacing: -0.03em; }
+  .topbar p { font-size: 13px; color: #6E6D68; margin-top: 2px; }
+  .controls { display: flex; align-items: center; gap: 10px; }
+  .search-pill {
+    display: flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 12px;
+    background: #FFFFFF; border: 1px solid rgba(20,20,19,0.09); font-size: 12.5px; color: #7C7A74; width: 240px;
+  }
+  .kbd { margin-left: auto; font-size: 10.5px; padding: 2px 6px; border-radius: 6px; background: #F4F3EF; color: #6E6D68; border: 1px solid rgba(20,20,19,0.08); }
+  .btn-primary {
+    padding: 9px 16px; border-radius: 12px; background: #141413; color: #fff; font-size: 12.5px; font-weight: 600;
+    box-shadow: 0 6px 16px rgba(20,20,19,0.16);
+  }
+  .bento-top { display: grid; grid-template-columns: 1.55fr 1fr; gap: 16px; height: 392px; }
+  .card {
+    background: #FFFFFF; border: 1px solid rgba(20,20,19,0.08); border-radius: 22px; padding: 22px 24px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.025), 0 12px 32px rgba(0,0,0,0.03);
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .card-head { display: flex; justify-content: space-between; align-items: center; }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #7E7C76; }
+  .chip-live { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 999px; background: #ECFDF5; color: #047857; font-size: 11px; font-weight: 600; border: 1px solid #A7F3D0; }
+  .dot-live { width: 7px; height: 7px; border-radius: 50%; background: #10B981; }
+  .hero-stat { display: flex; align-items: baseline; gap: 14px; margin-top: 8px; }
+  .hero-stat .num { font-size: 46px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+  .hero-stat .delta { font-size: 13px; font-weight: 600; color: #047857; background: #ECFDF5; padding: 4px 9px; border-radius: 8px; }
+  .bars { display: grid; grid-template-columns: repeat(12, 1fr); gap: 8px; align-items: end; height: 158px; margin-top: 14px; padding-top: 10px; }
+  .bar-col { display: flex; flex-direction: column; align-items: center; gap: 6px; height: 100%; justify-content: flex-end; }
+  .bar-fill { width: 100%; border-radius: 9px; background: #E9E7E0; position: relative; }
+  .bar-fill.hi { background: linear-gradient(180deg, #141413 0%, #383834 100%); box-shadow: 0 6px 14px rgba(20,20,19,0.18); }
+  .bar-fill.accent { background: linear-gradient(180deg, #F97316 0%, #EA580C 100%); box-shadow: 0 6px 16px rgba(249,115,22,0.28); }
+  .bar-lbl { font-size: 10.5px; color: #8A8880; font-weight: 500; }
+  .kpi-strip { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+  .kpi-mini { background: #F8F7F4; border-radius: 13px; padding: 11px 13px; border: 1px solid rgba(20,20,19,0.05); }
+  .kpi-mini .k { font-size: 11px; color: #7A7872; }
+  .kpi-mini .v { font-size: 18px; font-weight: 700; margin-top: 3px; letter-spacing: -0.02em; }
+  .cluster-list { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+  .cluster-row { padding: 12px 14px; border-radius: 14px; background: #F8F7F4; border: 1px solid rgba(20,20,19,0.055); }
+  .cr-top { display: flex; justify-content: space-between; align-items: center; font-size: 13px; font-weight: 600; }
+  .cr-bar-bg { height: 7px; border-radius: 999px; background: #E6E4DC; margin-top: 8px; overflow: hidden; }
+  .cr-bar { height: 100%; border-radius: 999px; }
+  .cr-meta { font-size: 11px; color: #787670; margin-top: 6px; display: flex; justify-content: space-between; }
+  .bento-bot { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; flex: 1; }
+  .quote-card { background: #FFFFFF; border: 1px solid rgba(20,20,19,0.08); border-radius: 22px; padding: 20px 22px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 1px 2px rgba(0,0,0,0.025), 0 10px 28px rgba(0,0,0,0.03); }
+  .tag-row { display: flex; gap: 6px; align-items: center; }
+  .tag { font-size: 11px; font-weight: 600; padding: 4px 9px; border-radius: 8px; background: #F4F3EF; color: #4A4945; }
+  .tag.orange { background: #FFF7ED; color: #C2410C; border: 1px solid #FED7AA; }
+  .tag.blue { background: #EFF6FF; color: #1D4ED8; border: 1px solid #BFDBFE; }
+  .tag.green { background: #ECFDF5; color: #047857; border: 1px solid #A7F3D0; }
+  .q-body { font-size: 15px; line-height: 1.5; font-weight: 500; color: #1F1F1D; letter-spacing: -0.01em; margin: 14px 0; }
+  .q-foot { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: #787670; border-top: 1px solid #F0EFEA; padding-top: 12px; }
+  .q-who { display: flex; align-items: center; gap: 8px; font-weight: 600; color: #2D2D2A; }
+  .q-dot { width: 24px; height: 24px; border-radius: 50%; background: #141413; color: #fff; display: grid; place-items: center; font-size: 10px; font-weight: 700; }
+
+</style>
+</head>
+<body>
+  <aside class="sidebar">
+    <div>
+      <div class="brand">
+        <div class="brand-mark">Z</div>
+        <div>
+          <div class="brand-name">Zim Signals</div>
+          <div class="brand-sub">Research OS · v4.2</div>
+        </div>
+      </div>
+      <div class="nav-sec">Workspace</div>
+      <div class="nav-item active"><span>Signal Overview</span><span class="nav-badge tabular">148</span></div>
+      <div class="nav-item"><span>User Interviews</span><span class="nav-badge tabular">34</span></div>
+      <div class="nav-item"><span>Feature Clusters</span><span class="nav-badge tabular">12</span></div>
+      <div class="nav-item"><span>Churn Drivers</span><span class="nav-badge tabular">6</span></div>
+      <div class="nav-sec">Synthesis</div>
+      <div class="nav-item"><span>Weekly Digest</span></div>
+      <div class="nav-item"><span>Token Impact</span></div>
+      <div class="nav-item"><span>Roadmap Queue</span><span class="nav-badge tabular">9</span></div>
+    </div>
+    <div class="user-card">
+      <div class="u-av">ZM</div>
+      <div>
+        <div style="font-size:13px;font-weight:600;">Zim Studio</div>
+        <div style="font-size:11px;color:#787670;">@zimgrids · Pro</div>
+      </div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1>Product Signal Hub</h1>
+        <p>Synthesizing 1,428 customer transcripts, support tickets, and session replays</p>
+      </div>
+      <div class="controls">
+        <div class="search-pill"><span>Search themes or quotes…</span><span class="kbd mono">⌘K</span></div>
+        <div class="btn-primary">+ Import Batch</div>
+      </div>
+    </header>
+    <section class="bento-top">
+      <div class="card">
+        <div>
+          <div class="card-head">
+            <span class="eyebrow">High-Confidence Insights · Last 12 Weeks</span>
+            <span class="chip-live"><span class="dot-live"></span>Live Sync</span>
+          </div>
+          <div class="hero-stat tabular">
+            <span class="num">1,428</span>
+            <span class="delta">+24.6% signal density</span>
+          </div>
+        </div>
+        <div class="bars">
+          <div class="bar-col"><div class="bar-fill" style="height:42%"></div><span class="bar-lbl">W1</span></div>
+          <div class="bar-col"><div class="bar-fill" style="height:50%"></div><span class="bar-lbl">W2</span></div>
+          <div class="bar-col"><div class="bar-fill" style="height:46%"></div><span class="bar-lbl">W3</span></div>
+          <div class="bar-col"><div class="bar-fill" style="height:64%"></div><span class="bar-lbl">W4</span></div>
+          <div class="bar-col"><div class="bar-fill" style="height:58%"></div><span class="bar-lbl">W5</span></div>
+          <div class="bar-col"><div class="bar-fill hi" style="height:76%"></div><span class="bar-lbl">W6</span></div>
+          <div class="bar-col"><div class="bar-fill" style="height:68%"></div><span class="bar-lbl">W7</span></div>
+          <div class="bar-col"><div class="bar-fill" style="height:72%"></div><span class="bar-lbl">W8</span></div>
+          <div class="bar-col"><div class="bar-fill hi" style="height:84%"></div><span class="bar-lbl">W9</span></div>
+          <div class="bar-col"><div class="bar-fill" style="height:79%"></div><span class="bar-lbl">W10</span></div>
+          <div class="bar-col"><div class="bar-fill hi" style="height:90%"></div><span class="bar-lbl">W11</span></div>
+          <div class="bar-col"><div class="bar-fill accent" style="height:100%"></div><span class="bar-lbl" style="color:#EA580C;font-weight:700;">W12</span></div>
+        </div>
+        <div class="kpi-strip tabular">
+          <div class="kpi-mini"><div class="k">Net Sentiment</div><div class="v">+68.4</div></div>
+          <div class="kpi-mini"><div class="k">Resolved Friction</div><div class="v">19 / 24</div></div>
+          <div class="kpi-mini"><div class="k">Median Time to Ship</div><div class="v">3.2 days</div></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <span class="eyebrow">Top Friction Clusters</span>
+          <span class="mono" style="font-size:11px;color:#787670;">Q4 Cohort</span>
+        </div>
+        <div class="cluster-list">
+          <div class="cluster-row">
+            <div class="cr-top"><span>CSV & Figma Token Export</span><span class="tabular" style="color:#EA580C;">412 mentions</span></div>
+            <div class="cr-bar-bg"><div class="cr-bar" style="width:88%;background:#F97316;"></div></div>
+            <div class="cr-meta"><span>Enterprise & Solo Teams</span><span class="mono">Impact: 9.4</span></div>
+          </div>
+          <div class="cluster-row">
+            <div class="cr-top"><span>Keyboard-First Filtering</span><span class="tabular">296 mentions</span></div>
+            <div class="cr-bar-bg"><div class="cr-bar" style="width:66%;background:#141413;"></div></div>
+            <div class="cr-meta"><span>Daily Power Users</span><span class="mono">Impact: 8.6</span></div>
+          </div>
+          <div class="cluster-row">
+            <div class="cr-top"><span>Offline Sync Recovery</span><span class="tabular">184 mentions</span></div>
+            <div class="cr-bar-bg"><div class="cr-bar" style="width:45%;background:#3B82F6;"></div></div>
+            <div class="cr-meta"><span>Mobile & Field Ops</span><span class="mono">Impact: 7.9</span></div>
+          </div>
+          <div class="cluster-row">
+            <div class="cr-top"><span>Role-Based Audit Trail</span><span class="tabular">129 mentions</span></div>
+            <div class="cr-bar-bg"><div class="cr-bar" style="width:32%;background:#10B981;"></div></div>
+            <div class="cr-meta"><span>Security Reviews</span><span class="mono">Impact: 7.2</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bento-bot">
+      <div class="quote-card">
+        <div class="tag-row"><span class="tag orange">High Priority</span><span class="tag">Export Flow</span></div>
+        <p class="q-body">“If I could paste clean vector tokens straight into my design canvas without re-mapping every font weight, our handoff drops from two hours to ten minutes.”</p>
+        <div class="q-foot"><div class="q-who"><span class="q-dot">AL</span>Ava Lin · Design Lead</div><span class="mono">94% match</span></div>
+      </div>
+      <div class="quote-card">
+        <div class="tag-row"><span class="tag blue">Workflow</span><span class="tag">Shortcuts</span></div>
+        <p class="q-body">“The command bar is fast, but filtering by date range still forces three mouse clicks. Let me type ‘last 14d’ and hit Enter.”</p>
+        <div class="q-foot"><div class="q-who"><span class="q-dot" style="background:#2563EB;">MR</span>Mateo Reyes · PM</div><span class="mono">89% match</span></div>
+      </div>
+      <div class="quote-card">
+        <div class="tag-row"><span class="tag green">Delight</span><span class="tag">Onboarding</span></div>
+        <p class="q-body">“Zero setup wizard. Dropping our first transcript folder in and seeing three crisp problem clusters in 12 seconds sold the whole team.”</p>
+        <div class="q-foot"><div class="q-who"><span class="q-dot" style="background:#059669;">NK</span>Nadia K. · Founder</div><span class="mono">97% match</span></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

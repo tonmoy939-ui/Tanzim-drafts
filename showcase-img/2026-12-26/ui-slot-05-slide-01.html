@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Workspace Settings · Overflowing Horizontal Tabs</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #F4F4F5; color: #18181B; padding: 36px 44px; display: flex; flex-direction: column; }
+  .win {
+    flex: 1; background: #FFFFFF; border-radius: 14px; border: 1px solid #E4E4E7;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.06); display: flex; flex-direction: column; overflow: hidden;
+  }
+  .hdr { padding: 20px 28px 0; border-bottom: 1px solid #E4E4E7; background: #FAFAFA; }
+  .hdr h1 { font-size: 19px; font-weight: 700; margin-bottom: 14px; }
+  .tab-row { display: flex; gap: 2px; flex-wrap: nowrap; overflow: hidden; }
+  .tab {
+    padding: 9px 13px; font-size: 12.5px; font-weight: 500; color: #71717A; white-space: nowrap;
+    border-bottom: 2px solid transparent;
+  }
+  .tab.on { color: #18181B; font-weight: 600; border-bottom-color: #18181B; background: #FFFFFF; border-radius: 6px 6px 0 0; }
+  .sub-tabs {
+    display: flex; gap: 8px; padding: 10px 28px; background: #F4F4F5; border-bottom: 1px solid #E4E4E7; overflow: hidden;
+  }
+  .stab { padding: 5px 11px; border-radius: 6px; font-size: 12px; color: #52525B; background: #E4E4E7; white-space: nowrap; }
+  .stab.on { background: #18181B; color: #fff; font-weight: 600; }
+  .content { padding: 28px 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .box { border: 1px solid #E4E4E7; border-radius: 10px; padding: 20px; }
+  .box h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+  .box p { font-size: 13px; color: #71717A; line-height: 1.5; margin-bottom: 14px; }
+  .fake-inp { height: 38px; border-radius: 8px; border: 1px solid #D4D4D8; background: #FAFAFA; padding: 0 12px; display: flex; align-items: center; font-size: 13px; color: #3F3F46; }
+
+</style>
+</head>
+<body>
+  <div class="win">
+    <div class="hdr">
+      <h1>Zim Cloud · Workspace Settings</h1>
+      <div class="tab-row">
+        <span class="tab">General</span><span class="tab">Profile</span><span class="tab">Members</span>
+        <span class="tab">Roles</span><span class="tab on">Security &amp; SSO</span><span class="tab">API Keys</span>
+        <span class="tab">Webhooks</span><span class="tab">Billing</span><span class="tab">Invoices</span>
+        <span class="tab">Usage</span><span class="tab">Integrations</span><span class="tab">Audit Log</span>
+        <span class="tab">Domains</span><span class="tab">Compliance</span><span class="tab">Danger…</span>
+      </div>
+    </div>
+    <div class="sub-tabs">
+      <span class="stab">Password Policy</span><span class="stab on">SAML SSO</span><span class="stab">SCIM Provisioning</span>
+      <span class="stab">IP Allowlist</span><span class="stab">2FA Enforcement</span><span class="stab">Session Timeout</span>
+      <span class="stab">Recovery Codes</span><span class="stab">OAuth Apps</span>
+    </div>
+    <div class="content">
+      <div class="box">
+        <h3>Identity Provider Metadata URL</h3>
+        <p>Configure your SAML 2.0 XML endpoint to enable single sign-on across workspace teams.</p>
+        <div class="fake-inp mono">https://sso.zimgrids.co/saml/metadata.xml</div>
+      </div>
+      <div class="box">
+        <h3>ACS Callback Endpoint</h3>
+        <p>Paste this Assertion Consumer Service URL into your enterprise identity provider.</p>
+        <div class="fake-inp mono">https://app.zimgrids.co/auth/saml/callback</div>
+      </div>
+      <div class="box">
+        <h3>Verified Domains</h3>
+        <p>Only users with verified company email domains can authenticate via SAML.</p>
+        <div class="fake-inp">zimgrids.co · Verified</div>
+      </div>
+      <div class="box">
+        <h3>Default Member Role</h3>
+        <p>Role assigned automatically on first just-in-time SAML login.</p>
+        <div class="fake-inp">Editor (Standard Access)</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

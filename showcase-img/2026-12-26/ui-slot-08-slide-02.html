@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Notification Badges · Honest Breakdown</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body {
+    background: #F6F5F1; color: #141413; display: grid; place-items: center;
+  }
+  .card {
+    width: 980px; background: #FFFFFF; border-radius: 28px; padding: 42px 48px;
+    border: 1px solid rgba(20,20,19,0.09); box-shadow: 0 30px 70px rgba(20,20,19,0.08);
+  }
+  .top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 30px; }
+  .top h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.03em; }
+  .top .tot { font-size: 15px; color: #787670; font-weight: 600; }
+  .rows { display: flex; flex-direction: column; gap: 16px; }
+  .r {
+    display: grid; grid-template-columns: 230px 1fr 120px; align-items: center; gap: 20px;
+    padding: 18px 22px; border-radius: 18px; background: #F9F8F5; border: 1px solid rgba(20,20,19,0.06);
+  }
+  .r.human {
+    background: #ECFDF5; border: 1.5px solid #34D399;
+    box-shadow: 0 10px 26px rgba(16,185,129,0.14);
+  }
+  .r-title { font-size: 16px; font-weight: 700; }
+  .r-sub { font-size: 12.5px; color: #787670; margin-top: 2px; }
+  .bar-bg { height: 14px; border-radius: 999px; background: #E7E5DE; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; }
+  .cnt { text-align: right; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; }
+
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="top">
+      <div>
+        <h1>Inside Your “99+” Red Badge</h1>
+        <div style="font-size:14px;color:#787670;margin-top:4px;">Actual composition of 99 unread notifications received since 9:00 AM</div>
+      </div>
+      <div class="tot mono">99 TOTAL</div>
+    </div>
+    <div class="rows">
+      <div class="r">
+        <div><div class="r-title">Marketing &amp; Promos</div><div class="r-sub">“Last chance for 20% off!”</div></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:74%;background:#D4D1C7;"></div></div>
+        <div class="cnt tabular" style="color:#787670;">74</div>
+      </div>
+      <div class="r">
+        <div><div class="r-title">Automated Bots &amp; CI</div><div class="r-sub">Build logs, digest pings, cron jobs</div></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:19%;background:#A8A49A;"></div></div>
+        <div class="cnt tabular" style="color:#575650;">19</div>
+      </div>
+      <div class="r">
+        <div><div class="r-title">FYI &amp; Group CCs</div><div class="r-sub">No action or reply requested</div></div>
+        <div class="bar-bg"><div class="bar-fill" style="width:6%;background:#60A5FA;"></div></div>
+        <div class="cnt tabular" style="color:#2563EB;">5</div>
+      </div>
+      <div class="r human">
+        <div><div class="r-title" style="color:#065F46;">Real Human Waiting</div><div class="r-sub" style="color:#047857;">Direct question from a teammate</div></div>
+        <div class="bar-bg" style="background:#D1FAE5;"><div class="bar-fill" style="width:4%;background:#10B981;"></div></div>
+        <div class="cnt tabular" style="color:#047857;">1</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

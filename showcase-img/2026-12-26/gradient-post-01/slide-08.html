@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Ember Fold</title>
+<style>
+  html, body { margin:0; padding:0; width:744px; height:4096px; overflow:hidden; background:#000; }
+  .stage { position:relative; width:744px; height:4096px; overflow:hidden; }
+  .bg, .blob, .silk { position:absolute; }
+  .bg { inset:0; }
+  .silk { left:-20%; width:140%; }
+  .stars { position:absolute; left:0; top:0; width:744px; height:3000px; pointer-events:none; }
+  .grain { position:absolute; inset:0; width:100%; height:100%; opacity:.22; mix-blend-mode:overlay; pointer-events:none; }
+  .mark { position:absolute; left:36px; top:56px; display:flex; gap:10px; }
+  .mark i { display:block; width:28px; height:78px; background:#FFFFFF; }
+  .brand { position:absolute; right:48px; top:78px; color:#FFFFFF; font-family:"Inter", sans-serif; font-weight:400; font-size:28px; letter-spacing:-0.02em; }
+  .title { position:absolute; left:52px; top:168px; color:#FFFFFF; font-family:"Inter", sans-serif; font-weight:500; font-size:118px; line-height:0.92; letter-spacing:-0.045em; }
+  .swatches { position:absolute; left:0; right:0; top:3006px; height:1090px; background:linear-gradient(180deg, #F6D2B0 0%, #F6D2B0 14%, #E89A62 26%, #E89A62 34%, #D06038 46%, #D06038 54%, #8C3024 66%, #8C3024 74%, #24100E 86%, #24100E 100%); }
+  .hex { position:absolute; left:54px; display:flex; align-items:center; font-family:"Inter", sans-serif; font-weight:500; font-size:52px; letter-spacing:-0.02em; }
+</style>
+</head>
+<body>
+<div class="stage">
+  
+      <div class="bg" style="background:#1A0C0A"></div>
+      <div class="blob" style="left:-300px;top:1100px;width:1400px;height:1800px;background:conic-gradient(from 200deg at 50% 50%, #3A120E, #C4451C, #F0A15A, #7A2418, #2A0C0C, #E06A32, #3A120E);filter:blur(40px);opacity:.95;border-radius:50%"></div>
+      <div class="blob" style="left:40px;top:1750px;width:700px;height:900px;background:radial-gradient(closest-side,rgba(255,186,110,.55),rgba(180,50,20,0) 70%);filter:blur(18px)"></div>
+     
+  
+  
+  <div class="mark"><i></i><i></i><i></i></div>
+  <div class="brand">@zimgrids</div>
+  <div class="title">Ember<br>Fold</div>
+  <div class="swatches"></div>
+  <div class="hex" style="top:3006px;height:218px;color:#111111">#F6D2B0</div><div class="hex" style="top:3224px;height:218px;color:#111111">#E89A62</div><div class="hex" style="top:3442px;height:218px;color:#111111">#D06038</div><div class="hex" style="top:3660px;height:218px;color:#FFFFFF">#8C3024</div><div class="hex" style="top:3878px;height:218px;color:#FFFFFF">#24100E</div>
+</div>
+</body>
+</html>

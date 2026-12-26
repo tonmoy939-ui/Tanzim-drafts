@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Manual Style Guide · Eyedropper Spreadsheet</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #E5E7EB; color: #1F2937; padding: 38px 44px; display: flex; }
+  .sheet {
+    flex: 1; background: #FFFFFF; border-radius: 12px; border: 1px solid #D1D5DB;
+    box-shadow: 0 18px 44px rgba(0,0,0,0.08); overflow: hidden; display: flex; flex-direction: column;
+  }
+  .bar { height: 48px; background: #F3F4F6; border-bottom: 1px solid #D1D5DB; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; font-size: 13px; font-weight: 600; color: #4B5563; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { text-align: left; padding: 12px 18px; background: #F9FAFB; border-bottom: 1px solid #D1D5DB; font-size: 11.5px; text-transform: uppercase; color: #6B7280; }
+  td { padding: 14px 18px; border-bottom: 1px solid #E5E7EB; color: #374151; }
+  .sw-chip { display: inline-block; width: 18px; height: 18px; border-radius: 4px; vertical-align: middle; margin-right: 8px; border: 1px solid rgba(0,0,0,0.15); }
+  .warn { color: #B45309; background: #FEF3C7; padding: 3px 8px; border-radius: 5px; font-size: 11.5px; font-weight: 600; }
+  .err { color: #B91C1C; background: #FEE2E2; padding: 3px 8px; border-radius: 5px; font-size: 11.5px; font-weight: 600; }
+
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="bar">
+      <span>brand-colors-final-v3-NEW.xlsx</span>
+      <span style="color:#B91C1C;">Manually sampled · 14 duplicate hex values</span>
+    </div>
+    <table>
+      <thead><tr><th>Label</th><th>Sampled Hex</th><th>Font / Size</th><th>Radius</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Primary Blue??</td><td class="mono"><span class="sw-chip" style="background:#2563EB;"></span>#2563EB</td><td>Inter Bold 15px</td><td>6px or 8px</td><td><span class="warn">Check button screenshot</span></td></tr>
+        <tr><td>Primary Blue 2</td><td class="mono"><span class="sw-chip" style="background:#235EE0;"></span>#235EE0</td><td>Inter 600 14px</td><td>8px</td><td><span class="err">Duplicate? Slightly darker</span></td></tr>
+        <tr><td>Dark Bg</td><td class="mono"><span class="sw-chip" style="background:#111827;"></span>#111827</td><td>—</td><td>12px</td><td><span class="warn">Eyedropped from PNG</span></td></tr>
+        <tr><td>Card Gray</td><td class="mono"><span class="sw-chip" style="background:#F3F4F6;"></span>#F3F4F6</td><td>Inter Reg 13px</td><td>10px</td><td><span>Used on dashboard maybe</span></td></tr>
+        <tr><td>Card Gray Light</td><td class="mono"><span class="sw-chip" style="background:#F5F6F8;"></span>#F5F6F8</td><td>Inter Reg 13px</td><td>12px</td><td><span class="err">Inconsistent border</span></td></tr>
+        <tr><td>Muted Text</td><td class="mono"><span class="sw-chip" style="background:#6B7280;"></span>#6B7280</td><td>12px / 18px</td><td>—</td><td><span class="warn">Fails contrast on gray?</span></td></tr>
+        <tr><td>Success Green</td><td class="mono"><span class="sw-chip" style="background:#10B981;"></span>#10B981</td><td>Inter Med 11px</td><td>999px</td><td><span>Badge only</span></td></tr>
+        <tr><td>Border Line</td><td class="mono"><span class="sw-chip" style="background:#E5E7EB;"></span>#E5E7EB</td><td>—</td><td>—</td><td><span>1px solid</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
