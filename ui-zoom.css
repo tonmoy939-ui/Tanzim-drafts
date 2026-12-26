@@ -1,0 +1,86 @@
+/* Fixed UI-tab zoom control. Lives on <body>, so auth-gate hide rules cover it. */
+#td-ui-zoom {
+  position: fixed;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 80;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 44px;
+  padding: 8px 6px;
+  border-radius: 999px;
+  border: 1px solid var(--edge, rgba(255, 255, 255, 0.14));
+  background: var(--card-bg, rgba(18, 22, 31, 0.92));
+  color: var(--label, #e8ebef);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font: 600 11px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  user-select: none;
+  touch-action: manipulation;
+}
+#td-ui-zoom.td-ui-zoom-on {
+  display: flex;
+}
+#td-ui-zoom button {
+  appearance: none;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--chip, rgba(255, 255, 255, 0.08));
+  color: inherit;
+  font: 700 18px/1 inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+#td-ui-zoom button:hover,
+#td-ui-zoom button:focus-visible {
+  background: var(--chip-h, rgba(255, 255, 255, 0.14));
+}
+#td-ui-zoom button:focus-visible,
+#td-ui-zoom input:focus-visible {
+  outline: 2px solid var(--focus, #8ab4ff);
+  outline-offset: 2px;
+}
+#td-ui-zoom .td-ui-zoom-pct {
+  width: 36px;
+  height: 28px;
+  font: 700 10px/1 inherit;
+  letter-spacing: -0.02em;
+}
+#td-ui-zoom input[type="range"] {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 28px;
+  height: 112px;
+  margin: 2px 0;
+  accent-color: var(--cyan, #22d3ee);
+  cursor: pointer;
+  touch-action: none;
+}
+#hg-view-previews.td-ui-zoom-active {
+  overflow-x: clip;
+}
+#hg-view-previews .hg-ip-grid.td-ui-zoom-grid {
+  transform-origin: top left;
+}
+@media (max-width: 560px) {
+  #td-ui-zoom {
+    right: 8px;
+    width: 40px;
+    padding: 6px 4px;
+  }
+  #td-ui-zoom button {
+    width: 30px;
+    height: 30px;
+  }
+  #td-ui-zoom input[type="range"] {
+    height: 96px;
+  }
+}
