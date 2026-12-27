@@ -228,7 +228,15 @@
         media = '<button type="button" class="hg-ip-imgbtn td-arch-zoom" data-src="' + esc(uiSrc(it.src || it.url)) + '"><img class="hg-ip-img" src="' + esc(uiSrc(it.src || it.url)) + '" alt="' + esc(it.title || slot) + '" loading="lazy" decoding="async"></button>';
       }
       var caps = Array.isArray(it.captions) ? it.captions : [];
-      var ctxHtml = '<div class="hg-ip-ctx td-arch-uictx" hidden role="region" aria-label="Caption drafts and context for ' + esc(slot) + '">' +
+      var shorts = Array.isArray(it.shortCaptions) ? it.shortCaptions.filter(function (c) { return typeof c === "string" && c.trim(); }) : [];
+      var prompt = typeof it.commentPrompt === "string" ? it.commentPrompt : "";
+      var shortHtml = (shorts.length || prompt) ? '<div class="hg-ip-short">' +
+        (shorts.length ? '<div class="hg-ip-ctx-title">Short captions (' + shorts.length + ')</div><ol class="hg-ip-cap-list">' + shorts.map(function (c, k) {
+          return '<li class="hg-ip-cap hg-ip-short-cap"><div class="hg-ip-cap-head"><span class="hg-ip-cap-label">Caption ' + (k + 1) + '</span><button type="button" class="hg-ip-cap-copy td-arch-copy" data-copy="' + esc(c) + '" aria-label="Copy short caption ' + (k + 1) + ' of ' + esc(slot) + '">Copy</button></div><div class="hg-ip-cap-text">' + esc(c) + "</div></li>";
+        }).join("") + "</ol>" : "") +
+        (prompt ? '<div class="hg-ip-prompt"><div class="hg-ip-cap-head hg-ip-prompt-head"><span class="hg-ip-ctx-title hg-ip-prompt-title">Prompt for comments</span><button type="button" class="hg-ip-cap-copy td-arch-copy" data-copy="' + esc(prompt) + '" aria-label="Copy prompt for comments of ' + esc(slot) + '">Copy prompt</button></div><div class="hg-ip-prompt-text">' + esc(prompt) + "</div></div>" : "") +
+        "</div>" : "";
+      var ctxHtml = '<div class="hg-ip-ctx td-arch-uictx" hidden role="region" aria-label="Caption drafts and context for ' + esc(slot) + '">' + shortHtml +
         (caps.length ? '<div class="hg-ip-caps"><div class="hg-ip-ctx-title">' + esc(slot) + ' · Caption drafts</div><ol class="hg-ip-cap-list">' + caps.map(function (cp) {
           return '<li class="hg-ip-cap"><div class="hg-ip-cap-head"><span class="hg-ip-cap-label">' + esc(cp.label || "Caption") + "</span>" + (cp.score != null ? '<span class="hg-ip-cap-score" style="color:' + scoreColor(Number(cp.score)) + '">' + esc(cp.score) + "/10</span>" : "") + '<button type="button" class="hg-ip-cap-copy td-arch-copy" data-copy="' + esc(cp.text) + '">Copy</button></div><div class="hg-ip-cap-text">' + esc(cp.text) + "</div></li>";
         }).join("") + "</ol></div>" : "") +

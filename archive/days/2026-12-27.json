@@ -410,7 +410,13 @@
      "score": 8
     }
    ],
-   "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-27).\nDark Aurora Glass AI Agent Orchestration Console for Zim Studio: icon rail, KPI stats, agent workflow graph (Brief intake → Planner → Copy / Layout agents → Review), Studio copilot chat with tool calls and diff, recent runs table, throughput chart. 1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free."
+   "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-27).\nDark Aurora Glass AI Agent Orchestration Console for Zim Studio: icon rail, KPI stats, agent workflow graph (Brief intake → Planner → Copy / Layout agents → Review), Studio copilot chat with tool calls and diff, recent runs table, throughput chart. 1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free.",
+   "shortCaptions": [
+    "AI agent orchestration console in dark Aurora Glass.",
+    "Dark dashboards don't have to be flat gray.",
+    "Workflow graph, copilot with tool calls, and a glowing node where the work happens."
+   ],
+   "commentPrompt": "Design a 1440×900 Dark Aurora Glass AI agent orchestration console for Zim Studio. Style: deep ink canvas with soft blurred indigo/teal aurora glows behind translucent frosted glass panels, hairline borders at 8–10% white. Layout: slim icon rail; KPI stats; an agent workflow graph (Brief intake → Planner → Copy / Layout agents → Review) with states running, queued, done and one glowing active node; a Studio copilot chat panel showing tool calls and a copy diff; a recent runs table; a throughput bar chart."
   },
   {
    "id": "showcase-img/2026-12-27/ui-slot-02.png",
@@ -442,7 +448,13 @@
      "score": 8
     }
    ],
-   "context": "Old-Style Premium UI · UI Slot 2 (2026-12-27).\nClassic 1995 desktop bitmap paint & icon editor “Zim Paint Studio”: teal desktop with icons, beveled window chrome, two-column tool palette, 32×32 pixel folder icon with grid and magnified view, color palette and RGB sliders, status bar, save-changes dialog, taskbar. 1440×900 exported at 4x (5760×3600) with standalone HTML source."
+   "context": "Old-Style Premium UI · UI Slot 2 (2026-12-27).\nClassic 1995 desktop bitmap paint & icon editor “Zim Paint Studio”: teal desktop with icons, beveled window chrome, two-column tool palette, 32×32 pixel folder icon with grid and magnified view, color palette and RGB sliders, status bar, save-changes dialog, taskbar. 1440×900 exported at 4x (5760×3600) with standalone HTML source.",
+   "shortCaptions": [
+    "1995 Windows-style bitmap paint & icon editor.",
+    "Every button had a raised bevel, every field a sunken edge.",
+    "Teal desktop, pixel grid, 24-color palette, and a \"Save changes?\" dialog."
+   ],
+   "commentPrompt": "Design a 1440×900 classic 1995 Windows-style desktop bitmap paint and icon editor called \"Zim Paint Studio\". Include a teal desktop with icons, beveled gray window chrome with a navy gradient title bar, a two-column tool palette, a 32×32 pixel folder icon being edited on a zoom grid with a magnified view, a color palette with RGB sliders, a status bar, a classic \"Save changes?\" dialog, and a taskbar with a Start button. Use authentic raised and sunken 3D bevels."
   },
   {
    "id": "showcase-img/2026-12-27/ui-slot-03-set",
@@ -500,7 +512,13 @@
      "htmlSrc": "showcase-img/2026-12-27/ui-slot-03-slide-02.html",
      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-03-slide-02.html"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Never ship the default video player.",
+    "Your product tour video is part of your UI.",
+    "Before / after: stock browser controls vs a chaptered, captioned, on-brand player."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"Never ship the default video player\". Slide 1 (Before): a product-tour landing page using the stock browser video controls: thin gray seek bar, default play, volume and fullscreen icons. Slide 2 (After): the same page with a branded player: floating glass control bar with segmented chapter progress, a chapter pill, captions, a transcript panel, playback speed, CC, and a chapters toggle."
   },
   {
    "id": "showcase-img/2026-12-27/ui-slot-04-set",
@@ -558,7 +576,13 @@
      "htmlSrc": "showcase-img/2026-12-27/ui-slot-04-slide-02.html",
      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-04-slide-02.html"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Scroll landmarks: turn the scrollbar into a map.",
+    "On long pages, a scrollbar only says \"you're somewhere in the middle.\"",
+    "Before / after: plain scrollbar vs a labeled scroll map for docs."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"Scroll landmarks on long docs pages\". Slide 1 (Before): a documentation page (Zim Docs · Theming & tokens) with a standard plain scrollbar. Slide 2 (After): the same page with a scroll-landmark rail on the right: dots for each page and section, visited and current states, labels, and a viewport indicator showing the visible range."
   },
   {
    "id": "showcase-img/2026-12-27/ui-slot-05-set",
@@ -616,7 +640,13 @@
      "htmlSrc": "showcase-img/2026-12-27/ui-slot-05-slide-02.html",
      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-05-slide-02.html"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Menu hover states that spill past rounded corners look broken.",
+    "Concentric corners are the detail people feel but can't name.",
+    "Inner radius = outer radius − padding."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"Menu items that overflow their rounded container\". Slide 1 (Before): a project board task menu whose first and last hover fills run edge to edge and square off against the rounded menu corners, plus a 2× detail view. Slide 2 (After): the same menu with padding and inset, rounded item highlights that follow the container, using inner radius = outer radius − padding, plus a 2× detail view."
   },
   {
    "id": "showcase-img/2026-12-27/ui-slot-06-set",
@@ -674,7 +704,13 @@
      "htmlSrc": "showcase-img/2026-12-27/ui-slot-06-slide-02.html",
      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-06-slide-02.html"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Inline scroll areas that cut off mid-item feel broken.",
+    "A hard clip says \"bug\". A soft fade says \"there's more\".",
+    "Before / after: harsh cut-off list vs smooth faded scroll edges."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"Inline scroll areas with scroll-driven fade masks\". Slide 1 (Before): an activity feed panel whose scrolling list is cut off sharply mid-item at the top and bottom edges. Slide 2 (After): the same list with a scroll-driven fade mask at the top and bottom so items dissolve smoothly at the scroll edges (mask-image with a linear gradient)."
   },
   {
    "id": "showcase-img/2026-12-27/ui-slot-07-set",
@@ -732,7 +768,13 @@
      "htmlSrc": "showcase-img/2026-12-27/ui-slot-07-slide-02.html",
      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-07-slide-02.html"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Confirm-to-delete, without the pop-up.",
+    "Confirm in place, not in a modal.",
+    "Hold to delete, release early to cancel."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"Confirm-to-delete hold interaction\". Slide 1 (Before): a file manager (Zim Drive) where deleting a file opens a blocking gray system-style confirm dialog over the file list. Slide 2 (After): the row's Delete action expands inline into a confirm pill with Cancel and a \"Hold to delete\" button with a hold progress ring (hold about 1 second to delete, release early to cancel)."
   },
   {
    "id": "showcase-img/2026-12-27/ui-slot-08-set",
@@ -790,7 +832,13 @@
      "htmlSrc": "showcase-img/2026-12-27/ui-slot-08-slide-03.html",
      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-08-slide-03.html"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Password rules, redesigned to be honest.",
+    "Checking boxes isn't the same as being secure.",
+    "Measure passwords by time-to-crack, not by whether they contain a symbol."
+   ],
+   "commentPrompt": "Create a 3-slide set, 1440×900 each, titled \"Password rules, redesigned to be honest\". Slide 1: a signup password field where \"P@ssw0rd!\" passes every rule and the strength meter says \"Good\". Slide 2: the honest check showing that password would be cracked in under a second and has appeared in breaches millions of times. Slide 3: an honest strength meter that shows real estimated crack time and suggests a four-word passphrase."
   },
   {
    "id": "showcase-img/2026-12-27/ui-slot-09.png",
@@ -822,7 +870,13 @@
      "score": 8
     }
    ],
-   "context": "Micro-Detail Fix · UI Slot 9 (2026-12-27).\nZoomed-in side-by-side pure UI breakdown of Dropdown Menus (time zone picker): native select with a long offset-sorted list vs searchable + grouped + recent + keyboard-hint dropdown. 1440×900 at 4x (5760×3600) with standalone HTML source."
+   "context": "Micro-Detail Fix · UI Slot 9 (2026-12-27).\nZoomed-in side-by-side pure UI breakdown of Dropdown Menus (time zone picker): native select with a long offset-sorted list vs searchable + grouped + recent + keyboard-hint dropdown. 1440×900 at 4x (5760×3600) with standalone HTML source.",
+   "shortCaptions": [
+    "How to make dropdown menus not suck.",
+    "Long dropdowns are where forms go to die.",
+    "Native endless select vs a searchable, grouped, keyboard-first dropdown."
+   ],
+   "commentPrompt": "Design a 1440×900 zoomed-in side-by-side micro-detail breakdown titled \"How to make Dropdown Menus not suck\", using a time zone picker. Left (Before): a native select with 400+ time zones sorted only by offset and no search. Right (After): a dropdown with type-to-filter search and highlighted matches, recent choices on top, grouped results, the current value checked, and keyboard hints (↑ ↓ Enter Esc). Annotate the fixes."
   },
   {
    "id": "showcase-img/2026-12-27/ui-slot-10.png",
@@ -854,7 +908,13 @@
      "score": 8
     }
    ],
-   "context": "Era Comparison · UI Slot 10 (2026-12-27).\nSplit-screen comparison of a 2010-style web search results page (sponsored links, promo banner, cached links, pagination) vs a 2026 AI command palette inside a design workspace (answer card, grouped results, insert actions, keyboard footer). 1440×900 at 4x (5760×3600) with standalone HTML source."
+   "context": "Era Comparison · UI Slot 10 (2026-12-27).\nSplit-screen comparison of a 2010-style web search results page (sponsored links, promo banner, cached links, pagination) vs a 2026 AI command palette inside a design workspace (answer card, grouped results, insert actions, keyboard footer). 1440×900 at 4x (5760×3600) with standalone HTML source.",
+   "shortCaptions": [
+    "Search: 2010 vs 2026.",
+    "Search used to hand you 4.8 million links and a pager.\nNow it hands you the answer.",
+    "From \"10 blue links\" to \"ask, preview, insert\"."
+   ],
+   "commentPrompt": "Design a 1440×900 split-screen era comparison titled \"Search: 2010 vs 2026\". Left, 2010: a classic web search results page with sponsored links, a promo banner (\"1,000,000th visitor\"), cached links, about 4.8 million results, and numbered pagination. Right, 2026: an AI command palette inside a design workspace with an answer card, results grouped into components, docs and files, insert actions straight into the canvas, and a keyboard shortcut footer."
   }
  ]
 }

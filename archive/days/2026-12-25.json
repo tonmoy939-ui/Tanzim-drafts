@@ -30,7 +30,13 @@
      "score": 8
     }
    ],
-   "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-25).\nLiquid Glass Personal Finance & Studio Treasury Command Center, 1440×900, exported at 4x (5760×3600).\nStyle: deep twilight-slate backdrop with subtle cyan/teal/indigo atmospheric orbs, refractive frosted cards with 1px specular top borders, tabular Inter numerals.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG."
+   "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-25).\nLiquid Glass Personal Finance & Studio Treasury Command Center, 1440×900, exported at 4x (5760×3600).\nStyle: deep twilight-slate backdrop with subtle cyan/teal/indigo atmospheric orbs, refractive frosted cards with 1px specular top borders, tabular Inter numerals.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG.",
+   "shortCaptions": [
+    "Liquid Glass studio treasury command center.",
+    "Keep the top 1px highlight crisp, let color come from behind,\nand never blur the numbers.",
+    "Translucent glass panels, tax vaults, and an 18.6-month runway ring."
+   ],
+   "commentPrompt": "Design a 1440×900 Liquid Glass personal finance and studio treasury command center. Background: deep twilight-slate with subtle cyan, teal and indigo atmospheric orbs. Panels: refractive frosted glass cards with crisp 1px specular top borders; tabular Inter numerals that stay sharp. Include a floating glass navigation rail, automated tax vaults, live virtual card controls, and an 18.6-month runway ring, plus balances and recent transactions."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-02.png",
@@ -60,7 +66,13 @@
      "score": 8
     }
    ],
-   "context": "Old-Style Premium UI · UI Slot 2 (2026-12-25).\nClassic 2011 Skeuomorphic Studio Invoice & Time Ledger, 1440×900, exported at 4x (5760×3600).\nStyle: stitched saddle-leather client sidebar, brushed aluminum macOS titlebar with recessed buttons, woven linen background, crisp cream paper invoice with green PAID stamp and flip-clock session timer.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG."
+   "context": "Old-Style Premium UI · UI Slot 2 (2026-12-25).\nClassic 2011 Skeuomorphic Studio Invoice & Time Ledger, 1440×900, exported at 4x (5760×3600).\nStyle: stitched saddle-leather client sidebar, brushed aluminum macOS titlebar with recessed buttons, woven linen background, crisp cream paper invoice with green PAID stamp and flip-clock session timer.\nNote: Figma Starter MCP reached its plan tool-call limit, so exported as a true 4x (5760×3600) high-res PNG.",
+   "shortCaptions": [
+    "2011 skeuomorphism, brought back for a studio invoice ledger.",
+    "Leather, linen, brushed metal, and a flip-clock timer.\nOld apps had soul.",
+    "Stitched leather sidebar and a paper invoice stamped PAID."
+   ],
+   "commentPrompt": "Design a 1440×900 classic 2011 skeuomorphic studio invoice and time ledger. Style: stitched saddle-leather client sidebar, brushed aluminum macOS title bar with recessed buttons, woven linen background. Main area: a crisp cream paper invoice with a green PAID stamp, and a flip-clock billable session timer. Use realistic textures, inner shadows and highlights true to early-2010s Mac apps."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-03-set",
@@ -111,7 +123,13 @@
      "src": "showcase-img/2026-12-25/ui-slot-03-slide-02.png",
      "url": "./showcase-img/2026-12-25/ui-slot-03-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "What if your UI aged with use?",
+    "Physical tools earn patina.\nSoftware stays sterile forever.",
+    "Toggles that wear down to warm brushed brass after 48,210 clicks."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"UI that ages\". Slide 1 (Before): standard flat green toggle switches shown across 4 time periods (Day 1, Day 90, Year 1, Year 5) looking identical. Slide 2 (After): tactile matte ceramic switches that gradually wear down to warm brushed brass where the thumb lands, ending at 48,210 clicks, with the wear increasing stage by stage."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-04-set",
@@ -162,7 +180,13 @@
      "src": "showcase-img/2026-12-25/ui-slot-04-slide-02.png",
      "url": "./showcase-img/2026-12-25/ui-slot-04-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "What if your UI had physical mass?",
+    "High-stakes buttons should feel heavy.",
+    "12g tap → 850g slide → 4.2kg hold to authorize."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"What if your UI had physical mass?\". Slide 1 (Before): three identical flat, weightless cards: Rename Folder, Prod Deploy, $142.5K Wire. Slide 2 (After): the same three actions with visual and physical weight mapped to consequence: Rename Folder as a light 12g feather card with a simple tap, Prod Deploy as a dense 850g card with a slide action, $142.5K Wire as a heavy 4.2kg anchored card with hold-to-authorize for 1.5s. Show depth, shadow and weight labels."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-05-set",
@@ -213,7 +237,13 @@
      "src": "showcase-img/2026-12-25/ui-slot-05-slide-02.png",
      "url": "./showcase-img/2026-12-25/ui-slot-05-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "What if messages fixed your typos after you hit send?",
+    "Nobody wants three notifications because you typed \"teh\".",
+    "Before / after: asterisk correction clutter vs calm post-send typo healing."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"Messaging that heals typos after sending\". Slide 1 (Before): a phone message thread cluttered with follow-up correction messages like \"*the\" and \"*15 mins\". Slide 2 (After): a \"Quiet Fix\" concept where obvious typos are healed inline about 400ms after sending, marked with a subtle dotted underline and a tap-to-diff pill, with a 3-second grace window, plus 3 UX rules listed."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-06-set",
@@ -264,7 +294,13 @@
      "src": "showcase-img/2026-12-25/ui-slot-06-slide-02.png",
      "url": "./showcase-img/2026-12-25/ui-slot-06-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "What if you could see what you copied?",
+    "You press ⌘C five times because your clipboard is invisible.",
+    "A live clipboard HUD with color swatches, clean links, and masked secrets."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"What if you could see what you copied?\". Slide 1 (Before): a desktop where the clipboard is invisible, with repeated blind ⌘C and an accidental paste of a secret API key. Slide 2 (After): a Visible Clipboard Dock HUD in the corner showing recent clipboard items: a live color swatch, a stripped clean link, an auto-masked secret with a shield icon, and ⌘1/⌘2/⌘3 instant paste shortcuts."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-07-set",
@@ -315,7 +351,13 @@
      "src": "showcase-img/2026-12-25/ui-slot-07-slide-02.png",
      "url": "./showcase-img/2026-12-25/ui-slot-07-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "One-tap \"Undo refresh\".",
+    "Accidental pull-to-refresh is the most annoying bug in mobile UX.",
+    "Before / after: lost scroll position vs a pill that brings it back."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"One-tap Undo Refresh\". Slide 1 (Before): a mobile feed where an accidental pull-to-refresh wipes out the post being read mid-scroll. Slide 2 (After): a frosted pill that appears for about 6 seconds reading \"Undo refresh · Return to @alex_design's post\", restoring the exact scroll position, plus a 3-step implementation spec."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-08-set",
@@ -365,7 +407,13 @@
      "src": "showcase-img/2026-12-25/ui-slot-08-slide-03.png",
      "url": "./showcase-img/2026-12-25/ui-slot-08-slide-03.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Loading screens, redesigned to be honest.",
+    "\"Almost there…\" stuck at 99% is not a status.",
+    "3 slides: the lie, the honest version, and the fix."
+   ],
+   "commentPrompt": "Create a 3-slide set, 1440×900 each, titled \"Loading screens, redesigned to be honest\". Slide 1: the polite corporate lies, e.g. \"Almost there…\" and \"Optimizing your workspace\" stuck at 99%. Slide 2: the honest engineering truth behind the wait, e.g. a slow SQL JOIN, 14.2MB of fonts, a cold start. Slide 3: a transparent progress UI with named steps, real elapsed seconds, a working Cancel button, and a notify-when-done background toggle."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-09.png",
@@ -395,7 +443,13 @@
      "score": 8
     }
    ],
-   "context": "Micro-Detail Fix · UI Slot 9 (2026-12-25).\nZoomed-in \"How to make Empty States not suck\" component breakdown comparing a cold 'No data found' box against a high-momentum empty state with ghost rows, outcome copy, sample data button, and keyboard shortcut hint.\nSingle image, 1440×900, 4x (5760×3600)."
+   "context": "Micro-Detail Fix · UI Slot 9 (2026-12-25).\nZoomed-in \"How to make Empty States not suck\" component breakdown comparing a cold 'No data found' box against a high-momentum empty state with ghost rows, outcome copy, sample data button, and keyboard shortcut hint.\nSingle image, 1440×900, 4x (5760×3600).",
+   "shortCaptions": [
+    "How to make Empty States not suck.",
+    "\"No data found\" is the fastest way to kill onboarding momentum.",
+    "Ghost rows, outcome copy, sample data, and a shortcut hint."
+   ],
+   "commentPrompt": "Design a 1440×900 zoomed-in micro-detail breakdown titled \"How to make Empty States not suck\". Compare side by side: Before, a cold empty box saying \"No data found\"; After, a high-momentum empty state with ghost preview rows showing the layout, outcome-focused copy, one primary CTA plus a \"Load 5 sample rows\" button, and a subtle keyboard shortcut hint. Add short annotations for each fix."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-10.png",
@@ -425,7 +479,13 @@
      "score": 8
     }
    ],
-   "context": "AI Workflow UI · UI Slot 10 (2026-12-25).\n\"Pull Request for Design Tokens\" — AI + Figma visual diff review concept built to spark designer replies.\nShows 14 frames audited, 6 proposed token fixes, side-by-side Before (hardcoded 3.1:1) vs After (bound tokens, WCAG AA 7.2:1), and granular Reject / Accept & Bind Tokens controls.\nSingle image, 1440×900, 4x (5760×3600)."
+   "context": "AI Workflow UI · UI Slot 10 (2026-12-25).\n\"Pull Request for Design Tokens\" — AI + Figma visual diff review concept built to spark designer replies.\nShows 14 frames audited, 6 proposed token fixes, side-by-side Before (hardcoded 3.1:1) vs After (bound tokens, WCAG AA 7.2:1), and granular Reject / Accept & Bind Tokens controls.\nSingle image, 1440×900, 4x (5760×3600).",
+   "shortCaptions": [
+    "What if AI design edits opened as a Pull Request?",
+    "AI shouldn't silently mutate 14 frames.\nLet the designer review every change.",
+    "Side-by-side token diff, WCAG check, per-layer Accept / Reject."
+   ],
+   "commentPrompt": "Design a 1440×900 \"Pull Request for Design Tokens\" review UI for Figma + AI. Show 14 frames audited and 6 proposed token fixes; a side-by-side visual diff with Before (hardcoded color, 3.1:1 contrast) and After (bound design tokens, WCAG AA 7.2:1); a list of exact token deltas; and granular \"Reject\" and \"Accept & Bind Tokens\" controls per change, like a code pull request review."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-11-set",
@@ -535,7 +595,13 @@
      "src": "showcase-img/2026-12-25/sidebar-slides/slide-13.png",
      "url": "./showcase-img/2026-12-25/sidebar-slides/slide-13.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Sidebar design, in 13 slides.",
+    "The left edge decides how fast people move.",
+    "Group by the job, make one active row impossible to miss,\nand pin the person to the footer."
+   ],
+   "commentPrompt": "Create a 13-slide sidebar design carousel in tall 4:13 portrait (1080×3510 each). Style: warm paper canvas, Fraunces headlines, persimmon accent, original Northline and Fieldnote sidebar mockups, no slot labels or meta headers. Slides: 01 Cover · The left edge decides how fast people move; 02 Hierarchy and grouping · Group by the job, not the alphabet; 03 Active state · One row should be impossible to miss; 04 Icon and label alignment · One column for icons, one edge for labels; 05 Collapsed rail and expanded width · Two widths, one order; 06 Workspace switcher and search · Identity first, then a way to find; 07 Nested trees · Stop nesting at two levels; 08 Badges and counters · A badge means something is waiting; 09 Footer and profile · Anchor the person at the bottom; 10 Light and dark contrast · Contrast is part of the structure; 11 Keyboard shortcuts · Show the shortcut, don't shout it; 12 Responsive drawer · On a small screen, keep the same order; 13 Takeaway · Sidebar design checklist."
   },
   {
    "id": "showcase-img/2026-12-25/ui-slot-12-set",
@@ -645,7 +711,13 @@
      "src": "showcase-img/2026-12-25/sidebar-slides-v2/slide-13.png",
      "url": "./showcase-img/2026-12-25/sidebar-slides-v2/slide-13.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Dark sidebar design, in 13 slides.",
+    "A dark sidebar should feel like structure, not a shadow.",
+    "Switching workspaces should not rebuild the map."
+   ],
+   "commentPrompt": "Create a 13-slide dark-mode sidebar design carousel in tall 4:13 portrait (1080×3510 each). Style: obsidian dark canvas, geometric sans headlines, monospace micro-labels, electric blue and mint accents, original Lumen treasury sidebar mockups, no slot labels or meta headers. Slides: 01 Cover · A dark sidebar should feel like structure, not a shadow; 02 Spatial rhythm · Repeat one row height. Let the gaps do the grouping; 03 Command palette · Search is a jump, not a filter buried in a list; 04 Workspace switching · Switching tenants should not rebuild the map; 05 Pinned and scrolling · Pin the few. Let the rest scroll; 06 Status and presence · A dot is enough when the state is live; 07 Hover and focus · Hover lifts. Focus draws a ring; 08 Collapsed rail · Icons alone need a name on hover; 09 Split-pane resize · The edge should be draggable, and it should remember; 10 Footer quota · Plan usage belongs in the footer, not the nav; 11 Empty groups · If a group has nothing in it, hide the heading; 12 Density · Compact rows still need a target you can hit; 13 Takeaway · Build the dark sidebar as a system."
   }
  ],
  "replies": [

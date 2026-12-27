@@ -409,7 +409,13 @@
      "score": 7
     }
    ],
-   "context": "UI demo · Glassmorphism.\nCreator Growth Analytics dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: deep obsidian-midnight architectural canvas (#090B11–#0F1420) with restrained cool-ice, indigo and teal ambient light orbs and a fine grid/noise texture (background redesigned 2026-12-25 after feedback \"I don't like the BG\"); translucent frosted-glass cards with background blur; 1px white highlight borders; clean Inter typography.\nSections: sidebar nav, 7D/30D/90D range switch, 4 KPI cards (followers, impressions, engagement rate, bookmarks) with sparklines, impressions-by-day bar chart, top posts list.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2"
+   "context": "UI demo · Glassmorphism.\nCreator Growth Analytics dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: deep obsidian-midnight architectural canvas (#090B11–#0F1420) with restrained cool-ice, indigo and teal ambient light orbs and a fine grid/noise texture (background redesigned 2026-12-25 after feedback \"I don't like the BG\"); translucent frosted-glass cards with background blur; 1px white highlight borders; clean Inter typography.\nSections: sidebar nav, 7D/30D/90D range switch, 4 KPI cards (followers, impressions, engagement rate, bookmarks) with sparklines, impressions-by-day bar chart, top posts list.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=3-2",
+   "shortCaptions": [
+    "Glassmorphism creator growth dashboard.\nFrosted cards, thin light borders, color coming from behind.",
+    "Blur the background, not the numbers.",
+    "Dark glass done right: translucent cards over a deep obsidian canvas."
+   ],
+   "commentPrompt": "Design a 1440×900 creator growth analytics dashboard in glassmorphism. Background: deep obsidian-midnight canvas (#090B11 to #0F1420) with subtle cool-ice, indigo and teal ambient light orbs and a fine grid/noise texture. Cards: translucent frosted glass with background blur and 1px white highlight borders, clean Inter typography. Layout: left sidebar nav; header with a 7D/30D/90D range switch; 4 KPI cards (followers, impressions, engagement rate, bookmarks) each with a sparkline; an impressions-by-day bar chart for 14 days; a top posts list. Keep text crisp and readable over the glass."
   },
   {
    "id": "showcase-img/ui-slot-02.png",
@@ -439,7 +445,13 @@
      "score": 7
     }
    ],
-   "context": "UI demo · Neumorphism (soft UI).\nFlowly AI workflow & habit tracker dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: unified cool-light surface #E6EBF2, raised elements with dual drop shadows (light top-left highlight + soft dark bottom-right shadow), inset/pressed wells for the search field, progress track, slider, toggles and week bars, minimal typography with one indigo accent.\nSections: header with search and streak, today's focus dial (72%), stats, daily goal slider, AI workflow steps with status badges, daily habits with toggles, weekly bar chart.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=4-2"
+   "context": "UI demo · Neumorphism (soft UI).\nFlowly AI workflow & habit tracker dashboard, 1440×900, designed in Figma (Grokbot Design).\nStyle: unified cool-light surface #E6EBF2, raised elements with dual drop shadows (light top-left highlight + soft dark bottom-right shadow), inset/pressed wells for the search field, progress track, slider, toggles and week bars, minimal typography with one indigo accent.\nSections: header with search and streak, today's focus dial (72%), stats, daily goal slider, AI workflow steps with status badges, daily habits with toggles, weekly bar chart.\nOpen in Figma: https://www.figma.com/design/IOGrMq5u5fGwLrYGgK6PSQ/Grokbot-Design?node-id=4-2",
+   "shortCaptions": [
+    "Neumorphism AI workflow & habit tracker.\nOne soft surface, raised cards, pressed-in controls.",
+    "Soft UI, one indigo accent, and a focus dial at 72%.",
+    "Light shadow top-left, soft shadow bottom-right.\nThat's the whole neumorphism recipe."
+   ],
+   "commentPrompt": "Design a 1440×900 neumorphic (soft UI) AI workflow and habit tracker dashboard called Flowly. Use one unified cool-light surface (#E6EBF2) for background and cards. Raised elements get dual shadows (light highlight top-left, soft dark shadow bottom-right); the search field, progress track, slider, toggles and week bars are inset/pressed wells. Minimal typography with a single indigo accent. Sections: header with search and streak; today's focus dial at 72%; stats; daily goal slider; AI workflow steps with status badges; daily habits with toggles; weekly bar chart. Keep text dark for contrast."
   },
   {
    "id": "showcase-img/ui-slot-03-set",
@@ -490,7 +502,13 @@
      "src": "showcase-img/ui-slot-03-slide-02.png",
      "url": "./showcase-img/ui-slot-03-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "App icons, redesigned to be honest.",
+    "Your apps know how messy things are.\nTheir icons just don't tell you.",
+    "Before / after: 8 app icons that show the real state inside."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"App icons, redesigned to be honest\". Slide 1 (Before): a clean grid of 8 polished app icons (Mail, Calendar, Cloud Drive, Wallet, Notes, Storage, Health, Messages) with only small notification badges. Slide 2 (After): the same 8 icons showing their real state, e.g. Mail with 4,812 unread, Calendar with overdue tasks, Wallet balance $12.40, Storage 96% full, plus honest states for Cloud Drive, Notes, Health and Messages. Same layout and icon style on both slides so the contrast is clear."
   },
   {
    "id": "showcase-img/ui-slot-04-set",
@@ -541,7 +559,13 @@
      "src": "showcase-img/ui-slot-04-slide-02.png",
      "url": "./showcase-img/ui-slot-04-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Wireframe → final design.",
+    "Wireframes aren't ugly.\nThey're honest about what matters first: structure.",
+    "Same dashboard, before and after visual design."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, showing \"Wireframe → Final design\" for the Northstar team project dashboard. Slide 1: a low-fidelity grayscale wireframe with placeholder boxes and lines. Slide 2: the final polished UI on exactly the same layout: dark sidebar, 4 KPI cards with sparklines, a completed-vs-created bar chart, a task list with status tags, and sprint progress. Keep positions identical between slides so the transformation is obvious."
   },
   {
    "id": "showcase-img/ui-slot-05-set",
@@ -592,7 +616,13 @@
      "src": "showcase-img/ui-slot-05-slide-02.png",
      "url": "./showcase-img/ui-slot-05-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "How to make scrollbars not suck.",
+    "The default scrollbar is the loudest small thing on a page.\nTwo lines of CSS make it quiet.",
+    "Before / after: thin scrollbars, with a 3× zoom."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"How to make scrollbars not suck\". Slide 1 (Before): a docs page with the default desktop scrollbar (wide grey track, arrow buttons, hard contrast), a 3× zoom callout of it, and 3 listed problems. Slide 2 (After): the same page with a thin rounded scrollbar thumb and transparent track, a 3× zoom callout, 3 listed fixes, and the copy-paste CSS: * { scrollbar-width: thin; scrollbar-color: gray transparent; }"
   },
   {
    "id": "showcase-img/ui-slot-06-set",
@@ -643,7 +673,13 @@
      "src": "showcase-img/ui-slot-06-slide-02.png",
      "url": "./showcase-img/ui-slot-06-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "The screen between \"Cancel\" and cancelled.",
+    "You can keep people who are halfway out the door without tricking them.",
+    "Before / after: a cancel-subscription flow with dark patterns vs an honest one."
+   ],
+   "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, about the screen between \"Cancel Subscription\" and actually cancelling, shown on iOS phone mockups. Slide 1 (Before): cancel buried deep in Settings, then a \"Wait! You'll lose everything!\" screen with guilt-trip copy and a tiny disguised decline link. Slide 2 (After): Cancel visible on the Subscription screen, then a \"Before you go\" screen showing the end date, real options (pause, switch plan, remind me), optional reason chips, and equal-weight \"Keep plan\" and \"Cancel plan\" buttons."
   },
   {
    "id": "showcase-img/ui-slot-07-set",
@@ -694,7 +730,13 @@
      "src": "showcase-img/ui-slot-07-slide-02.png",
      "url": "./showcase-img/ui-slot-07-slide-02.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "Footer section, before and after.",
+    "The footer is the last thing people see.\nMost sites treat it like a sitemap.",
+    "Give the footer one job: tell people what to do next."
+   ],
+   "commentPrompt": "Create a 2-slide before/after footer redesign, 1440×900 each, for a SaaS called Ledgerly. Slide 1 (Before): a generic footer with six columns of small grey underlined links. Slide 2 (After): a dark footer with a closing CTA band (\"Book a demo\" and \"Start free trial\"), brand block with newsletter signup, four clear link groups with small badges, a live system status indicator, and a large oversized background wordmark."
   },
   {
    "id": "showcase-img/ui-slot-08-set",
@@ -744,7 +786,13 @@
      "src": "showcase-img/ui-slot-08-slide-03.png",
      "url": "./showcase-img/ui-slot-08-slide-03.png"
     }
-   ]
+   ],
+   "shortCaptions": [
+    "SaaS pricing, redesigned to be honest.",
+    "Same plan. Same price.\nOne card hides the cost. The other says it out loud.",
+    "\"$0 today*\" vs $49 / month, trial terms, tax and cancel path up front."
+   ],
+   "commentPrompt": "Create a 3-slide set, 1440×900 each, titled \"SaaS pricing, redesigned to be honest\". Slide 1: side-by-side pricing cards: a dark-pattern card (\"$0 today*\" with the real price hidden in footnotes) vs an honest card ($49 / month, trial terms, tax included, clear cancel path). Slide 2: breakdown of the 4 tricks on the dark-pattern card: \"$0 today\", fake countdown, \"cancel anytime\" by email only, guilt-trip decline. Slide 3: breakdown of the 4 honest answers: real monthly price, plain trial terms, tax included, named cancel path."
   },
   {
    "id": "showcase-img/ui-slot-09.png",
@@ -774,7 +822,13 @@
      "score": 7
     }
    ],
-   "context": "Micro-Detail Fix (test format) · UI Slot 9.\nZoomed-in \"how to make X not suck\" component breakdown: one text input across 5 states (Default, Focus, Filled, Error, Disabled), Before vs After, plus a \"What changed\" panel with the focus-visible CSS.\nFormat inspired by the \"How to make scrollbars not suck\" hook.\nSingle image, 1440×900, exported at 4x (5760×3600)."
+   "context": "Micro-Detail Fix (test format) · UI Slot 9.\nZoomed-in \"how to make X not suck\" component breakdown: one text input across 5 states (Default, Focus, Filled, Error, Disabled), Before vs After, plus a \"What changed\" panel with the focus-visible CSS.\nFormat inspired by the \"How to make scrollbars not suck\" hook.\nSingle image, 1440×900, exported at 4x (5760×3600).",
+   "shortCaptions": [
+    "How to make input fields not suck.",
+    "Most input fields fail in the states nobody designs:\nfocus, error and disabled.",
+    "5 states, bad vs good, side by side."
+   ],
+   "commentPrompt": "Design a 1440×900 zoomed-in micro-detail breakdown titled \"How to make input fields not suck\". Show one text input across 5 states (Default, Focus, Filled, Error, Disabled) in two columns: Before (common mistakes) vs After (fixed). After fixes: visible label, clear focus ring, full-contrast typed text, error copy that says how to fix it, readable disabled state with a reason. Add a \"What changed\" panel with the focus-visible CSS."
   },
   {
    "id": "showcase-img/ui-slot-10.png",
@@ -804,7 +858,13 @@
      "score": 7
     }
    ],
-   "context": "Era Comparison (test format) · UI Slot 10.\nThen / now comparison of the same CloudNotes settings page: a 2012-style glossy, gradient, beveled web UI vs a 2026-style flat, spacious account settings UI. Built to spark replies (\"Which era's settings page was easier to use?\").\nSingle image, 1440×900, exported at 4x (5760×3600)."
+   "context": "Era Comparison (test format) · UI Slot 10.\nThen / now comparison of the same CloudNotes settings page: a 2012-style glossy, gradient, beveled web UI vs a 2026-style flat, spacious account settings UI. Built to spark replies (\"Which era's settings page was easier to use?\").\nSingle image, 1440×900, exported at 4x (5760×3600).",
+   "shortCaptions": [
+    "Settings page: 2012 vs 2026.",
+    "2012 UI tried to look like physical buttons.\n2026 UI tries to disappear.",
+    "Same settings page, fourteen years apart."
+   ],
+   "commentPrompt": "Design a 1440×900 split-screen era comparison of the same CloudNotes settings page. Left, 2012 style: glossy gradients, bevels, blue section headers, radio buttons, skeuomorphic buttons. Right, 2026 style: flat surfaces, generous whitespace, toggles, clear typographic hierarchy. Title it \"Settings page: 2012 vs 2026\" and keep the same settings options on both sides."
   }
  ],
  "replies": [

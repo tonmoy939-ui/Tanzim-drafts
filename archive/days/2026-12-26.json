@@ -410,7 +410,13 @@
           "score": 8
         }
       ],
-      "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-26).\nSpatial Bento AI Product Research & Signal Hub for Zim Studio, 1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free."
+      "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-26).\nSpatial Bento AI Product Research & Signal Hub for Zim Studio, 1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free.",
+      "shortCaptions": [
+        "Spatial Bento AI product research & signal hub.",
+        "Light-mode SaaS doesn't have to look clinical.\nWarm stone background, crisp cards, one orange accent.",
+        "Signal density, friction clusters, and user quotes tied to roadmap priority."
+      ],
+      "commentPrompt": "Design a 1440×900 Spatial Bento AI product research and signal hub for Zim Studio. Style: warm alabaster/stone canvas (#F4F3EF, not pure white), bento grid of crisp cards with razor-sharp 1px hairlines, one high-contrast orange accent. Include a 12-week signal density chart, impact-scored friction clusters, verified user interview quotes linked to roadmap priority, and a clean sidebar and header."
     },
     {
       "id": "showcase-img/2026-12-26/ui-slot-02.png",
@@ -442,7 +448,13 @@
           "score": 8
         }
       ],
-      "context": "Old-Style Premium UI · UI Slot 2 (2026-12-26).\nClassic 2009 Mac OS X Aqua Type & Glyph Specimen Inspector for Zim Foundry, 1440×900 exported at 4x (5760×3600) with standalone HTML source."
+      "context": "Old-Style Premium UI · UI Slot 2 (2026-12-26).\nClassic 2009 Mac OS X Aqua Type & Glyph Specimen Inspector for Zim Foundry, 1440×900 exported at 4x (5760×3600) with standalone HTML source.",
+      "shortCaptions": [
+        "2009 Mac OS X Aqua type & glyph inspector.",
+        "Old desktop software made every button look clickable\nwithout needing a hover state.",
+        "Brushed metal, glossy blue pill, pinstripe specimen well."
+      ],
+      "commentPrompt": "Design a 1440×900 classic 2009 Mac OS X Aqua type and glyph specimen inspector for Zim Foundry. Include a brushed-metal title bar with Aqua traffic lights, glossy segmented controls, a glossy blue pill CTA, a pinstripe specimen well showing a large type specimen, a recessed linen sidebar with font list, beveled glyph cells, and optical kerning sliders. Keep the tactile Aqua gradients and highlights authentic."
     },
     {
       "id": "showcase-img/2026-12-26/ui-slot-03-set",
@@ -499,7 +511,13 @@
           "htmlSrc": "showcase-img/2026-12-26/ui-slot-03-slide-02.html",
           "htmlUrl": "./showcase-img/2026-12-26/ui-slot-03-slide-02.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "Not every error needs a message.\nSometimes a nudge is enough.",
+        "Most error states punish the user instead of helping them finish.",
+        "Before / after: red error banners vs a gentle nudge with a one-tap fix."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"Not every error needs a message, sometimes a nudge is enough\". Slide 1 (Before): a payment/transfer form with 3 harsh red validation boxes, e.g. \"Error 509: Insufficient funds\", and a dead disabled submit button. Slide 2 (After): the same form with a gentle amber nudge on the exact field and a one-click \"Use max $4,250\" chip that fixes the amount."
     },
     {
       "id": "showcase-img/2026-12-26/ui-slot-04-set",
@@ -556,7 +574,13 @@
           "htmlSrc": "showcase-img/2026-12-26/ui-slot-04-slide-02.html",
           "htmlUrl": "./showcase-img/2026-12-26/ui-slot-04-slide-02.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "Switches feel better when they stretch on press.",
+        "Widen the toggle knob on pointer-down before it snaps across.",
+        "Before / after: rigid toggles vs elastic spring-physics switches."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"Switches feel better when they stretch on press\". Slide 1 (Before): rigid binary toggle switches with no press state. Slide 2 (After): elastic hardware-like switches shown in states: resting, pressed with the knob stretched about 1.47x wide, and spring recoil as it snaps to the other side. Add small state labels."
     },
     {
       "id": "showcase-img/2026-12-26/ui-slot-05-set",
@@ -613,7 +637,13 @@
           "htmlSrc": "showcase-img/2026-12-26/ui-slot-05-slide-02.html",
           "htmlUrl": "./showcase-img/2026-12-26/ui-slot-05-slide-02.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "Horizontal tabs vs vertical tree navigation.",
+        "Horizontal tabs break once a product grows past 5 sections.",
+        "Before / after: two-row tab soup vs a quiet vertical tree."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, comparing navigation in a settings-heavy app. Slide 1 (Before): a settings page with about 15 sections crammed into overflowing two-row horizontal tabs. Slide 2 (After): a dark-mode collapsible vertical tree navigation with clear parent-child hierarchy, breadcrumbs, and a ⌘K jump, giving the main content canvas more room."
     },
     {
       "id": "showcase-img/2026-12-26/ui-slot-06-set",
@@ -670,7 +700,13 @@
           "htmlSrc": "showcase-img/2026-12-26/ui-slot-06-slide-02.html",
           "htmlUrl": "./showcase-img/2026-12-26/ui-slot-06-slide-02.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "Screenshot to design system tokens, in seconds.",
+        "Every team has a \"brand-colors-final-v3-NEW\" spreadsheet.",
+        "Before / after: manual eyedropper spreadsheets vs instant token extraction."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"Screenshot to Design System Tokens in seconds\". Slide 1 (Before): manually eyedropping hex codes from a design into a messy spreadsheet of brand colors. Slide 2 (After): drop a screenshot and get semantic Figma variables, WCAG contrast checks and CSS tokens in 0.4s, shown as a live visual bounding-box inspector over the screenshot with extracted colors, type and spacing."
     },
     {
       "id": "showcase-img/2026-12-26/ui-slot-07-set",
@@ -727,7 +763,13 @@
           "htmlSrc": "showcase-img/2026-12-26/ui-slot-07-slide-02.html",
           "htmlUrl": "./showcase-img/2026-12-26/ui-slot-07-slide-02.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "A personal website should feel like leaving the rest of the internet.",
+        "90% of portfolios look identical because they copy SaaS landing pages.",
+        "Before / after: sterile gray cards vs a warm studio desk."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, titled \"A personal website that feels like leaving the rest of the internet\". Slide 1 (Before): a generic portfolio template with \"Hi, I'm a Designer\" hero and 3 gray project cards. Slide 2 (After): a warm editorial personal site like a studio desk: paper texture, serif craft typography, a live studio clock, and pinned artifacts/notes instead of template cards."
     },
     {
       "id": "showcase-img/2026-12-26/ui-slot-08-set",
@@ -785,7 +827,13 @@
           "htmlSrc": "showcase-img/2026-12-26/ui-slot-08-slide-03.html",
           "htmlUrl": "./showcase-img/2026-12-26/ui-slot-08-slide-03.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "Notification badges, redesigned to be honest.",
+        "Why does a 20% off coupon use the same alarm red\nas a message from your teammate?",
+        "Reserve bright dots for humans. Bundle bots and promos silently."
+      ],
+      "commentPrompt": "Create a 3-slide set, 1440×900 each, titled \"Notification badges, redesigned to be honest\". Slide 1: the red-badge anxiety trap, a phone dock full of emergency-red badges totaling 1,284 alerts. Slide 2: the honest math inside a 99+ badge, e.g. 74 promos, 19 bots, 1 human. Slide 3: a calm priority inbox that only lights up for real people, with bots and promos bundled silently."
     },
     {
       "id": "showcase-img/2026-12-26/ui-slot-09.png",
@@ -817,7 +865,13 @@
           "score": 8
         }
       ],
-      "context": "Micro-Detail Fix · UI Slot 9 (2026-12-26).\nZoomed-in side-by-side pure UI breakdown of Date Pickers: clunky dropdown/arrow-scroll calendar vs natural-language + quick-preset + smart-range picker. 1440×900 at 4x (5760×3600) with standalone HTML source."
+      "context": "Micro-Detail Fix · UI Slot 9 (2026-12-26).\nZoomed-in side-by-side pure UI breakdown of Date Pickers: clunky dropdown/arrow-scroll calendar vs natural-language + quick-preset + smart-range picker. 1440×900 at 4x (5760×3600) with standalone HTML source.",
+      "shortCaptions": [
+        "How to make Date Pickers not suck.",
+        "Nobody wants to click a tiny \">\" arrow 14 times\nto pick a sprint window.",
+        "Natural-language input, quick presets, and the parsed range before Apply."
+      ],
+      "commentPrompt": "Design a 1440×900 zoomed-in side-by-side micro-detail breakdown titled \"How to make Date Pickers not suck\". Left (Before): a clunky date picker with separate dropdowns and a calendar you scroll with tiny arrows. Right (After): a keyboard-first picker with a natural-language input (e.g. \"Next 10 business days\"), one-click presets with keyboard shortcuts on the left, and the exact parsed range plus timezone shown before Apply. Annotate the fixes."
     },
     {
       "id": "showcase-img/2026-12-26/ui-slot-10.png",
@@ -849,7 +903,13 @@
           "score": 8
         }
       ],
-      "context": "Era Comparison / AI Workflow UI · UI Slot 10 (2026-12-26).\nSplit-screen comparison of a 2012 static redline PDF spec sheet vs a 2026 AI-assisted Figma + Code live spatial review. 1440×900 at 4x (5760×3600) with standalone HTML source."
+      "context": "Era Comparison / AI Workflow UI · UI Slot 10 (2026-12-26).\nSplit-screen comparison of a 2012 static redline PDF spec sheet vs a 2026 AI-assisted Figma + Code live spatial review. 1440×900 at 4x (5760×3600) with standalone HTML source.",
+      "shortCaptions": [
+        "Design critique: 2012 redline PDF vs 2026 AI spatial review.",
+        "If you ever drew red \"padding: 24px\" arrows and emailed a 15MB PDF,\nyou remember this era.",
+        "From static spec sheets to live Figma + code diffs."
+      ],
+      "commentPrompt": "Design a 1440×900 split-screen era comparison titled \"Design Critique: 2012 vs 2026\". Left, 2012: a static redline PDF spec sheet like \"Checkout_Redline_FINAL_v9.pdf\" with manual red pixel arrows and measurement notes. Right, 2026: an AI-assisted live spatial design review in Figma + code, showing a live diff, an instant WCAG contrast audit, and one-click token fixes (e.g. radius and spacing)."
     },
     {
       "id": "showcase-img/2026-12-26/palette-row-01",
@@ -1043,7 +1103,13 @@
           "htmlSrc": "showcase-img/2026-12-26/palette-row-01/slide-20.html",
           "htmlUrl": "./showcase-img/2026-12-26/palette-row-01/slide-20.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "Arctic Mountain Dawn, in 20 shades.",
+        "Cold blues, one blush at the end.",
+        "Navy → slate → periwinkle → ice → blush."
+      ],
+      "commentPrompt": "Create a 20-slide palette carousel of tall narrow strips (aspect ratio 5:48, 125×1200 each). Each slide is one flat color with no text or labels. Palette \"Arctic Mountain Dawn\": Deep Navy #1D3156, Slate Blue #496894, Powder Periwinkle #A4B5D1, Ice Sky #B0CBE6, Soft Blush #FED6CE. Interpolate smoothly between these anchors in order, using these exact slide colors: #1D3156, #253C62, #2E466E, #37517B, #405D87, #496894, #5B77A0, #6C86AC, #7F96B8, #91A5C5, #A4B5D1, #A6B9D5, #A9BED9, #ABC2DE, #AEC7E2, #B0CBE6, #C4CEE0, #D8D1DB, #EBD4D5, #FED6CE."
     },
     {
       "id": "showcase-img/2026-12-26/palette-row-02",
@@ -1237,7 +1303,13 @@
           "htmlSrc": "showcase-img/2026-12-26/palette-row-02/slide-20.html",
           "htmlUrl": "./showcase-img/2026-12-26/palette-row-02/slide-20.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "Retro Coastal, stretched into 20 slides.",
+        "Orange against teal is the whole mood.",
+        "Deep teal → orange → sun yellow → sage."
+      ],
+      "commentPrompt": "Create a 20-slide palette carousel of tall narrow strips (aspect ratio 5:48, 125×1200 each). Each slide is one flat color with no text or labels. Palette \"Retro Coastal\": Blue Dianne #233C4B, Crusta #FF7D2D, Bright Sun #FAC846, Olivine #A0C382, Patina #5F9B8C. Use these exact slide colors in order: #233C4B, #504C4D, #7A5A4C, #A56748, #D2723F, #FF7D2D, #FF8D32, #FF9C37, #FEAB3C, #FCBA41, #FAC846, #E9C857, #D8C764, #C6C66F, #B3C579, #A0C382, #90B985, #80AF88, #70A58A, #5F9B8C."
     },
     {
       "id": "showcase-img/2026-12-26/palette-row-03",
@@ -1431,7 +1503,13 @@
           "htmlSrc": "showcase-img/2026-12-26/palette-row-03/slide-20.html",
           "htmlUrl": "./showcase-img/2026-12-26/palette-row-03/slide-20.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "Desert Sage, 20 quiet steps.",
+        "Low saturation, high calm.",
+        "Juniper → sand → clay → dusty plum."
+      ],
+      "commentPrompt": "Create a 20-slide palette carousel of tall narrow strips (aspect ratio 5:48, 125×1200 each). Each slide is one flat color with no text or labels. Palette \"Desert Sage\": Juniper #6D9891, Napa #AFAC9B, Cameo #E0C1A5, Geraldine #F69F83, Russett #76575D. Use these exact slide colors in order: #6D9891, #7B9C93, #88A095, #95A497, #A2A899, #AFAC9B, #B9B09D, #C3B49F, #CCB9A1, #D6BDA3, #E0C1A5, #E5BA9E, #EAB497, #EEAD91, #F2A68A, #F69F83, #D58D7A, #B47A71, #946867, #76575D."
     },
     {
       "id": "showcase-img/2026-12-26/palette-row-04",
@@ -1625,7 +1703,13 @@
           "htmlSrc": "showcase-img/2026-12-26/palette-row-04/slide-20.html",
           "htmlUrl": "./showcase-img/2026-12-26/palette-row-04/slide-20.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "Botanical Monstera, from mist to deep pine.",
+        "Greens that go almost black before they cool off.",
+        "A leaf palette, told as a sequence."
+      ],
+      "commentPrompt": "Create a 20-slide palette carousel of tall narrow strips (aspect ratio 5:48, 125×1200 each). Each slide is one flat color with no text or labels. Palette \"Botanical Monstera\": Mist #D0D4C5, Sage Leaf #769E77, Forest #406E49, Deep Pine #00261B, Slate Teal #6D9492. Use these exact slide colors in order: #D0D4C5, #BEC9B5, #ACBEA5, #9AB396, #88A986, #769E77, #6B946E, #608A64, #55815B, #4B7752, #406E49, #335F3F, #265036, #19412D, #0B3324, #00261B, #1A3F36, #355A53, #517672, #6D9492."
     },
     {
       "id": "showcase-img/2026-12-26/palette-row-05",
@@ -1819,7 +1903,13 @@
           "htmlSrc": "showcase-img/2026-12-26/palette-row-05/slide-20.html",
           "htmlUrl": "./showcase-img/2026-12-26/palette-row-05/slide-20.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "One row that borrows from four palettes.",
+        "Dark green, warm clay, orange, cold blue, pale mist.",
+        "Curated editorial shade row, 20 tall slides."
+      ],
+      "commentPrompt": "Create a 20-slide palette carousel of tall narrow strips (aspect ratio 5:48, 125×1200 each). Each slide is one flat color with no text or labels. Palette \"Curated Editorial Synthesis\": Deep Pine #00261B, Cameo #E0C1A5, Crusta #FF7D2D, Ice Sky #B0CBE6, Mist #D0D4C5. Use these exact slide colors in order: #00261B, #2D4233, #57604E, #837F69, #B09F87, #E0C1A5, #E8B591, #EFA87C, #F59B66, #FA8C4D, #FF7D2D, #F39160, #E6A285, #D7B1A7, #C5BEC7, #B0CBE6, #B8CDDE, #C0D0D6, #C8D2CE, #D0D4C5."
     },
     {
       "id": "showcase-img/2026-12-26/gradient-post-01",
@@ -1933,7 +2023,13 @@
           "htmlSrc": "showcase-img/2026-12-26/gradient-post-01/slide-10.html",
           "htmlUrl": "./showcase-img/2026-12-26/gradient-post-01/slide-10.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "10 gradients that make a product feel lit from inside.",
+        "A glow is a gradient with a direction.",
+        "Deep Field: ten tall gradient posters, each with its five-color stack."
+      ],
+      "commentPrompt": "Create 10 original tall gradient posters (744×4096 each) as a carousel set called \"Deep Field\". Each poster is a rich, luminous gradient that feels lit from inside, with the poster name and its five-color hex stack shown small at the bottom. Slides in order: 01 Lunar Tide, 02 Velvet Hour, 03 Solar Flare, 04 Mist Garden, 05 Cobalt Drift, 06 Amber Glass, 07 Polar Haze, 08 Ember Fold, 09 Sage Current, 10 Orchid Night. Give each a distinct mood and direction of light."
     },
     {
       "id": "showcase-img/2026-12-26/gradient-post-02",
@@ -2047,7 +2143,13 @@
           "htmlSrc": "showcase-img/2026-12-26/gradient-post-02/slide-10.html",
           "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-10.html"
         }
-      ]
+      ],
+      "shortCaptions": [
+        "10 softer gradients for calm product surfaces.",
+        "Soft does not mean flat.",
+        "Soft Signal: milk, lagoon, rose quartz, citrus, and more."
+      ],
+      "commentPrompt": "Create 10 original tall gradient posters (744×4096 each) as a carousel set called \"Soft Signal\". Each poster is a soft, calm gradient suitable behind product shots, with the poster name and its five-color hex stack shown small at the bottom. Slides in order: 01 Milk Light, 02 Lagoon Pulse, 03 Rose Quartz, 04 Citrus Haze, 05 Deep Current, 06 Lavender Fog, 07 Copper Field, 08 Mint Signal, 09 Plum Smoke, 10 Clear Sky. Keep them gentle but not flat."
     }
   ]
 }
