@@ -54,6 +54,34 @@ button,select{font:inherit;color:inherit}
 .handle{position:absolute;width:9px;height:9px;background:#fff;border:1.5px solid var(--accent);display:none;pointer-events:none}
 .frame.selected .handle{display:block}
 .handle.tl{left:-5px;top:-5px}.handle.tr{right:-5px;top:-5px}.handle.bl{left:-5px;bottom:-5px}.handle.br{right:-5px;bottom:-5px}
+/* ---------- group titles: tap to select every slide in the slot ---------- */
+.sel-title{pointer-events:auto;border-radius:6px;transition:color .12s;-webkit-tap-highlight-color:transparent}
+@media (hover:hover) and (pointer:fine){.sel-title{cursor:pointer}}
+@media (pointer:coarse){.sel-title{pointer-events:none}}
+.sel-title:hover{color:var(--accent)}
+.group-label.sel-title,.frame-label.sel-title{text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:rgba(160,160,160,.5)}
+.sel-title:hover{text-decoration-color:var(--accent)}
+.sel-title.title-selected{color:var(--accent);text-decoration-color:var(--accent)}
+/* ---------- bulk selection bar ---------- */
+#bulkBar{position:fixed;left:50%;bottom:18px;transform:translate(-50%,16px);z-index:31;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px;background:var(--chrome);color:#fff;border:1px solid #444;border-radius:14px;box-shadow:0 10px 32px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;max-width:calc(100vw - 20px)}
+#bulkBar.show{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+.bulk-meta{display:flex;flex-direction:column;min-width:0;margin-right:6px}
+#bulkTitle{font-size:12.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:300px}
+#bulkSub{font-size:11px;color:#b3b3b3;white-space:nowrap}
+#bulkDownload{height:38px;padding:0 16px;font-size:13px;font-weight:600;border-radius:9px}
+#bulkDownload[disabled]{opacity:.7;cursor:progress}
+#bulkSave{display:none;height:38px;background:#1f7a3a}
+#bulkSave.show{display:inline-flex}
+#bulkClear{height:38px}
+@media (max-width: 900px){
+  #bulkBar{left:10px;right:10px;bottom:calc(58px + env(safe-area-inset-bottom));transform:none;flex-wrap:wrap;justify-content:center;padding:10px}
+  #bulkBar.show{transform:none}
+  .bulk-meta{flex:1 1 100%;margin:0 0 2px;align-items:center;text-align:center}
+  #bulkTitle{max-width:100%}
+  #bulkDownload{flex:1 1 auto;height:44px;font-size:14px}
+  #bulkSave{height:44px}
+  #bulkClear{height:44px;padding:0 16px}
+}
 #status{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);color:var(--label);font-size:14px;z-index:5}
 /* ---------- inspector ---------- */
 #inspector{position:fixed;left:50%;bottom:18px;transform:translate(-50%,16px);z-index:30;display:flex;align-items:center;gap:6px;padding:6px 6px 6px 14px;background:var(--chrome);color:#fff;border:1px solid #444;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;max-width:calc(100vw - 24px)}
@@ -195,7 +223,15 @@ body.light .info-btn:hover,body.light .info-btn[aria-expanded="true"]{background
   <a class="insp-btn" id="inspXLink" href="#" target="_blank" rel="noopener noreferrer">Open on X ↗</a>
   <button class="insp-btn" id="inspInfo" style="display:none">Post info</button>
   <button class="insp-btn" id="inspCopy">Copy Caption</button>
+  <button class="insp-btn" id="inspSelectAll" type="button" style="display:none">Select all slides</button>
   <button class="insp-btn insp-close" id="inspClose" aria-label="Deselect">✕</button>
+</div>
+
+<div id="bulkBar" role="region" aria-label="Selected slides" aria-live="polite">
+  <div class="bulk-meta"><span id="bulkTitle"></span><span id="bulkSub"></span></div>
+  <button class="insp-btn primary" id="bulkDownload" type="button">Download All</button>
+  <a class="insp-btn" id="bulkSave" download>Save ZIP</a>
+  <button class="insp-btn" id="bulkClear" type="button">Clear</button>
 </div>
 
 <div id="infoPop" role="dialog" aria-label="Post details">
@@ -351,6 +387,7 @@ body.light .info-btn:hover,body.light .info-btn[aria-expanded="true"]{background
     d.appendChild(lab); d.appendChild(img);
     ["tl", "tr", "bl", "br"].forEach(function (c) { var h = document.createElement("span"); h.className = "handle " + c; d.appendChild(h); });
     d.__frame = f;
+    if (f.item && slidesOf(f.item).length > 1) markTitle(lab, f.item);
     world.appendChild(d);
     frames.push(d);
     return d;
@@ -409,6 +446,7 @@ body.light .info-btn:hover,body.light .info-btn[aria-expanded="true"]{background
         if (cat.key === "sidebar" || slides.length > 3) {
           // tall carousel: group label, then all slides in one horizontal row
           var gl = text("group-label", base + " · " + cleanTitle(it.title).replace(/^UI Slot \d+ · /, ""), x, y, 15);
+          markTitle(gl, it);
           y += 30;
           var tall = slides.every(function (s) { return /sidebar/.test(s.src); }) || cat.key === "sidebar";
           var palette = slides.some(function (s) { return /palette-row/.test(s.src || ""); });
@@ -586,6 +624,8 @@ body.light .info-btn:hover,body.light .info-btn[aria-expanded="true"]{background
         if (infoBtn) {
           var ifr = infoBtn.closest(".frame");
           if (ifr && ifr.__frame && ifr.__frame.post) openInfo(ifr.__frame.post, infoBtn, ifr);
+        } else if (drag.button === 0 && !spaceDown && titleAt(e.clientX, e.clientY)) {
+          toggleGroup(titleAt(e.clientX, e.clientY));
         } else if (drag.frame) {
           select(drag.frame);
           if (drag.frame.__frame && drag.frame.__frame.insp) openLightbox(frames.indexOf(drag.frame));
@@ -642,6 +682,7 @@ body.light .info-btn:hover,body.light .info-btn[aria-expanded="true"]{background
     return c.map(function (x) { return typeof x === "string" ? x : (x && x.text) || ""; }).filter(Boolean);
   }
   function select(fel) {
+    clearMulti();
     if (selected) selected.classList.remove("selected");
     selected = fel || null;
     if (!selected) { inspector.classList.remove("show"); return; }
@@ -670,8 +711,209 @@ body.light .info-btn:hover,body.light .info-btn[aria-expanded="true"]{background
     dl.href = bust(f.src);
     dl.setAttribute("download", String(f.src).split("/").pop());
     document.getElementById("inspCopy").style.display = captionsOf(f.item).length ? "" : "none";
+    var sa = document.getElementById("inspSelectAll");
+    var sib = f.item ? framesOfItem(f.item) : [];
+    if (sib.length > 1) { sa.style.display = ""; sa.textContent = "Select all " + sib.length + " slides"; sa.__groupItem = f.item; }
+    else { sa.style.display = "none"; sa.__groupItem = null; }
     inspector.classList.add("show");
   }
+
+  /* ---------- group selection: tap a slot title to select all of its slides ---------- */
+  var multiSel = [];
+  var multiItem = null;
+  var bulkBar = document.getElementById("bulkBar");
+  function framesOfItem(it) {
+    return frames.filter(function (fel) { return fel.__frame && fel.__frame.item === it && !fel.__frame.insp; });
+  }
+  function markTitle(el, it) {
+    el.classList.add("sel-title");
+    el.__groupItem = it;
+    var n = slidesOf(it).length;
+    el.title = n > 1 ? "Tap to select all " + n + " slides" : "Tap to select";
+  }
+  function groupName(it) {
+    return shortDate(it.__date) + " · Slot " + slotNum(it);
+  }
+  function clearMulti() {
+    if (!multiSel.length && !multiItem) { bulkBar.classList.remove("show"); return; }
+    multiSel.forEach(function (f) { f.classList.remove("selected"); });
+    multiSel = []; multiItem = null;
+    [].forEach.call(world.querySelectorAll(".title-selected"), function (t) { t.classList.remove("title-selected"); });
+    bulkBar.classList.remove("show");
+    resetBulkSave();
+  }
+  function selectGroup(it) {
+    var list = framesOfItem(it);
+    if (!list.length) return;
+    if (list.length === 1) { select(list[0]); return; }
+    if (selected) { selected.classList.remove("selected"); selected = null; }
+    inspector.classList.remove("show");
+    clearMulti();
+    multiItem = it;
+    multiSel = list;
+    list.forEach(function (f) { f.classList.add("selected"); });
+    [].forEach.call(world.querySelectorAll(".sel-title"), function (t) { if (t.__groupItem === it) t.classList.add("title-selected"); });
+    document.getElementById("bulkTitle").textContent = groupName(it) + " · " + list.length + " slides selected";
+    document.getElementById("bulkSub").textContent = "Full-resolution PNGs · tap the title again to deselect";
+    var bd = document.getElementById("bulkDownload");
+    bd.disabled = false;
+    bd.textContent = "Download All (" + list.length + ")";
+    bulkBar.classList.add("show");
+  }
+  function toggleGroup(it) {
+    if (multiItem === it) { select(null); return; }
+    var list = framesOfItem(it);
+    if (list.length === 1 && selected === list[0]) { select(null); return; }
+    selectGroup(it);
+  }
+  // Hit-test titles by coordinates, not by event target. On phones the browser's touch
+  // adjustment can retarget a tap on a small slide to the nearby title, so the target is
+  // unreliable; the tap coordinates are not.
+  function titleAt(cx, cy) {
+    var titles = world.querySelectorAll(".sel-title");
+    var best = null, bestD = Infinity, bestRect = null;
+    for (var i = 0; i < titles.length; i++) {
+      var t = titles[i];
+      if (!t.__groupItem) continue;
+      var r = t.getBoundingClientRect();
+      if (!r.width || !r.height) continue;
+      var inside = cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom;
+      // Once the title is large enough to read, widen its target a little, upwards only,
+      // so the slides underneath keep their own taps.
+      var padUp = 0, padX = 0;
+      if (r.height >= 8) { padUp = Math.min(10, Math.max(3, 20 - r.height)); padX = 6; }
+      var near = cx >= r.left - padX && cx <= r.right + padX && cy >= r.top - padUp && cy <= r.bottom + 1;
+      if (!inside && !near) continue;
+      if (!inside && pointInFrame(cx, cy)) continue;
+      var d = Math.abs(cy - (r.top + r.height / 2)) + (inside ? 0 : 0.5);
+      if (d < bestD) { bestD = d; best = t; bestRect = r; }
+    }
+    return best ? best.__groupItem : null;
+  }
+  function pointInFrame(cx, cy) {
+    for (var i = 0; i < frames.length; i++) {
+      var r = frames[i].getBoundingClientRect();
+      if (cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom) return true;
+    }
+    return false;
+  }
+  document.getElementById("inspSelectAll").addEventListener("click", function (e) {
+    e.stopPropagation();
+    var it = this.__groupItem;
+    if (it) selectGroup(it);
+  });
+  document.getElementById("bulkClear").addEventListener("click", function () { select(null); });
+  bulkBar.addEventListener("pointerdown", function (e) { e.stopPropagation(); });
+
+  /* ---------- bulk download: one ZIP holding the full-resolution PNGs ---------- */
+  var CRC_TABLE = (function () {
+    var t = new Uint32Array(256);
+    for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1); t[n] = c >>> 0; }
+    return t;
+  })();
+  function crc32(u8) {
+    var c = 0xFFFFFFFF;
+    for (var i = 0; i < u8.length; i++) c = CRC_TABLE[(c ^ u8[i]) & 0xFF] ^ (c >>> 8);
+    return (c ^ 0xFFFFFFFF) >>> 0;
+  }
+  function buildZip(entries) {
+    // entries: [{ name, data: Uint8Array }], stored without compression (PNGs are already compressed)
+    var enc = new TextEncoder();
+    var parts = [], central = [], offset = 0;
+    var now = new Date();
+    var dosTime = ((now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1)) & 0xFFFF;
+    var dosDate = (((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate()) & 0xFFFF;
+    entries.forEach(function (en) {
+      var name = enc.encode(en.name), data = en.data, crc = crc32(data);
+      var lh = new Uint8Array(30 + name.length), v = new DataView(lh.buffer);
+      v.setUint32(0, 0x04034b50, true); v.setUint16(4, 20, true); v.setUint16(6, 0x0800, true); v.setUint16(8, 0, true);
+      v.setUint16(10, dosTime, true); v.setUint16(12, dosDate, true); v.setUint32(14, crc, true);
+      v.setUint32(18, data.length, true); v.setUint32(22, data.length, true); v.setUint16(26, name.length, true); v.setUint16(28, 0, true);
+      lh.set(name, 30);
+      var ch = new Uint8Array(46 + name.length), w = new DataView(ch.buffer);
+      w.setUint32(0, 0x02014b50, true); w.setUint16(4, 20, true); w.setUint16(6, 20, true); w.setUint16(8, 0x0800, true); w.setUint16(10, 0, true);
+      w.setUint16(12, dosTime, true); w.setUint16(14, dosDate, true); w.setUint32(16, crc, true);
+      w.setUint32(20, data.length, true); w.setUint32(24, data.length, true); w.setUint16(28, name.length, true);
+      w.setUint32(42, offset, true);
+      ch.set(name, 46);
+      parts.push(lh, data); central.push(ch);
+      offset += lh.length + data.length;
+    });
+    var cdSize = central.reduce(function (n, c) { return n + c.length; }, 0);
+    var end = new Uint8Array(22), ev = new DataView(end.buffer);
+    ev.setUint32(0, 0x06054b50, true); ev.setUint16(8, entries.length, true); ev.setUint16(10, entries.length, true);
+    ev.setUint32(12, cdSize, true); ev.setUint32(16, offset, true);
+    return new Blob(parts.concat(central, [end]), { type: "application/zip" });
+  }
+  function zipEntryName(fel, i) {
+    var f = fel.__frame;
+    var base = String(f.src || "").split("?")[0].split("/").pop() || ("slide-" + (i + 1) + ".png");
+    var date = String((f.item && f.item.__date) || "");
+    return String(i + 1).padStart(2, "0") + "-" + (date ? date + "-" : "") + base;
+  }
+  var bulkSaveUrl = null;
+  function resetBulkSave() {
+    var a = document.getElementById("bulkSave");
+    a.classList.remove("show");
+    if (bulkSaveUrl) { URL.revokeObjectURL(bulkSaveUrl); bulkSaveUrl = null; }
+  }
+  function triggerDownload(url, name) {
+    var a = document.createElement("a");
+    a.href = url; a.download = name; a.rel = "noopener";
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+  function offerZip(zip, name, n) {
+    bulkSaveUrl = URL.createObjectURL(zip);
+    triggerDownload(bulkSaveUrl, name);
+    var a = document.getElementById("bulkSave");
+    a.href = bulkSaveUrl; a.setAttribute("download", name);
+    a.textContent = "Save ZIP";
+    a.classList.add("show");
+    toast("ZIP with " + n + " full-size PNGs ready");
+  }
+  var bulkBusy = false;
+  document.getElementById("bulkDownload").addEventListener("click", function () {
+    if (bulkBusy || !multiSel.length) return;
+    var list = multiSel.slice();
+    var it = multiItem;
+    var btn = this;
+    bulkBusy = true; btn.disabled = true;
+    resetBulkSave();
+    var done = 0;
+    btn.textContent = "Preparing 0/" + list.length + "…";
+    Promise.all(list.map(function (fel) {
+      return fetch(bust(fel.__frame.src), { cache: "no-store" }).then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status + " for " + fel.__frame.src);
+        return r.arrayBuffer();
+      }).then(function (buf) {
+        done++;
+        if (multiItem === it) btn.textContent = "Preparing " + done + "/" + list.length + "…";
+        return new Uint8Array(buf);
+      });
+    })).then(function (datas) {
+      var zip = buildZip(datas.map(function (d, i) { return { name: zipEntryName(list[i], i), data: d }; }));
+      var name = String(it.__date || "canvas") + "-slot-" + String(slotNum(it)).padStart(2, "0") + "-" + list.length + "-slides.zip";
+      var file = null;
+      try { file = new File([zip], name, { type: "application/zip" }); } catch (err) {}
+      var isTouch = false;
+      try { isTouch = matchMedia("(pointer: coarse)").matches; } catch (err) {}
+      // On phones, especially iPhone, the share sheet ("Save to Files") is more reliable than an automatic download.
+      if (isTouch && file && navigator.canShare && navigator.share && navigator.canShare({ files: [file] })) {
+        return navigator.share({ files: [file], title: name }).then(function () {
+          toast("Shared " + list.length + " slides");
+        }, function (err) {
+          if (err && err.name === "AbortError") return;
+          offerZip(zip, name, list.length);
+        });
+      }
+      offerZip(zip, name, list.length);
+    }).catch(function (err) {
+      toast("Download failed: " + (err && err.message ? err.message : err));
+    }).then(function () {
+      bulkBusy = false; btn.disabled = false;
+      btn.textContent = "Download All (" + (multiSel.length || list.length) + ")";
+    });
+  });
   document.getElementById("inspClose").addEventListener("click", function () { select(null); });
   document.getElementById("inspInfo").addEventListener("click", function (e) {
     e.stopPropagation();
@@ -1075,7 +1317,10 @@ body.light .info-btn:hover,body.light .info-btn[aria-expanded="true"]{background
         items: items.length,
         tab: tab,
         inspPosts: inspPosts ? inspPosts.length : null,
-        infoOpen: infoPop.classList.contains("show")
+        infoOpen: infoPop.classList.contains("show"),
+        multi: multiSel.length,
+        multiSlot: multiItem ? groupName(multiItem) : null,
+        bulkShown: bulkBar.classList.contains("show")
       };
     }
   };
