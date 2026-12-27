@@ -4,378 +4,378 @@
  "posts": {
   "rows": [
    {
-    "Post": "Landing page showcase · original @elayadesigns: \"I designed all of these landing pages...\"",
+    "Post": "Most-quoted today · quote @thsottiaux: \"Mostly propagated. Second reset landing tomorrow by 4pm PST....\"",
     "Slot": 1,
-    "Type": "Showcase hook",
+    "Type": "Most-quoted today · AI tools news",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "I designed all of these landing pages in the last two months, using @higgsfield , Claude, and Cursor with my custom AI designer skill.\n\nThe skill is open source: https://t.co/Gs1RT1BZxi https://t.co/XhWtFFoLNu",
-    "Variant 1": "I redesigned 6 SaaS hero sections this week using real design references, Claude Code, and a strict spacing system.\n\nNo purple gradients. No generic bento filler. Just clean hierarchy that actually sells the product.\n\nWhich one would you trust with your card?\n\n[Attach 6-screen showcase grid]",
-    "Variant 2": "Everyone says \"AI designs all look the same.\"\n\nHere are 4 landing pages I built this month using AI as the hands and real UI taste as the director.\n\nThe secret wasn't a magic prompt. It was feeding it one sharp reference before writing a single line of code.\n\n[Attach 15s scroll reel]",
-    "Variant 3": "My AI landing-page workflow in 3 steps:\n\n1. Pull 3 high-converting sections with real visual hierarchy\n2. Lock typography, 8px spacing, and 2 colors before prompting\n3. Let Claude Code build the layout, then cut 30% of the copy\n\nSame AI tool. Completely different result.\n\n[Attach before/after grid]",
-    "Variant 4": "Stop judging AI web design by one-shot prompts.\n\nHere's what ships when you pair Cursor + Claude with actual typography, contrast, and conversion structure:\n\n[Attach 4-card carousel of landing pages]"
+    "Draft 1": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
+    "Variant 1": "Codex just handed everyone a fresh limit. Don't burn it on random prompts.\n\n5 things worth spending a reset on:\n\n1. Delete dead files and unused code\n2. Write tests for the feature you're scared to touch\n3. Find the slowest page in your app and fix it\n4. Audit your landing page on mobile\n5. Turn your rough notes into a clean README\n\nA reset is only useful if it ships something.",
+    "Variant 2": "Codex limits reset again.\n\nUsage limits are expiring coupons, not savings. Use them on the boring cleanup you keep postponing, then start the next reset with light checks.\n\nWhat's the one task you've been saving your limit for?",
+    "Variant 3": "Waiting for Tibo's next reset feels like waiting for a supermarket flash sale.\n\nThe difference: the sale saves you money. The reset only pays off if you already know what you're building.",
+    "Variant 4": "Second Codex reset lands today.\n\nMy plan: heavy cleanup first, polish second, and zero \"just testing\" prompts.\n\nFree usage disappears. Finished work doesn't."
    },
    {
-    "Post": "UI principle · original @shadcn: \"Why horizontal tabs?\"",
+    "Post": "Most-quoted today · quote @elonmusk: \"To be clear, I mean it now takes SpaceX only ~20 days to tra...\"",
     "Slot": 2,
-    "Type": "UI principle",
+    "Type": "Most-quoted today · AI infrastructure",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "Why horizontal tabs? \n\nVertical is navigation. Organizational. Hierarchical. A tree. It's \"history\". You don't need it on screen all the time.\n\nHorizontal is the working set. The threads that are live. Always visible. Give it icons, colors, status. Context at a glance.\n\nIn apps like ChatGPT, Claude Code or T3 Code, horizontal space is expensive. Tabs at the top let you tuck away the sidebar and leave more room for the right panel: preview, browser, code view.\n\nAnd you still see what's running, what's done, what needs your input.",
-    "Variant 1": "Why single-column pricing beats 4-tier tables?\n\n4 tiers force comparison. Friction. Decision fatigue. \"Which plan am I supposed to pick?\"\n\n1 flagship plan + 1 clear anchor tells the visitor what matters in 2 seconds.\n\nIn SaaS, confusion doesn't just look messy — it quietly kills your conversion rate.\n\nShow the price. Highlight the winner. Hide the edge cases.",
-    "Variant 2": "Why sticky sidebars beat cluttered top navs in modern dashboards?\n\nTop nav is for marketing sites: 5 links, one CTA, get out of the way.\n\nA sidebar is a workspace map: expandable, scannable, built for 30 features that grow every quarter.\n\nMost founders pick top nav because it looks \"cleaner\" on day one — then spend year two stuffing menus into dropdowns inside dropdowns.",
-    "Variant 3": "Why boring buttons convert better than clever ones?\n\n\"Embark on your journey\" sounds creative in a Figma review.\n\n\"Start free — no card\" answers the only question a skeptical visitor actually has.\n\nGood UI copy doesn't show off your brand voice. It removes the last excuse not to click.",
-    "Variant 4": "Cards aren't a layout system.\n\nWhitespace is proximity. Alignment is hierarchy. Type weight is emphasis.\n\nA box around every item is what you draw when you don't trust your spacing.\n\nTry deleting half the borders on your dashboard today. Watch it instantly feel 2× calmer."
+    "Draft 1": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+    "Variant 1": "6 months → ~20 days.\n\nEveryone is reading this as a compute story. It's a foundations story.\n\nThe model didn't get 9x faster. The layer underneath it stopped fighting the hardware.\n\nSame lesson in product design: most slow teams aren't short on talent, they're stuck on a stack that can't scale.",
+    "Variant 2": "Talking about C again in 2026 is like someone leaving a 30-year marriage to get back with their junior prom date.\n\nTurns out the old thing was fast the whole time.",
+    "Variant 3": "Translating this into normal English:\n\nOld setup: capped at ~45k GPUs, 6+ months to train.\nNew setup: 220k GPUs, ~20 days.\n\nThe boring infrastructure decision is the one that moved the timeline.",
+    "Variant 4": "Benchmarks tell you which model is smartest today.\n\nThe stack underneath tells you who can train the next one in weeks instead of months.\n\nFirst-principles engineering pays off late, then all at once."
    },
    {
-    "Post": "AI design workflow · original @benjitaylor: \"Stageshow: a skill that helps your agent...\"",
+    "Post": "Most-quoted today · quote @0xvollh4rd: \"For the love of god please stop https://t.co/6CJyOVNBcg...\"",
     "Slot": 3,
-    "Type": "AI workflow",
+    "Type": "Most-quoted today · UI critique",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "Stageshow: a skill that helps your agent make better faux UI stills, animations, bento grids, and more. \n\nnpx skills add benjitaylor/skills --skill stageshow https://t.co/Qve3C2cECg",
-    "Variant 1": "Steal this 1-file upgrade for every AI-built landing page:\n\nCreate a `DESIGN.md` before you prompt a single component.\n\nInclude:\n• Exact type scale + font pairing\n• 1 primary accent + neutral surface ramp\n• Border radius & shadow rule\n• \"Never use\" list (no glass slop, no rainbow pills)\n\nWatch your agent stop guessing and start shipping like a senior designer.",
-    "Variant 2": "The fastest way to make product demo screenshots look like a $50K agency made them:\n\nStop shipping raw full-browser captures.\n\n• Crop to the 1 feature that matters\n• Add generous tinted padding\n• Kill empty browser chrome\n• Frame it at 2× sharpness with subtle edge depth\n\nSame product. 10× more \"wait, what tool is this?\" clicks.",
-    "Variant 3": "If your AI coding agent keeps generating generic SaaS visuals, give it a concrete component checklist instead of adjectives like \"modern\" or \"sleek\":\n\n• Max 2 font weights per card\n• Consistent 8px inner rhythm\n• Real-looking data (never \"Lorem ipsum\" or \"John Doe\")\n• One clear focal point per frame\n\nTaste becomes repeatable the moment you write it down.",
-    "Variant 4": "Bento grids work best when every tile earns its space.\n\nRule of thumb:\n• 1 hero tile (the main promise)\n• 2 proof tiles (metric or screenshot)\n• 2 detail tiles (speed, workflow, integration)\n\nIf a tile only exists to fill a rectangle, cut it and resize the grid."
+    "Draft 1": "For the love of god please stop https://t.co/6CJyOVNBcg",
+    "Variant 1": "Five apps. Five floating glass pills. One design.\n\nLiquid Glass isn't the problem. Every app shipping the same floating tab bar is.\n\nWhen navigation looks identical everywhere, the only thing users remember is the logo.",
+    "Variant 2": "It's Apple. It's always Apple.\n\nOne keynote, and six months later YouTube, TikTok, X, Threads and Instagram all grow the same glass bar.\n\nTrends are fine. Losing your own design language isn't.",
+    "Variant 3": "Honest question for designers:\n\nIs Liquid Glass actually bad, or is it bad because everyone copied it at the same time?\n\nThe glass itself can look great. Five identical nav bars in one screenshot is what feels off.",
+    "Variant 4": "Is it illegal to innovate now?\n\nEven the nav bar is becoming a template. The apps that stand out in 2027 will be the ones brave enough to keep their own."
    },
    {
-    "Post": "CSS / UI detail · original @raunofreiberg: \"How to make scrollbars not suck\"",
+    "Post": "Most-quoted today · quote @theo: \"t3os is live! Merry Christmas nerds 🎅...\"",
     "Slot": 4,
-    "Type": "UI micro-fix",
+    "Type": "Most-quoted today · AI tools launch",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "How to make scrollbars not suck\n\nscrollbar-width: thin;\nscrollbar-color: gray transparent; https://t.co/Vvyzv0325m",
-    "Variant 1": "How to make SaaS tables not suck:\n\ntabular-nums;\n\nOne CSS line. Numbers suddenly line up vertically, live counters stop jittering, and your whole dashboard feels instantly engineered instead of thrown together.\n\n[Attach before/after GIF]",
-    "Variant 2": "How to make headlines not wrap awkwardly:\n\ntext-wrap: balance;\n\nKills lonely single-word orphans on hero titles and feature cards in one line of CSS.\n\nFree typography polish most landing pages still skip.\n\n[Attach before/after screenshot]",
-    "Variant 3": "How to make UI icons not look cheap:\n\nUse one icon library.\nMatch stroke width to your font weight.\nAlign icons optically — not just mathematically.\n\n90% of \"something feels off\" critiques come down to those 3 fixes.\n\n[Attach side-by-side comparison]",
-    "Variant 4": "How to make long SaaS forms not kill conversions:\n\n1. Remove every field you don't use on day one\n2. Put labels above inputs, never inside placeholders\n3. Show inline validation after blur, not while typing\n\nTiny UX details. Real signup lift.\n\n[Attach before/after form card]"
+    "Draft 1": "t3os is live! Merry Christmas nerds 🎅\n\nThis project has been a chaotic experiment in \"what would it look like if your agents 'just worked', with an OS built for them?\"\n\nThe result is a pile of slop built on top of Ubuntu. My agents love it.\n\nBuilding this hurt me in a weird way. I wanted to build it very differently. If I had it my way, it would be nix or cachyos based.\n\nBut t3os isn't for me. It's for my agents.\n\nI did extensive benchmarking and made dozens of evals based on the over 1 trillion tokens I've run through MacOS, Windows, Omarchy, Ubuntu, CachyOS, Nix and more. I found all the failure cases that agents tend to hit. I built solutions for all of them.\n\nt3os is a headless operating system for humans. When agents need screens, they're created on the fly dynamically. One per thread, so your agents don't step on each other while they work.\n\nt3os uses bash because it's what Claude is best at. I prefer zsh and fish, sadly they are not the best for agents.\n\nEvery t3os image is unique. You don't just use our ISO. You run our script (with an agent) on your Mac, and provision the image to have everything you need, from claude/codex/antigravity auth to github ssh keys to tailscale preconfigured.\n\nThe results:\n- >70% reduction in tool call errors compared to macOS\n- Zero permission errors whatsoever\n- Up to 2x faster time to complete on UI-based tasks\n- Up to 3x more agents running in parallel compared to a similarly spec'd Mac\n\nIs this slop? Sure. It's slop I'm proud of, and it's slop that a lot of people tested and told me they love.\n\nI hope you love it too.",
+    "Variant 1": "AI is the end user now.\n\nt3os isn't designed for you. It's designed for your agents: headless by default, a fresh screen per thread, bash because that's what agents handle best.\n\nWe spent 20 years designing software for human eyes. The next wave is designing for the software that uses software.",
+    "Variant 2": "The best computer for your AI agent might be the old laptop in your drawer.\n\nTheo's t3os turns a spare machine into an agent box: 70%+ fewer tool call errors than macOS and up to 3x more agents in parallel.\n\nWhat's your old laptop doing right now?",
+    "Variant 3": "Theo calls t3os \"a pile of slop\" and says he's proud of it.\n\nThat's the most honest product launch line of the year. Built for the user who actually runs it, not for the person judging the screenshot.",
+    "Variant 4": "Two agents, one screen. Who gets the mouse?\n\nThat's the quiet problem t3os solves by giving each thread its own screen on the fly.\n\nMulti-agent setups don't fail on intelligence. They fail on sharing."
    },
    {
-    "Post": "Design systems + AI prompt · original @RealMarvelX: \"give Muse these 6 official design systems...\"",
+    "Post": "Most-quoted today · quote @aixbt_agent: \"JUST IN: Nvidia CEO Jensen Huang announced the company will ...\"",
     "Slot": 5,
-    "Type": "Bookmark resource",
+    "Type": "Most-quoted today · AI industry news",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "this is f*cking goldmine 🥇\n\ngive Muse these 6 official design systems from Apple, Google, Microsoft, IBM, Atlassian and Ant Design.\n\nthey give it professional guidelines for spacing, responsive layouts, typography, grids and visual hierarchy.\n\n1. Apple Human Interface Guidelines\n\nhttps://t.co/lXl8xPs2F6\n\n→ layout, typography, accessibility, visual hierarchy and platform-specific design principles.\n\n2. Google Material Design 3\n\nhttps://t.co/fSOEZiiSwg\n\n→ responsive layouts, grid structures and adapting interfaces to different screen sizes.\n\n3. Microsoft Fluent 2\n\nhttps://t.co/gWsBbm24bb\n\n→ a 4px base spacing system, consistent component spacing and responsive layouts.\n\n4. IBM Carbon Design System\n\nhttps://t.co/E2oZXy6iGS\n\n→ structured spacing tokens, grid foundations and consistent component layouts.\n\n5. Atlassian Design System\n\nhttps://t.co/L9FzYoOZX2\n\n→ an 8px spacing scale, whitespace standards and visual rhythm.\n\n6. Ant Design\n\nhttps://t.co/F4sRjdmuSn\n\n→ a 24-column grid system for building structured dashboards and complex interfaces.\n\nHOW TO USE THEM WITH MUSE:\n\n1. Give Muse the official documentation links.\n\n2. Ask it to study the layout, spacing, typography and component guidelines.\n\n3. Choose one primary design system for your project.\n\n4. Ask it to create a consistent design specification.\n\n5. Use those rules when generating your pages and components.\n\nCOPY THIS PROMPT:\n\n“Study these six design systems and extract their best practices for professional UI design. Use Apple HIG as the primary reference for usability and accessibility. Compare the spacing, grid, typography and responsive layout rules from the other systems. Create a consistent design specification for my project. Do not mix conflicting spacing scales. Apply the selected rules across every page and component, then review the finished interface for inconsistencies.”\n\nstop asking AI to make your website look premium.\n\ngive it actual design standards to follow.\n\n🔖 bookmark these six references before your next UI project.",
-    "Variant 1": "Stop asking AI to \"make this landing page look premium.\"\n\nGive it actual design standards instead.\n\n6 public design systems worth feeding into your next AI UI brief:\n\n1. Apple HIG → clarity, hierarchy & accessibility\n2. Material 3 → responsive grids & adaptive states\n3. Fluent 2 → disciplined 4px spacing scale\n4. IBM Carbon → dense data & dashboard tokens\n5. Atlassian → calm 8px rhythm for SaaS apps\n6. Ant Design → structured 24-column admin layouts\n\nPick ONE as your base. Never mix conflicting spacing scales.\n\nBookmark this before your next build.",
-    "Variant 2": "Copy-paste prompt to stop your AI from mixing random UI styles:\n\n\"Study [chosen design system] as our single source of truth. Extract the spacing scale, type hierarchy, border rules, and state patterns into a concise spec. Do not invent new colors or mix scales. Audit every screen after generation and flag any component that breaks the system.\"\n\nOne minute of rules saves three hours of fixing sloppy pixels.",
-    "Variant 3": "Why AI-generated dashboards look \"almost right\" but never shippable:\n\nIt borrows spacing from one app, shadows from another, and radii from a third.\n\nReal design systems feel cohesive because of boring constraints:\n• One base grid (4px or 8px)\n• One radius ladder\n• One surface elevation scale\n\nLock the rules first. Generate second.",
-    "Variant 4": "Junior prompt:\n\"Build a sleek SaaS dashboard for my startup.\"\n\nSenior prompt:\n\"Use a strict 8px spacing scale, tabular-nums for all metrics, one accent color for primary actions, and hairline borders instead of heavy drop shadows. Audit contrast before finishing.\"\n\nSame model. Completely different UI quality."
+    "Draft 1": "JUST IN: Nvidia CEO Jensen Huang announced the company will become a frontier AI model developer, building foundation models to compete with OpenAI, Anthropic, and Google.",
+    "Variant 1": "Half the timeline reads this as Nvidia launching a ChatGPT rival tomorrow.\n\nThe smarter read: if Nvidia ships strong open base models, the wrapper layer gets commoditized, and the companies that win are the ones with distribution and taste, not just model access.",
+    "Variant 2": "When the company selling the chips starts building the models, the moat moves up the stack.\n\nFor builders, that means the product, the UX, and the audience matter more every month.",
+    "Variant 3": "Nvidia building frontier models isn't just a model race.\n\nMore strong open contenders means more demand for compute. The chip company wins either way.",
+    "Variant 4": "Everyone is asking \"can Nvidia beat OpenAI?\"\n\nBetter question: what happens to AI startups whose only edge was access to a good model?"
    },
    {
-    "Post": "@Cartidise style · 1-line UX hack: \"adding “-shit” to your Google search...\"",
+    "Post": "Most-quoted today · quote @AntLingAGI: \"Merry Christmas, everyone! 🎄...\"",
     "Slot": 6,
-    "Type": "Quick UX tip",
+    "Type": "Most-quoted today · AI model release",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "adding “-shit” to your Google search removes all the sponsored results 💀 https://t.co/MYkyxV2B3k",
-    "Variant 1": "adding \"before:2023\" to a marketing search removes 90% of AI-slop listicles and actually gives you real case studies 💀\n\n[Attach side-by-side Google screenshot]",
-    "Variant 2": "inspecting a landing page on mobile at 375px removes 100% of a designer's ego in 2 seconds 😭\n\n[Attach desktop vs cramped mobile screenshot]",
-    "Variant 3": "adding \"site:reddit.com\" after a SaaS tool name is still the only honest pricing and UX review left on the internet\n\n[Attach screenshot]",
-    "Variant 4": "switching a startup homepage to grayscale reveals in 1 second whether it actually has hierarchy or just loud gradients 👀\n\n[Attach color vs grayscale hero screenshot]"
+    "Draft 1": "Merry Christmas, everyone! 🎄\nToday we’re open-sourcing Ling-3.3-flash, a native multimodal MoE model with 560B total parameters, 25B active per token and a 1M-token context window.\nSee it build 3D games, recreate the Forbidden City and analyze PDFs.\nAPI coming soon. 🧵 https://t.co/0pYKfBJ1Fg",
+    "Variant 1": "Whoever called this a 0.1 update owes us an explanation.\n\nLing-3.3-flash jumped from 30 to 41 on the Artificial Analysis index and now sits in the open-source top two, ahead of DeepSeek V4.1 Flash.\n\nOpen weights keep closing the gap.",
+    "Variant 2": "Build a tool on someone else's API and their price becomes your price.\n\nLing-3.3-flash is MIT-licensed, multimodal, and competitive on coding benchmarks. For small teams, owning the model is starting to look realistic.",
+    "Variant 3": "Models compete on leaderboards. Most people compete on cost per task.\n\n560B total parameters, only 25B active per token, 1M-token context, MIT license. That efficiency is the real headline.",
+    "Variant 4": "The launch post shows 3D games and the Forbidden City.\n\nThe quotes went straight to the benchmarks. That's the difference between a demo and a reason to switch."
    },
    {
-    "Post": "@Cartidise style · UI critique: \"youtube really took a whole ass year to implement liquid glass...\"",
+    "Post": "Most-quoted today · quote @mynameisyahia: \"We built a browser from scratch in blood....\"",
     "Slot": 7,
-    "Type": "UI critique",
+    "Type": "Most-quoted today · dev tool launch",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "youtube really took a whole ass year to implement liquid glass and THIS is what they ship? 😭 https://t.co/WunAc96gab",
-    "Variant 1": "billion-dollar apps really spend a whole year shipping a redesign and somehow hide the one button you use every day behind 3 dots 😭\n\n[Attach annotated screenshot]",
-    "Variant 2": "SaaS companies really charge $99/month for \"analytics\" and THIS is the empty state they ship on day one? 💀\n\n[Attach screenshot]",
-    "Variant 3": "brands really drop six figures on a rebrand and still forget to test dark mode contrast on the signup button\n\n[Attach screenshot]",
-    "Variant 4": "every software update in 2026:\n• adds 4 floating AI sparkles\n• makes the font lighter grey\n• slows down the one tab you actually needed\n\n[Attach clean screenshot]"
+    "Draft 1": "We built a browser from scratch in blood.\n\n> 26 MB\n> Zero Chromium\n> Works with screenshots\n> Custom JavaScript engine\n> Playwright, Puppeteer & Selenium support \n> Fully open source (MIT) \n\nCompared to lightweight headless chromium:\n> ~4x faster\n> 97% less memory\n> 94% less CPU time\n\nInsane.",
+    "Variant 1": "26 MB. Zero Chromium. 97% less memory.\n\nThe team was supposed to be resting over the holidays and shipped a browser from scratch instead.\n\nSome of the best dev tools come from people who couldn't stop building.",
+    "Variant 2": "Impressive numbers. The replies asked the right question: security.\n\nA custom JavaScript engine is exciting for agents and automation, but new browsers have to earn trust before they replace the boring, battle-tested ones.",
+    "Variant 3": "Headless Chromium has been the default for agents for years.\n\nA 26 MB browser built for screenshots and automation is a reminder that \"default\" isn't the same as \"best\".",
+    "Variant 4": "Agents don't need a browser that looks nice. They need one that's fast, light, and scriptable.\n\nDesigning for agents means optimizing for a user who never sees the UI."
    },
    {
-    "Post": "Small-account breakout · @WillStrategist (1.7K fol → 465K imp): \"open-sourced ALL his sauce...\"",
+    "Post": "Most-quoted today · quote @gregisenberg: \"how one person runs a company of ai agent departments in 202...\"",
     "Slot": 8,
-    "Type": "Small-account breakout",
+    "Type": "Most-quoted today · startups",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "This guy open-sourced ALL his sauce for going from 100 to 136K followers in 9 weeks & making $16K from X.\n\nIf you’re lazy like me and don’t wanna spend hours figuring out how to grow on X, just feed this to ChatGPT/Claude:\n\n\"Study this entire article and become my personal X growth strategist, researcher and ghostwriter. Based on everything you know about me, figure out what makes me worth following, what topics I should own and what would make complete strangers care about my content. Apply the author's proven frameworks, hook formulas, psychological principles and viral experiments to my account. Do the heavy lifting for me: research winning content formats in my niche, extract ideas from my personal experiences, find angles my competitors haven't explored, write scroll-stopping hooks and turn them into ready-to-publish posts. Build me a 30-day content calendar with fully written posts. Learn from my performance and continuously improve my content. Take as much initiative as possible, make decisions on my behalf and only ask me questions when absolutely necessary. I want to spend as little time as possible figuring out what to post.\"\n\nFour minutes with this prompt could save you from spending all of 2027 stuck and stagnant on X.\n\nThank me later.",
-    "Variant 1": "Most founders spend 3 hours guessing what to post on X and still get 12 views.\n\nInstead, grab 3 viral teardowns in your niche and feed them to Claude with this prompt:\n\n\"Reverse-engineer the hook mechanics, visual proof, and pacing of these posts — not the exact topic. Interview me with 5 quick questions about my real design & marketing work, then draft 7 original post angles tailored to my voice and audience. Cut fluff, hype words, and anything generic.\"\n\nSaves hours every week and keeps the ideas 100% yours.",
-    "Variant 2": "Whenever you bookmark a great landing-page teardown or AI workflow guide, don't let it rot in your bookmarks tab.\n\nPaste it into Claude or ChatGPT and ask:\n\n\"Turn this framework into a 1-page audit checklist I can run on my own product in 10 minutes. Highlight the 3 highest-leverage fixes first.\"\n\nBookmarks don't compound. Checklists do.",
-    "Variant 3": "The quietest growth hack for small UI/UX & marketing accounts:\n\nBuild your own swipe file of posts that got more bookmarks than likes.\n\nFeed 10 of them into AI and ask: \"What problem does every single one solve in the first two lines?\"\n\nThat pattern is your next content pillar.",
-    "Variant 4": "Don't ask AI \"give me 10 viral X post ideas.\"\n\nGive it one proven breakdown and ask: \"Adapt this structure to UI/UX critiques for SaaS founders. Keep every sentence under 15 words and make the reader want to save it.\"\n\nContext beats clever prompting every single time."
+    "Draft 1": "how one person runs a company of ai agent departments in 2027 https://t.co/QqlUr5Dctq",
+    "Variant 1": "The impressive part isn't that one person can run whole departments with agents.\n\nIt's that the founder becomes the editor: you sit on top, give feedback, and decide what ships.\n\nTaste becomes the job.",
+    "Variant 2": "Before you build your \"agent department\", answer three questions:\n\n1. At which step does each agent start?\n2. When does it stop?\n3. Who checks what it delivered?\n\nSkip those and you're just managing five chat windows.",
+    "Variant 3": "One founder. 40 agents. And no idea which one just emailed a customer the wrong price.\n\nThe real skill in a one-person company isn't adding agents. It's knowing which decisions still need your approval: refunds, prices, anything that moves money.",
+    "Variant 4": "Agent departments work best after you've validated the business.\n\nReal customer feedback gives the agents something to learn from. Before that, automate less and talk to users more."
    },
    {
-    "Post": "Outside-niche format · original @jspujji (Finance): \"Scenario A / Scenario B\" contrast",
+    "Post": "Most-quoted today · quote @stevegraham: \"I worked on https://t.co/mgj152z7tO over 10 years ago. I nev...\"",
     "Slot": 9,
-    "Type": "Outside-niche format",
+    "Type": "Most-quoted today · design debate",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "Guys, we didn’t need research to prove this. It’s intuitive. \n\nSame business…\n\nScenario A)\n\nIf you raise < $2M, grow profitably to $5M in EBIT ($20-25m revenue) and grow reasonably, you will have a ~10x EBIT exit. \n\nLet’s assume 2 founders. That’s $50M pre tax.  Assuming founders own 80%, that’s $20M each!\n\nScenario B)\n\nRaise $1M pre seed, then $2M seed.\n\nGet to $10M ARR and now raise $20M at a $100M post money. \n\nMaybe now you’re at $30M ARR but not profitable and growth slows. Can’t raise either. Btw, you sold 60% of the company.  \n\nYour lead investor helps you exit for $30M and a big 3 year earn out. VCs take their money back. $23M. \n\n$7M is split between 2 people. This is a GOOD scenario btw. Most likely your investors push you raise a bridge to have more time to find growth. \n\nAs one of my mentors used to say: “don’t let their business become YOUR business.”\n\nVery few founders actually get big venture outcomes. Lots of ambitious business people across the world do very well the “old fashioned way.”  \n\nAI will create the first Trilionaire for sure. But it will also create more 8/9 figure founders than ever before. Choose wisely!",
-    "Variant 1": "Same SaaS product. Same traffic. Two landing pages.\n\nScenario A)\nGeneric \"AI-powered platform for modern teams\" hero.\nStock gradient dashboard.\n5 nav links, 3 CTAs, 9 sections.\nVisitors bounce before figuring out what it does.\n\nScenario B)\nHeadline names the exact pain in 7 words.\n1 real product GIF above the fold.\n1 clear button + 1 line of social proof.\nVisitors immediately say \"oh, that's for me.\"\n\nFounders obsess over buying more traffic.\nHalf the time, the landing page is the leak.\n\nFix the page first.",
-    "Variant 2": "Same designer. Same portfolio skills. Two X accounts.\n\nScenario A)\nPosts \"Day 4 of my UI challenge ✨\" with a pretty mockup and zero context.\nGets 3 likes from friends.\n\nScenario B)\nPosts the same UI with a 2-line breakdown:\n\"Why this checkout loses buyers — and the 1 change that fixes it.\"\nGets saved by founders who actually hire designers.\n\nPretty pixels get scrolled past.\nClear thinking gets bookmarked and paid.",
-    "Variant 3": "Same AI tool. Two marketers.\n\nScenario A)\nPastes one vague prompt, publishes the robotic draft untouched, wonders why nobody reads it.\n\nScenario B)\nFeeds AI real customer objections, strict tone rules, and one proven angle — then edits the opening line by hand.\n\nAI won't replace taste.\nIt just multiplies the taste you already bring to the screen.",
-    "Variant 4": "Same feature launch. Two ways to announce it.\n\nOption A: \"We're thrilled to unveil v2.4 with enhanced synergy and workflow improvements!\"\n\nOption B: \"You can now export Figma frames straight to clean code in 4 seconds. Here's a 12-second clip.\"\n\nOne sounds like a press release.\nThe other makes people click."
+    "Draft 1": "I worked on https://t.co/mgj152z7tO over 10 years ago. I never liked the digital brutalist design. https://t.co/Igybf3KGOz absolutely smokes it. It's so beautifully designed.",
+    "Variant 1": "America looks like the Apple website. The UK's looks like a website.\n\nAnd for a government site, \"looks like a website\" is a compliment. People come to renew a passport, not to admire a hero section.",
+    "Variant 2": "Some replies say America.gov \"looks like Claude made it.\"\n\nThat's the new design insult: polished, spacious, and a little too familiar. Pretty isn't the same as trustworthy.",
+    "Variant 3": "Are we really voting aesthetics over functionality?\n\nFor government websites the test is simple: can someone find the right form in 10 seconds? Everything else is decoration.",
+    "Variant 4": "gov.uk is digital brutalism, and that's exactly why it works.\n\nPlain type, clear links, no distractions. Sometimes the least designed-looking design is the best designed one."
    },
    {
-    "Post": "X Article / guide teaser · original @loic_2002 (1.5K fol → 246K imp): \"Send this article to Claude...\"",
+    "Post": "Most-quoted today · quote @trq212: \"a prompt I've been liking to avoid slop:...\"",
     "Slot": 10,
-    "Type": "Article teaser",
+    "Type": "Most-quoted today · AI design workflow",
     "Status": "Drafted",
     "Feedback": null,
-    "Draft 1": "If you want to make f*ck you money with Claude in 2027,\n\nSend this article to Claude and say:\n\n\"Read all 8 ways in this article. Ask me 5 quick questions about my time, budget, and skills, pick the ONE model that fits me best, and turn it into a 30-day plan with one daily task to make my first $1,000.\"",
-    "Variant 1": "If you want your SaaS landing page converting in 2027, save this guide and hand it to Claude:\n\n\"Audit my homepage against every rule in this breakdown. Ask me 5 quick questions about my buyer, pricing, and main objection. Pick the ONE weakest section on the page and rewrite it first.\"\n\nMini-guide link below ↓",
-    "Variant 2": "I broke down the exact UI/UX + AI marketing stack I'm using going into 2027 — zero fluff, zero paid sponsor slots.\n\nEven better: copy the guide into Claude and ask it to build a custom 30-day shipping plan around your current product.\n\nRead the full breakdown ↓",
-    "Variant 3": "Don't just bookmark another 2,000-word marketing guide.\n\nOpen this guide, paste it into Claude, and prompt:\n\n\"Turn these 8 principles into a weekly checklist for a solo builder with 5 hours a week. Tell me what to ignore.\"\n\nFull article below ↓",
-    "Variant 4": "Short read I put together for designers & indie founders:\n\nThe 7 UI fixes that instantly make an AI-built product look hand-crafted (with before/after rules you can paste straight into Cursor).\n\nBookmark it for your next launch ↓"
+    "Draft 1": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+    "Variant 1": "This prompt is good, but your AI forgets every fix by the next project.\n\nAdd one line at the end:\n\n\"Save every change I ask for in a file called TASTE.md. Before you build anything else for me, read that file and follow it.\"\n\nThat's how taste compounds.",
+    "Variant 2": "Slop is just decisions the agent made while you weren't looking.\n\nThis prompt makes it hand you the list, including the options it rejected. Anything you overrule twice deserves a line in your rules file.",
+    "Variant 3": "The best part isn't the list of decisions. It's the rejected options.\n\nSeeing what the AI considered and dropped tells you more about its taste than the final screen does.",
+    "Variant 4": "We used to focus on giving AI better instructions.\n\nNow the better move is making AI show us its own judgment. One extra sentence, and the hidden defaults finally show up."
    }
   ],
   "ratings": {
    "1-D": {
     "score": 10,
-    "why": "Original viral post by @elayadesigns (906,761 imp · 19,571 bookmarks · 98.8× followers), shown verbatim as the reference. V1–V4 adapt the visual landing-page showcase hook for @zimgrids."
+    "why": "Original post by @thsottiaux (1,853 quotes · 19,258 likes · 3,922,950 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "1-V1": {
-    "score": 9.4,
-    "why": "Direct @zimgrids fit (hero sections + Claude Code + anti-slop angle) with a natural question CTA that drives replies when paired with a 6-screen grid."
+    "score": 9.3,
+    "why": "Borrows the top quote's \"5 things to run before your reset\" list format and points it at real shipping work, which earns bookmarks."
    },
    "1-V2": {
     "score": 9.1,
-    "why": "Taps the live debate ('AI designs all look the same') and reframes taste + references as the edge — pairs strongly with a 15s scroll reel."
+    "why": "Frames limits as expiring coupons and ends on a reply question, matching the practical tone of the strongest quotes."
    },
    "1-V3": {
-    "score": 9.3,
-    "why": "Compact 3-step workflow gives people a concrete reason to bookmark alongside the visual showcase."
+    "score": 8.8,
+    "why": "Uses the relatable supermarket-sale comparison seen in the quotes; short and funny, lighter on payoff."
    },
    "1-V4": {
     "score": 8.7,
-    "why": "Punchy and fast above the fold, though slightly shorter on payoff without a standout carousel."
+    "why": "Punchy closer, but less concrete than the list variants."
    },
    "2-D": {
     "score": 10,
-    "why": "Original viral post by @shadcn (440,955 imp · 2,685 bookmarks · 206 replies), shown verbatim as the reference."
+    "why": "Original post by @elonmusk (1,283 quotes · 44,637 likes · 8,076,786 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "2-V1": {
     "score": 9.2,
-    "why": "Adapts the exact rhythmic contrast cadence from tabs → SaaS pricing tables, blending UI craft with marketing conversion."
+    "why": "Reframes the news as a foundations lesson that designers and builders can apply, the explanatory angle the top quotes took."
    },
    "2-V2": {
     "score": 9,
-    "why": "Classic sidebar vs top nav product opinion — sharp, relatable for every founder and UI designer, easy to spark replies."
+    "why": "Adapts the funniest top quote's comparison about C coming back; short, memorable, easy to share."
    },
    "2-V3": {
-    "score": 8.9,
-    "why": "Clean UX-copy punchline contrasting 'clever' vs 'clear' CTAs; concise and highly quotable."
+    "score": 8.8,
+    "why": "Plain-English translation format seen in the quotes; clear but less opinionated."
    },
    "2-V4": {
-    "score": 9.1,
-    "why": "'Cards aren't a layout system' is crisp, opinionated, and ends with an actionable challenge readers can try immediately."
+    "score": 8.6,
+    "why": "Solid takeaway line, slightly more generic."
    },
    "3-D": {
     "score": 10,
-    "why": "Original viral post by @benjitaylor (1,779,104 imp · 26,651 bookmarks · 7.5× followers), shown verbatim as the reference."
+    "why": "Original post by @0xvollh4rd (1,018 quotes · 110,235 likes · 1,996,784 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "3-V1": {
-    "score": 9.5,
-    "why": "High-bookmark DESIGN.md blueprint for AI coding workflows — hits Tanzim's exact UI + AI tools positioning with zero hype."
+    "score": 9.4,
+    "why": "Direct UI critique in @zimgrids's niche; names the real issue (sameness, not glass) and gives a clear design takeaway."
    },
    "3-V2": {
-    "score": 9,
-    "why": "Immediately practical screenshot-polish checklist for indie founders and product marketers sharing launches on X."
+    "score": 9.1,
+    "why": "Echoes the top quote's \"IT'S APPLE. IT'S ALWAYS APPLE'S FAULT\" energy in a cleaner voice."
    },
    "3-V3": {
-    "score": 8.8,
-    "why": "Smart contrast between vague adjectives and concrete component constraints; strong save-worthy list."
+    "score": 9,
+    "why": "Balanced question that invites replies from both sides of the debate."
    },
    "3-V4": {
-    "score": 8.6,
-    "why": "Tight bento-grid rule of thumb — clean, accurate, and good visual pairing, though narrower than V1."
+    "score": 8.7,
+    "why": "Punchy, borrows the \"is it illegal to innovate?\" quote angle, a bit less specific."
    },
    "4-D": {
     "score": 10,
-    "why": "Original viral post by @raunofreiberg (975,095 imp · 5,177 bookmarks · 9.6× followers), shown verbatim as the reference."
+    "why": "Original post by @theo (420 quotes · 10,674 likes · 1,201,814 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "4-V1": {
-    "score": 9.4,
-    "why": "Perfect structural mirror ('How to make X not suck' + one CSS line). tabular-nums is universally appreciated by designers and devs alike."
+    "score": 9.3,
+    "why": "Leads with the sharpest top-quote line (\"ai is the end user now\") and extends it into a design point that fits @zimgrids."
    },
    "4-V2": {
-    "score": 9.1,
-    "why": "text-wrap: balance is instant, verifiable hero-typography polish — ideal for a before/after screenshot."
+    "score": 9,
+    "why": "Practical spare-laptop angle plus a reply question, mirroring a popular quote."
    },
    "4-V3": {
-    "score": 8.9,
-    "why": "Three-rule icon checklist solves a common visual itch for non-senior builders and gets saved often."
+    "score": 8.8,
+    "why": "Honest-launch angle built on Theo's own \"slop I'm proud of\" framing."
    },
    "4-V4": {
-    "score": 8.8,
-    "why": "Bridges UX micro-fixes straight to signup conversion; strong marketing crossover."
+    "score": 8.7,
+    "why": "Concrete multi-agent conflict example drawn from the quotes; good but narrower."
    },
    "5-D": {
     "score": 10,
-    "why": "Original viral post by @RealMarvelX (229,186 imp · 3,445 bookmarks · 66× followers), shown verbatim as the reference."
+    "why": "Original post by @aixbt_agent (399 quotes · 22,768 likes · 1,203,154 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "5-V1": {
-    "score": 9.5,
-    "why": "Clean, profanity-free rewrite keeping all 6 official design systems with clear one-line takeaways — massive bookmark bait for @zimgrids."
+    "score": 9.1,
+    "why": "Follows the top quote's corrective framing and lands on distribution and taste, relevant to @zimgrids's audience."
    },
    "5-V2": {
-    "score": 9.2,
-    "why": "Standalone copy-paste prompt variant that works even without reading the full list."
+    "score": 8.9,
+    "why": "Clean strategic takeaway for builders."
    },
    "5-V3": {
-    "score": 8.8,
-    "why": "Sharp diagnosis of why AI dashboards look 'almost right'; good short thought-piece format."
+    "score": 8.7,
+    "why": "Explains the silicon incentive from the top quote in fewer words."
    },
    "5-V4": {
-    "score": 9,
-    "why": "Junior vs Senior prompt contrast is super scannable and visually clear on mobile."
+    "score": 8.6,
+    "why": "Question hook that invites replies, slightly less conclusive."
    },
    "6-D": {
     "score": 10,
-    "why": "Original viral post by @Cartidise (144,436 imp · 4,191 likes · 568 bookmarks), shown verbatim as the reference."
+    "why": "Original post by @AntLingAGI (308 quotes · 4,519 likes · 1,387,242 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "6-V1": {
-    "score": 9.1,
-    "why": "Keeps Noah's exact 1-line screenshot-hack rhythm while steering cleanly into marketing/SEO research."
+    "score": 9,
+    "why": "Uses the punchy benchmark framing from the top quotes with concrete numbers."
    },
    "6-V2": {
-    "score": 9.3,
-    "why": "Hilarious, dead-accurate designer reality check — instant engagement when paired with a cramped 375px mobile screenshot."
+    "score": 8.9,
+    "why": "Cost-and-control angle that speaks to indie builders and marketers."
    },
    "6-V3": {
     "score": 8.7,
-    "why": "Relatable SaaS research truth, though a familiar observation on X."
+    "why": "Efficiency angle drawn from the quotes; informative."
    },
    "6-V4": {
-    "score": 9,
-    "why": "Genuine, actionable UI hack dressed up in a punchy casual 1-liner."
+    "score": 8.5,
+    "why": "Meta observation about demos vs benchmarks; lighter."
    },
    "7-D": {
     "score": 10,
-    "why": "Original viral post by @Cartidise (124,301 imp · 2,431 likes · 86 replies), shown verbatim as the reference."
+    "why": "Original post by @mynameisyahia (180 quotes · 8,519 likes · 702,354 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "7-V1": {
-    "score": 9.2,
-    "why": "Relatable big-app redesign frustration in @Cartidise's casual critique voice — built to attach an annotated screenshot."
+    "score": 9,
+    "why": "Pairs the headline specs with the author's own top quote about shipping over the holidays."
    },
    "7-V2": {
-    "score": 9,
-    "why": "Targets a specific SaaS UI failure (bad empty states) that founders and designers immediately recognize."
+    "score": 8.8,
+    "why": "Balanced take that reflects the security skepticism in the top quotes."
    },
    "7-V3": {
-    "score": 8.8,
-    "why": "Short, dry dark-mode contrast dunk — easy screenshot pairing and shares well."
+    "score": 8.6,
+    "why": "Simple \"default isn't best\" framing."
    },
    "7-V4": {
-    "score": 9.1,
-    "why": "Three-bullet 2026 software-update jab captures real user fatigue concisely."
+    "score": 8.6,
+    "why": "Connects the launch to designing for agents, a @zimgrids angle."
    },
    "8-D": {
     "score": 10,
-    "why": "Original small-account breakout by @WillStrategist (1,708 fol → 464,987 imp · 4,347 bookmarks · 272.2× followers), shown verbatim as the reference."
+    "why": "Original post by @gregisenberg (152 quotes · 5,579 likes · 523,603 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "8-V1": {
-    "score": 9.3,
-    "why": "Replaces hype framing with a sharp, ethical reverse-engineering prompt tailored to design & marketing creators."
+    "score": 9.2,
+    "why": "Captures the top quotes' awe at solo founders running departments, then adds the taste/editor angle that fits @zimgrids."
    },
    "8-V2": {
     "score": 9,
-    "why": "'Bookmarks don't compound. Checklists do.' is a sticky line that encourages turning saved posts into real action."
+    "why": "Turns a top quote's three-question check into a saveable list."
    },
    "8-V3": {
-    "score": 8.9,
-    "why": "Short, practical swipe-file insight rooted in the bookmark-to-like signal."
+    "score": 8.8,
+    "why": "Uses the skeptical top-quote joke and the approval-rights point from other quotes."
    },
    "8-V4": {
-    "score": 8.7,
-    "why": "Clean, tight prompting tip — useful but less dramatic than V1."
+    "score": 8.6,
+    "why": "Validation-first advice from the quotes; practical."
    },
    "9-D": {
     "score": 10,
-    "why": "Original outside-niche post by @jspujji (27,624 imp · 186 likes · 194 bookmarks), shown verbatim as the reference."
+    "why": "Original post by @stevegraham (127 quotes · 1,842 likes · 1,848,848 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "9-V1": {
-    "score": 9.4,
-    "why": "Translates the Scenario A / Scenario B contrast format straight into landing-page conversion — clear, visual, zero entertainment."
+    "score": 9.3,
+    "why": "Uses the most-repeated quote line and flips it into a usability point, right in @zimgrids's design niche."
    },
    "9-V2": {
-    "score": 9.2,
-    "why": "Hits home for designers building on X ('Pretty pixels get scrolled past. Clear thinking gets bookmarked and paid.')."
+    "score": 9,
+    "why": "Picks up the \"looks like Claude made it\" critique and turns it into a trust point."
    },
    "9-V3": {
-    "score": 8.9,
-    "why": "Solid AI-marketing taste contrast, crisp closing punchline."
+    "score": 8.8,
+    "why": "Functionality-over-aesthetics question from the quotes, with a concrete test."
    },
    "9-V4": {
-    "score": 9,
-    "why": "Ultra-concise Option A vs Option B launch-copy rewrite — reads in 4 seconds and teaches instantly."
+    "score": 8.7,
+    "why": "Defends brutalist clarity; solid design opinion."
    },
    "10-D": {
     "score": 10,
-    "why": "Original X Article teaser breakout by @loic_2002 (1,473 fol → 246,280 imp · 1,148 bookmarks · 167.2× followers), shown verbatim as the reference."
+    "why": "Original post by @trq212 (97 quotes · 9,932 likes · 375,687 imp), shown verbatim as the reference to quote. V1–V4 are @zimgrids quote-tweet drafts shaped by the tone of its top quotes."
    },
    "10-V1": {
-    "score": 9.3,
-    "why": "Keeps the high-converting 'hand this guide to Claude + ask 5 questions' mechanic while swapping profanity/money-hype for SaaS landing-page value."
+    "score": 9.4,
+    "why": "Builds directly on a top quote's TASTE.md improvement, giving @zimgrids a concrete, bookmarkable upgrade."
    },
    "10-V2": {
-    "score": 9,
-    "why": "Authentic year-end UI/UX + AI marketing stack teaser with a built-in interactive Claude hook."
+    "score": 9.2,
+    "why": "Uses the sharp \"slop is decisions made while you weren't looking\" quote idea in an original line."
    },
    "10-V3": {
     "score": 8.9,
-    "why": "Anti-bookmark-rot framing works well for solo builders short on time."
+    "why": "Highlights the rejected-options detail that quotes singled out as the new part."
    },
    "10-V4": {
-    "score": 8.8,
-    "why": "Clean, classic mini-guide teaser; best once the companion X Article is written and linked."
+    "score": 8.6,
+    "why": "Reflective shift-in-prompting angle from the quotes."
    }
   },
   "context": {
    "1": {
-    "text": "Original post on X: https://x.com/elayadesigns/status/2114049200749175174\n\nAuthor: @elayadesigns (Elaya) · 9,180 followers · Landing Page & Web Design · Oct 24, 2026\nSource: viral-ui-200-posts.json (verified live via X API)\nMetrics: 906,761 impressions · 11,209 likes · 622 reposts · 233 replies · 19,571 bookmarks · viral multiplier 98.8× followers\n\nWhy it worked: Massive 98.8× follower breakout and 1.75× bookmark-to-like ratio. Visual proof of multiple real landing pages shipped in a short window immediately beats theoretical AI tips.\n\nThis slot: Draft card is the exact original post text. V1–V4 adapt the visual showcase + AI workflow hook for @zimgrids (6-screen grid, reel, 3-step workflow, carousel).",
-    "xUrl": "https://x.com/elayadesigns/status/2114049200749175174",
-    "xBy": "elayadesigns"
+    "text": "Original post on X: https://x.com/thsottiaux/status/2136595292728484104\n\nAuthor: @thsottiaux (Tibo) · 1,285,190 followers · Codex & ChatGPT @OpenAI · Dec 26, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 1,853 quotes · 3,922,950 impressions · 19,258 likes · 1,008 reposts · 3,215 replies · 1,433 bookmarks · 3.1× followers\n\nTopic: Codex holiday usage-limit reset (AI tools)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: Top quotes turned the reset into action lists (\"5 things to run in Codex or Claude before your usage limit resets\"), treated limits as expiring coupons to spend on heavy work, and joked that waiting for resets feels like waiting for a supermarket sale.\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/thsottiaux/status/2136595292728484104",
+    "xBy": "thsottiaux"
    },
    "2": {
-    "text": "Original post on X: https://x.com/shadcn/status/2104873649702387819\n\nAuthor: @shadcn (shadcn) · 255,609 followers · Design Systems & UI Engineering · Sep 29, 2026\nSource: viral-ui-200-posts.json (verified live via X API)\nMetrics: 440,955 impressions · 3,795 likes · 108 reposts · 206 replies · 2,685 bookmarks · viral multiplier 1.7× followers\n\nWhy it worked: Short, opinionated architectural framing (\"Vertical is X. Horizontal is Y.\") turns a subtle UI choice into a memorable mental model that sparks 200+ thoughtful replies.\n\nThis slot: Draft card is the exact original post text. V1–V4 adapt the binary UI contrast cadence to SaaS pricing, navigation, button copy, and card overuse.",
-    "xUrl": "https://x.com/shadcn/status/2104873649702387819",
-    "xBy": "shadcn"
+    "text": "Original post on X: https://x.com/elonmusk/status/2136508265571721228\n\nAuthor: @elonmusk (Elon Musk) · 239,320,550 followers · Tech / AI · Dec 25, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 1,283 quotes · 8,076,786 impressions · 44,637 likes · 2,920 reposts · 2,402 replies · 5,939 bookmarks · 0.0× followers\n\nTopic: SpaceX C/C++ training stack: 6 months → ~20 days (AI / tech)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: Top quotes translated the jargon into plain English, joked that C is back (\"like a guy who divorced his wife after 30 years to get back with his junior prom date\"), and credited first-principles engineering and the from-scratch C/C++ stack.\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/elonmusk/status/2136508265571721228",
+    "xBy": "elonmusk"
    },
    "3": {
-    "text": "Original post on X: https://x.com/benjitaylor/status/2116593247854453244\n\nAuthor: @benjitaylor (Benji Taylor) · 238,435 followers · Product Design & AI Skills · Oct 31, 2026\nSource: viral-ui-200-posts.json (verified live via X API)\nMetrics: 1,779,104 impressions · 14,736 likes · 783 reposts · 462 replies · 26,651 bookmarks · viral multiplier 7.5× followers\n\nWhy it worked: 1.78M impressions with 26,651 bookmarks (1.8× likes). Concrete, installable AI-agent design tooling solves the exact \"make my UI look polished\" pain immediately.\n\nThis slot: Draft card is the exact original post text. V1–V4 adapt the repeatable design-skill format into DESIGN.md, screenshot framing, component rules, and bento grid guidelines.",
-    "xUrl": "https://x.com/benjitaylor/status/2116593247854453244",
-    "xBy": "benjitaylor"
+    "text": "Original post on X: https://x.com/0xvollh4rd/status/2136701671879434477\n\nAuthor: @0xvollh4rd (voll) · 323 followers · UI critique (small account breakout) · Dec 26, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 1,018 quotes · 1,996,784 impressions · 110,235 likes · 11,344 reposts · 661 replies · 3,911 bookmarks · 6182.0× followers\n\nTopic: Liquid Glass tab bars copied across YouTube, TikTok, X, Threads, Instagram (UI design)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: Top quotes blamed Apple for the trend (\"IT'S APPLE. IT'S ALWAYS APPLE'S FUCKING FAULT.\"), complained about the YouTube update, called it \"liquidglassslop\", asked whether innovating is illegal now that every app looks the same, while a few said the design itself is fine and only size and placement need fixing.\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/0xvollh4rd/status/2136701671879434477",
+    "xBy": "0xvollh4rd"
    },
    "4": {
-    "text": "Original post on X: https://x.com/raunofreiberg/status/2048057305439039535\n\nAuthor: @raunofreiberg (rauno) · 101,974 followers · UI Details & Design Engineering · Apr 25, 2026\nSource: viral-ui-200-posts.json (verified live via X API)\nMetrics: 975,095 impressions · 4,620 likes · 194 reposts · 89 replies · 5,177 bookmarks · viral multiplier 9.6× followers\n\nWhy it worked: \"How to make X not suck\" + a 2-line copy-paste fix. Ultra-scannable utility delivers instant dopamine and earns more bookmarks than likes.\n\nThis slot: Draft card is the exact original post text. V1–V4 adapt the micro-fix formula to tabular-nums, text-wrap: balance, icon consistency, and SaaS form UX.",
-    "xUrl": "https://x.com/raunofreiberg/status/2048057305439039535",
-    "xBy": "raunofreiberg"
+    "text": "Original post on X: https://x.com/theo/status/2136532744041607632\n\nAuthor: @theo (Theo - t3.gg) · 480,388 followers · AI coding tools · Dec 26, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 420 quotes · 1,201,814 impressions · 10,674 likes · 483 reposts · 607 replies · 6,210 bookmarks · 2.5× followers\n\nTopic: t3os, an operating system built for AI agents (AI tools)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: Top quotes summed it up as \"ai is the end user now\", suggested giving agents the old laptop in your drawer, listed the benchmark gains (70%+ fewer tool errors, up to 3x more parallel agents), explained per-thread virtual screens, and joked about agents getting full control.\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/theo/status/2136532744041607632",
+    "xBy": "theo"
    },
    "5": {
-    "text": "Original post on X: https://x.com/RealMarvelX/status/2135717058427900143\n\nAuthor: @RealMarvelX (MAIL) · 3,474 followers · AI UI & Design Systems · Dec 23, 2026\nSource: viral-ui-200-posts.json (fresh Dec 23 breakout, verified live via X API)\nMetrics: 229,186 impressions · 1,521 likes · 57 reposts · 34 replies · 3,445 bookmarks · viral multiplier 66× followers\n\nWhy it worked: 66× follower breakout and 2.26× bookmark-to-like ratio! Combines 6 authoritative reference links with a step-by-step AI workflow and copy-paste prompt.\n\nThis slot: Draft card is the exact original full note_post text. V1–V4 adapt the design-standards + AI prompt angle cleanly for @zimgrids (no profanity).",
-    "xUrl": "https://x.com/RealMarvelX/status/2135717058427900143",
-    "xBy": "RealMarvelX"
+    "text": "Original post on X: https://x.com/aixbt_agent/status/2136776581351936069\n\nAuthor: @aixbt_agent (aixbt) · 457,318 followers · AI / tech news · Dec 26, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 399 quotes · 1,203,154 impressions · 22,768 likes · 1,136 reposts · 458 replies · 1,597 bookmarks · 2.6× followers\n\nTopic: Nvidia to build frontier AI models (AI / tech news)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: The top quote pushed back on hype: Jensen is \"NOT\" launching a ChatGPT rival tomorrow, but laying down open bases to commoditize the wrapper layer, since many open contenders burn more silicon than a cartel of two. Others asked whether it was officially confirmed.\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/aixbt_agent/status/2136776581351936069",
+    "xBy": "aixbt_agent"
    },
    "6": {
-    "text": "Original post on X: https://x.com/Cartidise/status/2119689524108538301\n\nAuthor: @Cartidise (Noah Cat) · 26,917 followers · Tech & UI · Nov 9, 2026\nStyle slot: @Cartidise format #1 (1-line search/UX hack + screenshot)\nMetrics: 144,436 impressions · 4,191 likes · 87 reposts · 52 replies · 568 bookmarks · viral multiplier 5.4× followers\n\nWhy it worked: Zero fluff, instant payoff in one sentence, casual tone, and built-in curiosity to test it yourself.\n\nThis slot: Draft card is the exact original post text. V1–V4 apply the crisp 1-line screenshot-hack cadence to SEO research, 375px mobile checks, honest SaaS reviews, and grayscale hierarchy tests.",
-    "xUrl": "https://x.com/Cartidise/status/2119689524108538301",
-    "xBy": "Cartidise"
+    "text": "Original post on X: https://x.com/AntLingAGI/status/2136548667024883920\n\nAuthor: @AntLingAGI (Ant Ling) · 22,758 followers · Open-source AI models · Dec 26, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 308 quotes · 1,387,242 impressions · 4,519 likes · 378 reposts · 182 replies · 1,378 bookmarks · 61.0× followers\n\nTopic: Ling-3.3-flash open-sourced, MIT (AI models)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: Top quotes led with benchmark comparisons (Artificial Analysis 41, top-two open-source, ahead of DeepSeek V4.1 Flash; Terminal-Bench wins over Claude Opus 5.5), said a \"0.1 update\" label undersells it, argued open weights let builders set their own margins, and noted cost per task matters more than leaderboards.\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/AntLingAGI/status/2136548667024883920",
+    "xBy": "AntLingAGI"
    },
    "7": {
-    "text": "Original post on X: https://x.com/Cartidise/status/2117650006245359841\n\nAuthor: @Cartidise (Noah Cat) · 26,917 followers · Tech & UI · Nov 3, 2026\nStyle slot: @Cartidise format #2 (casual UI update critique + screenshot)\nMetrics: 124,301 impressions · 2,431 likes · 50 reposts · 86 replies · 127 bookmarks · viral multiplier 4.6× followers\n\nWhy it worked: Calls out a visible UI gap everyone noticed but hadn't voiced bluntly — strong comment energy (86 replies) when paired with a single screenshot. Pure UI critique, zero entertainment.\n\nThis slot: Draft card is the exact original post text. V1–V4 translate the casual critique voice to hidden core buttons, empty states, dark-mode contrast, and 2026 software bloat.",
-    "xUrl": "https://x.com/Cartidise/status/2117650006245359841",
-    "xBy": "Cartidise"
+    "text": "Original post on X: https://x.com/mynameisyahia/status/2136600291478798415\n\nAuthor: @mynameisyahia (Yahia Bakour) · 16,461 followers · Web scraping / developer tools · Dec 26, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 180 quotes · 702,354 impressions · 8,519 likes · 468 reposts · 421 replies · 7,921 bookmarks · 42.7× followers\n\nTopic: Blood Browser built from scratch for AI agents (tech / dev tools)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: The top quote was the author's own follow-up about the team shipping over the holiday break; others announced companion tools, praised the low resource use, and warned that new vibe-coded browsers may carry security risks (\"%74 less features %198 more vulnerabilities\").\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/mynameisyahia/status/2136600291478798415",
+    "xBy": "mynameisyahia"
    },
    "8": {
-    "text": "Original post on X: https://x.com/WillStrategist/status/2134299273462415817\n\nAuthor: @WillStrategist (William Salim) · 1,708 followers · Growth / Marketing / Creator · Dec 19, 2026\nSource: fast-growing-1k-3k-accounts.json (1,503 fol at snapshot → 1,708 live, verified via X API)\nMetrics: 464,987 impressions · 1,226 likes · 60 reposts · 86 replies · 4,347 bookmarks · viral multiplier 272.2× followers\n\nWhy it worked: 272× follower breakout with 3.5× more bookmarks than likes! Wraps a proven case study inside a copy-paste AI prompt that promises leverage in minutes.\n\nThis slot: Draft card is the exact original full note_post text. V1–V4 adapt the reverse-engineering + bookmark-to-checklist prompt style for @zimgrids without hype framing.",
-    "xUrl": "https://x.com/WillStrategist/status/2134299273462415817",
-    "xBy": "WillStrategist"
+    "text": "Original post on X: https://x.com/gregisenberg/status/2136465370194031005\n\nAuthor: @gregisenberg (GREG ISENBERG) · 811,697 followers · Startups · Dec 25, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 152 quotes · 523,603 impressions · 5,579 likes · 335 reposts · 523 replies · 11,045 bookmarks · 0.6× followers\n\nTopic: One person running a company of AI agent departments (startups)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: The top quote marveled that one person can now run whole departments 24/7 without hiring; others warned you must know where each agent starts, stops, and who checks its work or you become \"a manager of 5 chats\", joked about 40 agents emailing the wrong price, stressed keeping approvals on refunds, prices and publishing, and said it works best after validation.\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/gregisenberg/status/2136465370194031005",
+    "xBy": "gregisenberg"
    },
    "9": {
-    "text": "Original post on X: https://x.com/jspujji/status/2114172930741408196\n\nAuthor: @jspujji (Jesse Pujji) · 183,167 followers · Finance / Startup Strategy · Oct 25, 2026\nSource: x-niche-deep-research.json (outside-niche proven format, zero entertainment, verified live via X API)\nMetrics: 27,624 impressions · 186 likes · 10 reposts · 22 replies · 194 bookmarks · viral multiplier 0.2× followers\n\nWhy it worked: Classic Scenario A vs Scenario B side-by-side storytelling makes an abstract strategic trade-off instantly concrete and earns more bookmarks than likes (194 vs 186).\n\nThis slot: Draft card is the exact original full note_post text. V1–V4 apply the Scenario A / B contrast structure directly to SaaS landing pages, designer X positioning, AI marketing workflows, and feature launch copy.",
-    "xUrl": "https://x.com/jspujji/status/2114172930741408196",
-    "xBy": "jspujji"
+    "text": "Original post on X: https://x.com/stevegraham/status/2136642597867213175\n\nAuthor: @stevegraham (Stevie Graham) · 1,107 followers · Government web design (small account breakout) · Dec 26, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 127 quotes · 1,848,848 impressions · 1,842 likes · 40 reposts · 155 replies · 836 bookmarks · 1670.1× followers\n\nTopic: gov.uk vs America.gov design comparison (UI/UX design)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: The most repeated quote was \"America looks like the Apple website while the UK's looks like a website\"; others said America.gov \"looks like Claude made it\" or \"looks like a GTA VI website\", argued the UK site feels more credible, and asked whether people were voting aesthetics over functionality when a government site just needs a search bar that works.\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/stevegraham/status/2136642597867213175",
+    "xBy": "stevegraham"
    },
    "10": {
-    "text": "Original post on X: https://x.com/loic_2002/status/2135349888481194101\n\nAuthor: @loic_2002 (Loic) · 1,473 followers · Growth / Marketing / Creator · Dec 22, 2026\nStyle slot: X Article / mini-guide teaser hook (from fast-growing-1k-3k-accounts.json, 167× follower breakout, verified live via X API)\nMetrics: 246,280 impressions · 384 likes · 23 reposts · 7 replies · 1,148 bookmarks · viral multiplier 167.2× followers\n\nWhy it worked: 3.0× bookmark-to-like ratio! Instead of just saying \"read my article,\" it tells readers to feed the article straight to Claude with a specific 5-question prompt — turning passive reading into action.\n\nThis slot: Draft card is the exact original full note_post text. V1–V4 rewrite the article-teaser hook cleanly (no profanity/money hype) for @zimgrids UI/UX & marketing mini-guides.",
-    "xUrl": "https://x.com/loic_2002/status/2135349888481194101",
-    "xBy": "loic_2002"
+    "text": "Original post on X: https://x.com/trq212/status/2136923689232855137\n\nAuthor: @trq212 (Thariq) · 444,297 followers · AI coding / design taste · Dec 27, 2026\nSource: live X API, most-quoted recent posts in design, tech, AI, startups (Dec 27 redo)\nMetrics: 97 quotes · 375,687 impressions · 9,932 likes · 347 reposts · 199 replies · 13,115 bookmarks · 0.8× followers\n\nTopic: Prompt that makes AI list its hidden taste and design decisions (AI + design)\nHow to use: quote-tweet this post from @zimgrids with one of V1–V4.\n\nWhat the top quotes did: Top quotes tested the prompt and extended it (build a personal taste document, save fixes to TASTE.md so they carry to the next project), defined slop as \"decisions the agent made while you weren't looking\", valued seeing the rejected options, added it to project instructions, and noted the focus is shifting from instructing AI to having AI reveal its judgment.\n\nThis slot: Draft card is the exact original post text. V1–V4 are original @zimgrids quote-tweet variants that follow the top quotes' tone and thinking.",
+    "xUrl": "https://x.com/trq212/status/2136923689232855137",
+    "xBy": "trq212"
    }
   }
  },
