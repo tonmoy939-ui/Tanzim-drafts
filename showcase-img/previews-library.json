@@ -3511,6 +3511,55 @@
         "From \"10 blue links\" to \"ask, preview, insert\"."
       ],
       "commentPrompt": "Design a 1440×900 split-screen era comparison titled \"Search: 2010 vs 2026\". Left, 2010: a classic web search results page with sponsored links, a promo banner (\"1,000,000th visitor\"), cached links, about 4.8 million results, and numbered pagination. Right, 2026: an AI command palette inside a design workspace with an answer card, results grouped into components, docs and files, insert actions straight into the canvas, and a keyboard shortcut footer."
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-11-linear-hugeicons.png",
+      "date": "2026-12-27",
+      "kind": "ui",
+      "slot": "UI Slot 11",
+      "slotKey": "UI Slot 11",
+      "title": "UI Slot 11 · Linear-inspired · Cycle triage workspace with Hugeicons",
+      "src": "showcase-img/2026-12-27/ui-slot-11-linear-hugeicons.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-11-linear-hugeicons.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-11-linear-hugeicons.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-11-linear-hugeicons.html",
+      "figmaUrl": "",
+      "todaySlot": "11",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Linear-style cycle triage, rebuilt with Hugeicons.\n\nObsidian surfaces, 1px hairlines, status-grouped issues, and a right-hand inspector for the selected issue. Every icon comes from the Hugeicons set.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "The best issue trackers feel quiet.\n\nDim the sidebar, keep borders at hairline weight, group by status, and let one selected row carry the accent. A Linear-inspired workspace drawn entirely with Hugeicons.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Cycle 42: 18 of 29 done, 1 day left.\n\nA Linear-inspired triage view with Hugeicons for every status, priority, label, and nav item. Which detail makes a tracker feel fast to you?",
+          "score": 8
+        }
+      ],
+      "context": "Famous-UI inspired · UI Slot 11 (2026-12-27).\nInspiration: Linear's iconic dark-mode issue and cycle triage workspace (sidebar with workspace switcher, Inbox / My issues, team Cycles; issue list grouped by status; active cycle header; right-hand issue detail inspector).\nIcons: genuine Hugeicons from @hugeicons/core-free-icons v4.5.2, inlined as SVG (93 icon instances, 42 unique icons) across sidebar nav, search, filter, display, status, priority, labels, sub-issues, activity, and comments.\nContent: Zim Grids team, Cycle 42, design-system and token issues, user Zim (@zimgrids).\n1440×900 exported at 4x (5760×3600), with standalone self-contained HTML source for Figma Free.",
+      "shortCaptions": [
+        "Linear-style cycle triage, rebuilt with Hugeicons.",
+        "The best issue trackers feel quiet.",
+        "Cycle 42: 18 of 29 done, 1 day left."
+      ],
+      "commentPrompt": "Design a 1440×900 dark issue and cycle triage workspace inspired by Linear, using genuine Hugeicons for every icon. Style: obsidian surfaces (#08090A, #0F1011, #131416), 1px hairline borders, Inter, muted secondary text, indigo accent. Layout: left sidebar with Zim workspace switcher, search, Inbox, My issues, team Cycles and favorites; main panel with breadcrumb, Current cycle tab, Filter and Display; active Cycle 42 header with progress ring and stats; issue list grouped by In Progress, In Review, Todo, Backlog and Done with priority, status, labels, project, assignee and date; right inspector for the selected issue with properties, sub-issues, activity and a comment.",
+      "inspiration": {
+        "product": "Linear",
+        "note": "Linear dark-mode issue & cycle triage workspace"
+      },
+      "iconSet": {
+        "name": "Hugeicons",
+        "package": "@hugeicons/core-free-icons",
+        "version": "4.5.2",
+        "instances": 93,
+        "unique": 42
+      }
     }
   ]
 }
