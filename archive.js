@@ -215,7 +215,10 @@
       var p = parts(date);
       var head = '<div class="hg-ip-head"><span class="hg-ip-idx">' + String(i + 1).padStart(2, "0") + '</span><span class="hg-ip-title">' + esc(it.title || slot) + '</span><span class="hg-ip-pill">' + esc(slot) + '</span><span class="hg-ip-pill hg-ip-date">' + MON[p.m - 1] + " " + p.d + "</span>" +
         '<span class="hg-ip-tools"><button type="button" class="hg-ip-iconbtn td-arch-uictxbtn" aria-expanded="false" title="Captions & context" aria-label="Captions and context for ' + esc(it.title || slot) + '"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><circle cx="12" cy="7.8" r="1.1" fill="currentColor"/></svg></button>' +
-        '<a class="hg-ip-iconbtn hg-ip-dl" href="' + esc(uiSrc(it.src || it.url)) + '" download title="Download" aria-label="Download ' + esc(it.title || slot) + '"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a></span></div>';
+        (Array.isArray(it.slides) && it.slides.length > 1
+          ? '<button type="button" class="hg-ip-ctl hg-ip-dlall td-arch-dlall" data-slides="' + esc(JSON.stringify(it.slides.map(function (sl) { return uiSrc(sl.src || sl.url); }))) + '" data-title="' + esc(it.title || slot) + '" title="Download all ' + it.slides.length + ' slides as one ZIP" aria-label="Download all slides of ' + esc(it.title || slot) + '"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="td-arch-dlall-txt">Download all</span></button>'
+          : '<a class="hg-ip-iconbtn hg-ip-dl" href="' + esc(uiSrc(it.src || it.url)) + '" download title="Download" aria-label="Download ' + esc(it.title || slot) + '"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>') +
+        '</span></div>';
       var media;
       if (it.kind === "slide-set" && Array.isArray(it.slides) && it.slides.length) {
         media = '<div class="hg-ip-slidestrip" role="list">' + it.slides.map(function (s, j) {
@@ -436,6 +439,60 @@
   document.addEventListener("click", function (e) {
     if (e.target.closest && (e.target.closest(".td-arch-ctxwrap"))) return;
     document.querySelectorAll(".td-arch-ctx:not([hidden])").forEach(function (n) { n.hidden = true; });
+  });
+
+  /* ---------- Download all slides (ZIP) on archived multi-slide UI slots ---------- */
+  var dlCrcTable = (function () { var t = new Uint32Array(256); for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  function dlCrc32(u8) { var c = 0xFFFFFFFF; for (var i = 0; i < u8.length; i++) c = dlCrcTable[(c ^ u8[i]) & 0xFF] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; }
+  function dlZipStore(files) {
+    var enc = new TextEncoder(), parts = [], central = [], offset = 0;
+    function rec(size, fields) { var b = new Uint8Array(size), v = new DataView(b.buffer), o = 0; fields.forEach(function (f) { if (f[0] === 2) v.setUint16(o, f[1], true); else v.setUint32(o, f[1] >>> 0, true); o += f[0]; }); return b; }
+    files.forEach(function (f) {
+      var name = enc.encode(f.name), crc = dlCrc32(f.data), size = f.data.length;
+      var local = rec(30, [[4, 0x04034b50], [2, 20], [2, 0x0800], [2, 0], [2, 0], [2, 0], [4, crc], [4, size], [4, size], [2, name.length], [2, 0]]);
+      var cd = rec(46, [[4, 0x02014b50], [2, 20], [2, 20], [2, 0x0800], [2, 0], [2, 0], [2, 0], [4, crc], [4, size], [4, size], [2, name.length], [2, 0], [2, 0], [2, 0], [2, 0], [4, 0], [4, offset]]);
+      parts.push(local, name, f.data); central.push(cd, name);
+      offset += local.length + name.length + size;
+    });
+    var cdSize = central.reduce(function (a, b) { return a + b.length; }, 0);
+    var end = rec(22, [[4, 0x06054b50], [2, 0], [2, 0], [2, files.length], [2, files.length], [4, cdSize], [4, offset], [2, 0]]);
+    return new Blob(parts.concat(central, [end]), { type: "application/zip" });
+  }
+  function dlSlug(s) { return String(s || "slides").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "slides"; }
+  function dlSave(blob, name) { var u = URL.createObjectURL(blob), a = document.createElement("a"); a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 8000); }
+  async function dlAllArchived(btn) {
+    if (btn.disabled) return;
+    var slides = [];
+    try { slides = JSON.parse(btn.getAttribute("data-slides") || "[]"); } catch (e) { slides = []; }
+    if (!slides.length) return;
+    var label = btn.querySelector(".td-arch-dlall-txt") || btn;
+    var orig = label.textContent;
+    btn.disabled = true;
+    label.textContent = "Zipping 0/" + slides.length + "\u2026";
+    try {
+      var files = [];
+      for (var i = 0; i < slides.length; i++) {
+        var src = slides[i];
+        var res = await fetch(src, { cache: "force-cache" });
+        if (!res.ok) throw new Error("slide " + res.status);
+        var base = (String(src).split("/").pop() || "slide.png").split("?")[0] || "slide.png";
+        files.push({ name: String(i + 1).padStart(2, "0") + "-" + base, data: new Uint8Array(await res.arrayBuffer()) });
+        label.textContent = "Zipping " + (i + 1) + "/" + slides.length + "\u2026";
+      }
+      dlSave(dlZipStore(files), dlSlug(btn.getAttribute("data-title")) + "-slides.zip");
+    } catch (err) {
+      label.textContent = "Download failed";
+      await new Promise(function (r) { setTimeout(r, 1800); });
+    } finally {
+      label.textContent = orig;
+      btn.disabled = false;
+    }
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".td-arch-dlall");
+    if (!b) return;
+    e.preventDefault();
+    dlAllArchived(b);
   });
 
   /* ---------- boot ---------- */
