@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Search: 2010 vs 2026</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #EDECE8; display: grid; grid-template-columns: 1fr 1fr; }
+  .half { position: relative; height: 900px; overflow: hidden; }
+  .old { background: #D6E3F0; font-family: Verdana, 'DejaVu Sans', sans-serif; border-right: 4px solid #fff; }
+  .oldtop { height: 86px; background: linear-gradient(180deg, #3E6FA8, #2B5486); border-bottom: 3px solid #1E3E66; display: flex; align-items: center; padding: 0 26px; gap: 18px; color: #fff; }
+  .oldlogo { font-family: Georgia, serif; font-size: 28px; font-weight: 700; font-style: italic; text-shadow: 1px 1px 0 #1E3E66; }
+  .oldsearch { flex: 1; display: flex; gap: 6px; }
+  .oldsearch .box { flex: 1; height: 30px; background: #fff; border: 2px inset #ccc; display: flex; align-items: center; padding: 0 8px; color: #000; font-size: 13px; }
+  .oldsearch .go { height: 30px; padding: 0 14px; background: linear-gradient(180deg, #F7F7F7, #D0D0D0); border: 1px solid #666; color: #000; font-size: 12px; display: grid; place-items: center; }
+  .oldnav { height: 30px; background: #F2F2F2; border-bottom: 1px solid #B8C6D6; display: flex; align-items: center; padding: 0 26px; gap: 18px; font-size: 12px; color: #1A4C8B; }
+  .oldnav b { color: #000; text-decoration: underline; }
+  .oldbody { display: grid; grid-template-columns: 1fr 170px; gap: 16px; padding: 16px 20px; }
+  .count { font-size: 11px; color: #555; margin-bottom: 10px; }
+  .res { margin-bottom: 15px; }
+  .res a { color: #1A0DAB; font-size: 14px; text-decoration: underline; }
+  .res p { font-size: 12px; color: #222; line-height: 1.45; margin-top: 2px; }
+  .res .u { font-size: 11px; color: #1B7A1B; margin-top: 1px; }
+  .res .u span { color: #1A0DAB; text-decoration: underline; margin-left: 6px; }
+  .ad { background: #FFF8D6; border: 1px solid #E6D58A; padding: 8px 10px; margin-bottom: 14px; }
+  .ad .lbl { float: right; font-size: 10px; color: #8A6D00; }
+  .pager { display: flex; gap: 6px; align-items: center; font-size: 13px; color: #1A0DAB; margin-top: 8px; }
+  .pager b { color: #000; }
+  .rail { display: flex; flex-direction: column; gap: 12px; }
+  .banner { height: 250px; background: linear-gradient(180deg, #FFEF9E, #F6C744); border: 1px solid #B89A2A; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 10px; color: #5A3D00; }
+  .banner b { font-size: 18px; }
+  .banner span { font-size: 11px; margin-top: 8px; }
+  .banner .bb { margin-top: 14px; background: #D93025; color: #fff; font-weight: 700; font-size: 12px; padding: 6px 12px; border: 2px outset #F28B82; }
+  .box2 { background: #fff; border: 1px solid #B8C6D6; padding: 10px; font-size: 11px; color: #333; line-height: 1.6; }
+  .box2 b { display: block; color: #2B5486; margin-bottom: 4px; }
+  .new { background: #0B0C10; color: #E8EAF0; font-family: 'Inter', sans-serif; }
+  .newbg { position: absolute; inset: 0; background: radial-gradient(600px 400px at 80% 0%, rgba(99,102,241,.28), transparent 70%), radial-gradient(500px 400px at 10% 100%, rgba(20,184,166,.16), transparent 70%); }
+  .cmdk { position: absolute; left: 50%; top: 70px; transform: translateX(-50%); width: 620px; border-radius: 20px; background: rgba(22,24,32,.86); border: 1px solid rgba(255,255,255,.1); box-shadow: 0 40px 90px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.07); backdrop-filter: blur(20px); overflow: hidden; }
+  .cin { display: flex; align-items: center; gap: 12px; padding: 18px 20px; border-bottom: 1px solid rgba(255,255,255,.07); font-size: 17px; }
+  .cin .q { color: #fff; }
+  .cin .caret { width: 2px; height: 22px; background: #818CF8; }
+  .cin .scope { margin-left: auto; font-size: 12px; color: #A7ACBA; padding: 4px 8px; border-radius: 7px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); }
+  .chips { display: flex; gap: 6px; padding: 12px 16px 4px; }
+  .chips span { font-size: 12px; padding: 5px 10px; border-radius: 999px; color: #A7ACBA; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.07); }
+  .chips span.on { background: #fff; color: #0B0C12; font-weight: 600; }
+  .sec { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #7E8494; padding: 12px 20px 6px; }
+  .row { display: flex; align-items: center; gap: 12px; margin: 0 8px; padding: 10px 12px; border-radius: 12px; }
+  .row.hl { background: rgba(129,140,248,.16); box-shadow: inset 0 0 0 1px rgba(129,140,248,.3); }
+  .ric { width: 34px; height: 34px; border-radius: 9px; display: grid; place-items: center; font-size: 11px; font-weight: 700; flex: none; }
+  .rt { font-size: 14px; font-weight: 500; color: #F1F2F6; }
+  .rt mark { background: transparent; color: #A5B4FC; font-weight: 700; }
+  .rs { font-size: 12px; color: #8B90A0; margin-top: 2px; }
+  .rk { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+  .rk span { font-size: 11px; color: #A7ACBA; padding: 3px 7px; border-radius: 6px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); }
+  .ai { margin: 10px 16px 4px; padding: 14px 16px; border-radius: 14px; background: linear-gradient(135deg, rgba(129,140,248,.14), rgba(34,211,238,.08)); border: 1px solid rgba(129,140,248,.25); }
+  .ai .h { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; color: #C7D2FE; }
+  .ai p { font-size: 13.5px; line-height: 1.55; color: #E1E3EA; margin-top: 8px; }
+  .ai .src { display: flex; gap: 6px; margin-top: 10px; }
+  .ai .src span { font-size: 11px; padding: 3px 8px; border-radius: 6px; background: rgba(255,255,255,.07); color: #C9CDD8; }
+  .cfoot { display: flex; gap: 16px; padding: 12px 20px; border-top: 1px solid rgba(255,255,255,.07); font-size: 11.5px; color: #8B90A0; margin-top: 10px; }
+  .cfoot b { color: #C9CDD8; font-weight: 500; }
+  .previewpane { position: absolute; right: 26px; top: 150px; width: 0; }
+
+</style>
+</head>
+<body>
+  <div class="half old">
+    <div class="oldtop">
+      <div class="oldlogo">ZimSearch</div>
+      <div class="oldsearch"><div class="box">design system buttons</div><div class="go">Search</div></div>
+    </div>
+    <div class="oldnav"><b>Web</b><span>Images</span><span>News</span><span>Videos</span><span>Shopping</span><span>More ▾</span></div>
+    <div class="oldbody">
+      <div>
+        <div class="count">Results 1 - 10 of about 4,820,000 for design system buttons (0.31 seconds)</div>
+        <div class="ad"><span class="lbl">Sponsored Link</span><div class="res" style="margin:0"><a>Buy Buttons Online - Cheap UI Kits</a><p>Download 10,000 buttons. Free shipping on templates.</p><div class="u">www.buttondeals.example</div></div></div>
+        <div class="res"><a>Buttons - Design System Documentation</a><p>Buttons allow users to take actions. Primary, secondary, tertiary. See also: button groups, icon buttons, loading buttons...</p><div class="u">design.example.com/components/buttons <span>Cached</span> <span>Similar pages</span></div></div>
+        <div class="res"><a>design system buttons - Forum thread (Page 4 of 12)</a><p>Re: design system buttons. Posted by ui_guy2009 on 03-14-2010. Does anyone know the right padding...</p><div class="u">forum.example.net/thread/88213 <span>Cached</span></div></div>
+        <div class="res"><a>Button Design System | Free Download PSD</a><p>Free PSD button kit. Click here to download. Please disable popup blocker.</p><div class="u">freepsd.example.org/buttons <span>Cached</span></div></div>
+        <div class="ad"><span class="lbl">Sponsored Link</span><div class="res" style="margin:0"><a>Buttons Buttons Buttons</a><p>Best prices on buttons. Limited offer!!!</p><div class="u">www.offers.example</div></div></div>
+        <div class="res"><a>Buttons (computing) - Encyclopedia</a><p>In computing, a button is a user interface element that provides the user a simple way to trigger an event...</p><div class="u">encyclopedia.example.org/wiki/Button <span>Cached</span></div></div>
+        <div class="res"><a>How to make buttons in Photoshop - Tutorial 2008</a><p>Step 1: create a new document. Step 2: draw a rounded rectangle. Step 3: add a gradient overlay...</p><div class="u">tutorials.example.com/ps-buttons <span>Cached</span></div></div>
+        <div class="res"><a>design system buttons PDF</a><p>File Format: PDF/Adobe Acrobat - View as HTML. 42 pages. Guidelines for buttons...</p><div class="u">cdn.example.com/guidelines.pdf <span>Cached</span></div></div>
+        <div class="pager"><b>1</b><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>Next ›</span></div>
+      </div>
+      <div class="rail">
+        <div class="banner"><b>YOU ARE THE 1,000,000th VISITOR!</b><span>Claim your free toolbar now</span><div class="bb">CLICK HERE</div></div>
+        <div class="box2"><b>Related searches</b>button styles<br/>button css<br/>button generator<br/>web 2.0 buttons</div>
+        <div class="box2"><b>Sponsored Links</b>UI kits sale<br/>Cheap hosting<br/>Logo maker</div>
+      </div>
+    </div>
+  </div>
+  <div class="half new">
+    <div class="newbg"></div>
+    <div class="cmdk">
+      <div class="cin">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8B90A0" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="q">design system buttons</span><span class="caret"></span>
+        <span class="scope">Zim Studio workspace</span>
+      </div>
+      <div class="chips"><span class="on">All</span><span>Components</span><span>Docs</span><span>Files</span><span>People</span><span>Actions</span></div>
+      <div class="ai">
+        <div class="h"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Answer</div>
+        <p>Use the primary button for one main action per view. Secondary buttons handle alternatives, and destructive actions use the danger variant.</p>
+        <div class="src"><span>Button guidelines</span><span>Component library v3.2</span><span>Accessibility notes</span></div>
+      </div>
+      <div class="sec">Components</div>
+      <div class="row hl">
+        <div class="ric" style="background:rgba(129,140,248,.2);color:#C7D2FE">BTN</div>
+        <div><div class="rt"><mark>Button</mark> / Primary</div><div class="rs">Component library · updated 2 days ago · used in 48 files</div></div>
+        <div class="rk"><span>↵ Open</span><span>⇥ Insert</span></div>
+      </div>
+      <div class="row">
+        <div class="ric" style="background:rgba(255,255,255,.06);color:#C9CDD8">BTN</div>
+        <div><div class="rt"><mark>Button</mark> / Secondary</div><div class="rs">Component library · used in 31 files</div></div>
+      </div>
+      <div class="sec">Docs &amp; files</div>
+      <div class="row">
+        <div class="ric" style="background:rgba(34,211,238,.14);color:#67E8F9">DOC</div>
+        <div><div class="rt"><mark>Button</mark> guidelines</div><div class="rs">Design system docs · Sizes, states, and spacing</div></div>
+      </div>
+      <div class="row">
+        <div class="ric" style="background:rgba(244,114,182,.14);color:#F9A8D4">FIG</div>
+        <div><div class="rt">Checkout · <mark>button</mark> states</div><div class="rs">Maya · edited yesterday</div></div>
+      </div>
+      <div class="sec">Actions</div>
+      <div class="row">
+        <div class="ric" style="background:rgba(255,255,255,.06);color:#C9CDD8">＋</div>
+        <div><div class="rt">Create new <mark>button</mark> variant</div><div class="rs">Adds it to the component library</div></div>
+      </div>
+      <div class="cfoot"><span><b>↑↓</b> navigate</span><span><b>↵</b> open</span><span><b>⇥</b> insert into canvas</span><span style="margin-left:auto"><b>esc</b> close</span></div>
+    </div>
+  </div>
+</body>
+</html>

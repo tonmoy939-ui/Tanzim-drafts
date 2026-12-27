@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Board · task menu</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #F3F3F1; color: #1A1A1A; display: grid; place-items: center; }
+  .win { width: 1180px; height: 740px; background: #fff; border-radius: 16px; border: 1px solid #E3E2DE; box-shadow: 0 30px 70px rgba(0,0,0,.10); overflow: hidden; display: grid; grid-template-rows: 52px 1fr; position: relative; }
+  .bar { display: flex; align-items: center; padding: 0 16px; gap: 14px; border-bottom: 1px solid #ECEBE8; }
+  .dots { display: flex; gap: 7px; } .dots i { width: 11px; height: 11px; border-radius: 50%; background: #E1E0DC; }
+  .crumb { font-size: 13px; color: #6E6C67; display: flex; gap: 8px; align-items: center; }
+  .crumb b { color: #1A1A1A; }
+  .share { margin-left: auto; font-size: 13px; font-weight: 600; padding: 7px 12px; border-radius: 8px; background: #1A1A1A; color: #fff; }
+  .board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 22px; background: #FAFAF9; }
+  .colh { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; margin-bottom: 12px; }
+  .colh i { width: 8px; height: 8px; border-radius: 50%; }
+  .colh span { color: #9A988F; font-weight: 500; }
+  .task { background: #fff; border: 1px solid #E8E7E3; border-radius: 12px; padding: 14px; margin-bottom: 12px; box-shadow: 0 1px 2px rgba(0,0,0,.03); position: relative; }
+  .task .t { font-size: 14px; font-weight: 600; }
+  .task .d { font-size: 12.5px; color: #7A7872; margin-top: 5px; line-height: 1.45; }
+  .tags { display: flex; gap: 6px; margin-top: 12px; align-items: center; }
+  .tag { font-size: 11px; font-weight: 600; padding: 3px 7px; border-radius: 6px; }
+  .av { margin-left: auto; width: 22px; height: 22px; border-radius: 50%; background: #E4E2DA; font-size: 10px; font-weight: 700; display: grid; place-items: center; }
+  .more { position: absolute; right: 10px; top: 10px; width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; background: #F1F0ED; color: #3A3936; font-weight: 700; letter-spacing: 1px; }
+  .menu { position: absolute; width: 236px; background: #fff; }
+  .mi { display: flex; align-items: center; gap: 10px; height: 34px; padding: 0 12px; font-size: 13.5px; color: #2A2926; }
+  .mi svg { width: 15px; height: 15px; color: #6E6C67; }
+  .mi .k { margin-left: auto; font-size: 11.5px; color: #9A988F; }
+  .sep { height: 1px; background: #ECEBE8; margin: 5px 0; }
+  .zoombox { position: absolute; right: 40px; bottom: 36px; width: 470px; background: #fff; border-radius: 18px; border: 1px solid #E3E2DE; box-shadow: 0 24px 50px rgba(0,0,0,.14); padding: 18px 20px 20px; }
+  .zoombox .zh { font-size: 12px; font-weight: 600; color: #7A7872; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 12px; display: flex; justify-content: space-between; }
+  .zmenu { position: relative; }
+
+  .menu { left: 560px; top: 128px; border-radius: 12px; border: 1px solid #E3E2DE; box-shadow: 0 16px 40px rgba(0,0,0,.14); padding: 5px 0; }
+  .menu .mi:first-child { border-radius: 0; }
+  .zmenu { border-radius: 22px; border: 1px solid #E3E2DE; box-shadow: 0 10px 30px rgba(0,0,0,.10); padding: 8px 0; overflow: visible; }
+  .zmenu .mi { height: 58px; font-size: 22px; padding: 0 22px; gap: 16px; }
+  .zmenu .mi svg { width: 26px; height: 26px; }
+  .zmenu .mi .k { font-size: 18px; }
+  .zmenu .sep { margin: 8px 0; }
+  .zmenu .hov { background: #EEEEF9; }
+  .guide { position: absolute; left: 0; right: 0; border-top: 1.5px dashed #DC2626; }
+
+</style>
+</head>
+<body>
+  <div class="win">
+    
+  <div class="bar"><div class="dots"><i></i><i></i><i></i></div><div class="crumb">Zim Studio <span>/</span> <b>Website refresh</b> <span>/</span> Board</div><div class="share">Share</div></div>
+  <div class="board">
+    <div><div class="colh"><i style="background:#A3A19A"></i>Backlog <span>4</span></div>
+      <div class="task"><div class="t">Audit navigation labels</div><div class="d">Review IA with the content team.</div><div class="tags"><span class="tag" style="background:#EEF2FF;color:#4338CA">Research</span><div class="av">Z</div></div></div>
+      <div class="task"><div class="t">Collect customer quotes</div><div class="d">Pick 6 quotes for the homepage.</div><div class="tags"><span class="tag" style="background:#F0FDF4;color:#15803D">Content</span><div class="av">M</div></div></div>
+      <div class="task"><div class="t">Pricing page outline</div><div class="d">Draft tiers and FAQ.</div><div class="tags"><span class="tag" style="background:#FFF7ED;color:#C2410C">Writing</span><div class="av">A</div></div></div>
+    </div>
+    <div><div class="colh"><i style="background:#5B5BD6"></i>In progress <span>3</span></div>
+      <div class="task" id="active"><div class="more">···</div><div class="t">Redesign pricing cards</div><div class="d">Align feature lists and highlight the team plan.</div><div class="tags"><span class="tag" style="background:#FDF2F8;color:#BE185D">Design</span><div class="av">Z</div></div></div>
+      <div class="task"><div class="t">Icon set cleanup</div><div class="d">Normalize stroke widths to 1.5px.</div><div class="tags"><span class="tag" style="background:#FDF2F8;color:#BE185D">Design</span><div class="av">M</div></div></div>
+      <div class="task"><div class="t">Docs search indexing</div><div class="d">Add synonyms for component names.</div><div class="tags"><span class="tag" style="background:#ECFEFF;color:#0E7490">Engineering</span><div class="av">K</div></div></div>
+    </div>
+    <div><div class="colh"><i style="background:#16A34A"></i>Done <span>2</span></div>
+      <div class="task"><div class="t">Brand color tokens</div><div class="d">Published to the library.</div><div class="tags"><span class="tag" style="background:#F0FDF4;color:#15803D">System</span><div class="av">Z</div></div></div>
+      <div class="task"><div class="t">Homepage hero copy</div><div class="d">Approved by stakeholders.</div><div class="tags"><span class="tag" style="background:#F0FDF4;color:#15803D">Content</span><div class="av">A</div></div></div>
+    </div>
+  </div>
+
+    <div class="menu">
+  <div class="mi" style="background:#EEEEF9;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Rename<span class="k">R</span></div>
+  <div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Duplicate<span class="k mono">Ctrl D</span></div>
+  <div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Copy link<span class="k mono">Ctrl L</span></div>
+  <div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Move to…<span class="k">›</span></div>
+  <div class="sep"></div>
+  <div class="mi" style="color:#DC2626"><svg viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Delete<span class="k mono">Del</span></div>
+</div>
+    <div class="zoombox">
+      
+      <div class="zmenu">
+        <div class="mi hov"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>Rename<span class="k">R</span></div>
+        <div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>Duplicate<span class="k mono">Ctrl D</span></div>
+        <div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Copy link<span class="k mono">Ctrl L</span></div>
+        <div class="sep"></div>
+        <div class="mi hov" style="color:#DC2626"><svg viewBox="0 0 24 24" fill="none" stroke="#DC2626" stroke-width="2"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Delete<span class="k mono">Del</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

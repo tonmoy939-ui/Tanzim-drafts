@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Create your password</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #F4F3F0; color: #1A1A1A; display: grid; place-items: center; }
+  .card { width: 520px; background: #fff; border-radius: 22px; border: 1px solid #E5E4E0; box-shadow: 0 30px 70px rgba(0,0,0,.10); padding: 34px 36px 32px; }
+  .brand { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 14px; margin-bottom: 22px; }
+  .brand i { width: 26px; height: 26px; border-radius: 7px; background: #1A1A1A; color: #fff; display: grid; place-items: center; font-style: normal; font-size: 12px; }
+  h1 { font-size: 26px; letter-spacing: -0.025em; }
+  .sub { font-size: 14px; color: #6E6C67; margin-top: 6px; }
+  .field { margin-top: 24px; }
+  .lbl { font-size: 13px; font-weight: 600; margin-bottom: 7px; display: flex; justify-content: space-between; }
+  .inp { height: 48px; border-radius: 12px; border: 1.5px solid #E0DFDB; display: flex; align-items: center; padding: 0 14px; font-size: 15px; background: #FCFCFB; }
+  .inp.focus { border-color: #1A1A1A; box-shadow: 0 0 0 4px rgba(26,26,26,.06); }
+  .inp .eye { margin-left: auto; color: #8A8882; }
+  .btn { margin-top: 22px; height: 48px; border-radius: 12px; background: #1A1A1A; color: #fff; display: grid; place-items: center; font-weight: 600; font-size: 15px; }
+
+  .inp { border-color: #F59E0B; }
+  .crack { margin-top: 18px; border-radius: 14px; background: #1A1A1A; color: #fff; padding: 18px 18px 16px; }
+  .crack .h { font-size: 12px; color: #A3A19A; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .crack .big { font-size: 34px; font-weight: 700; letter-spacing: -0.03em; margin-top: 6px; color: #FCA5A5; }
+  .crack .d { font-size: 13px; color: #C9C8C3; margin-top: 4px; line-height: 1.5; }
+  .subs { margin-top: 14px; display: flex; flex-direction: column; gap: 8px; }
+  .subs div { display: flex; align-items: center; gap: 10px; font-size: 13px; padding: 9px 12px; border-radius: 10px; background: #FAF9F7; border: 1px solid #ECEBE8; }
+  .subs code { font-family: 'JetBrains Mono', monospace; background: #F1F0ED; padding: 1px 6px; border-radius: 5px; }
+  .subs .x { margin-left: auto; color: #DC2626; font-weight: 700; font-size: 12px; }
+
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand"><i>Z</i>Zim Studio</div>
+    <h1>Create your password</h1>
+    <div class="sub">Same password, checked against real cracking patterns.</div>
+    <div class="field">
+      <div class="lbl"><span>Password</span></div>
+      <div class="inp"><span class="mono">P@ssw0rd!</span><svg class="eye" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+    </div>
+    <div class="crack">
+      <div class="h">Time to crack</div>
+      <div class="big tabular">Under 1 second</div>
+      <div class="d">It passes every rule, but it’s one of the most common passwords, with predictable swaps.</div>
+    </div>
+    <div class="subs">
+      <div><span>Dictionary word</span><code>password</code><span class="x">found</span></div>
+      <div><span>Common substitutions</span><code>a→@</code> <code>o→0</code><span class="x">guessed</span></div>
+      <div><span>Trailing symbol</span><code>…!</code><span class="x">guessed</span></div>
+      <div><span>Seen in breaches</span><code>3.8M times</code><span class="x">exposed</span></div>
+    </div>
+    <div class="btn">Create account</div>
+  </div>
+</body>
+</html>

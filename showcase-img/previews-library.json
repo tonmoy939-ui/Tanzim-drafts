@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Tanzim Drafts · UI tab library (permanent append-only archive). Includes 2026-12-24 and 2026-12-25 daily 10-slot runs.",
   "items": [
     {
@@ -2741,6 +2741,482 @@
           "htmlUrl": "./showcase-img/2026-12-26/gradient-post-02/slide-10.html"
         }
       ]
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-01.png",
+      "date": "2026-12-27",
+      "kind": "ui",
+      "slot": "UI Slot 1",
+      "slotKey": "UI Slot 1",
+      "title": "UI Slot 1 · 2026 Dark Aurora Glass · AI Agent Orchestration Console (2026 latest style)",
+      "src": "showcase-img/2026-12-27/ui-slot-01.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-01.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-01.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-01.html",
+      "figmaUrl": "",
+      "todaySlot": "1",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Designed an AI agent orchestration console in 2026 dark Aurora Glass.\n\nDeep ink canvas, soft indigo/teal aurora glows, frosted glass panels, and a live workflow graph showing which agent is running, queued, or done.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Dark dashboards don’t have to be flat gray.\n\nLayer blurred aurora gradients behind translucent panels, keep hairlines at 8–10% white, and let one glowing node show where the work is happening.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Latest-style study: agent workflow graph + copilot panel with tool calls and a copy diff + throughput bars. Would you run your agents from here?",
+          "score": 8
+        }
+      ],
+      "context": "Latest-Style Premium UI · UI Slot 1 (2026-12-27).\nDark Aurora Glass AI Agent Orchestration Console for Zim Studio: icon rail, KPI stats, agent workflow graph (Brief intake → Planner → Copy / Layout agents → Review), Studio copilot chat with tool calls and diff, recent runs table, throughput chart. 1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free."
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-02.png",
+      "date": "2026-12-27",
+      "kind": "ui",
+      "slot": "UI Slot 2",
+      "slotKey": "UI Slot 2",
+      "title": "UI Slot 2 · Classic 1995 Windows 95 · Studio Bitmap Paint & Icon Editor (old style)",
+      "src": "showcase-img/2026-12-27/ui-slot-02.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-02.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-02.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-02.html",
+      "figmaUrl": "",
+      "todaySlot": "2",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Rebuilt a 1995 Windows-style bitmap paint studio.\n\nTeal desktop, beveled gray windows, navy gradient title bar, 32×32 pixel folder icon on a zoom grid, 24-color palette, and a classic “Save changes?” dialog.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Old desktop apps told you exactly what was clickable: every button had a raised bevel, every field a sunken edge.\n\nPixel-grid canvas + magnified view + palette, all in 16-color glory.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Old-style UI study: Start button, taskbar, beveled tool palette, and a modal save prompt. Do you miss when software looked this physical?",
+          "score": 8
+        }
+      ],
+      "context": "Old-Style Premium UI · UI Slot 2 (2026-12-27).\nClassic 1995 desktop bitmap paint & icon editor “Zim Paint Studio”: teal desktop with icons, beveled window chrome, two-column tool palette, 32×32 pixel folder icon with grid and magnified view, color palette and RGB sliders, status bar, save-changes dialog, taskbar. 1440×900 exported at 4x (5760×3600) with standalone HTML source."
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-03-set",
+      "date": "2026-12-27",
+      "kind": "slide-set",
+      "slot": "UI Slot 3",
+      "slotKey": "UI Slot 3",
+      "title": "UI Slot 3 · Before / After · Never ship the default video player (viral remake)",
+      "src": "showcase-img/2026-12-27/ui-slot-03-slide-01.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-03-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-03-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-03-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "3",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Never ship the default video player.\n\nSlide 1: the stock browser controls: thin gray seek bar, tiny icons, no context.\nSlide 2: a branded player with chapter segments, captions, transcript panel, speed, and chapter list.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Your product tour video is part of your UI. The default player makes it look like an afterthought.\n\nBefore / after: stock controls vs chaptered, captioned, on-brand playback.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Custom players earn their keep with chapters, captions, and a transcript. Small upgrade, big polish.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 3 (2026-12-27).\nOriginal: \"Tip: never ship the default video player\" by @flornkm (320.0K views, 1.9K likes).\nhttps://x.com/flornkm/status/2058572983161995735\nSlide 01 (Before): a product-tour landing page using the stock browser video controls (plain seek bar, default play/volume/fullscreen icons).\nSlide 02 (After): our remake: floating glass control bar with segmented chapter progress, chapter pill, captions, transcript panel, speed, CC, and chapters toggle.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2058572983161995735",
+        "impressions": 319992,
+        "likes": 1868,
+        "followers": 13081,
+        "text": "Tip: never ship the default video player"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Default Browser Video Controls)",
+          "src": "showcase-img/2026-12-27/ui-slot-03-slide-01.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-03-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-03-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-03-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Branded Chaptered Player with Transcript)",
+          "src": "showcase-img/2026-12-27/ui-slot-03-slide-02.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-03-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-03-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-03-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-04-set",
+      "date": "2026-12-27",
+      "kind": "slide-set",
+      "slot": "UI Slot 4",
+      "slotKey": "UI Slot 4",
+      "title": "UI Slot 4 · Before / After · Scroll landmarks on long docs pages (viral remake)",
+      "src": "showcase-img/2026-12-27/ui-slot-04-slide-01.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-04-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-04-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-04-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "4",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Scroll landmarks: turn the scrollbar into a map.\n\nSlide 1: a long docs page with a plain gray scrollbar that tells you nothing.\nSlide 2: the scrollbar becomes a landmark rail with page + section markers and a viewport window.\n\nInspired by @raunofreiberg.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "On long pages, a scrollbar only says “you’re somewhere in the middle.”\n\nLandmarks show where you are, what you’ve passed, and what’s coming next.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: anonymous scrollbar vs a labeled scroll map for documentation.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 4 (2026-12-27).\nOriginal: \"hmm i really like this concept of \"scroll landmarks\" from an old prototype\" by @raunofreiberg (311.9K views, 0.5K likes).\nhttps://x.com/raunofreiberg/status/2002489515253060019\nSlide 01 (Before): a documentation page (Zim Docs · Theming & tokens) with a standard plain scrollbar.\nSlide 02 (After): our remake: a scroll-landmark rail on the right with dots for each page and section, visited/current states, labels, and a viewport indicator.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@raunofreiberg",
+        "url": "https://x.com/raunofreiberg/status/2002489515253060019",
+        "impressions": 311938,
+        "likes": 544,
+        "followers": 101857,
+        "text": "hmm i really like this concept of \"scroll landmarks\" from an old prototype"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Plain Scrollbar)",
+          "src": "showcase-img/2026-12-27/ui-slot-04-slide-01.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-04-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-04-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-04-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Scroll Landmark Rail)",
+          "src": "showcase-img/2026-12-27/ui-slot-04-slide-02.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-04-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-04-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-04-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-05-set",
+      "date": "2026-12-27",
+      "kind": "slide-set",
+      "slot": "UI Slot 5",
+      "slotKey": "UI Slot 5",
+      "title": "UI Slot 5 · Before / After · Menu items that overflow their rounded container (viral remake)",
+      "src": "showcase-img/2026-12-27/ui-slot-05-slide-01.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-05-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-05-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-05-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "5",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Menu hover states that spill past rounded corners look broken.\n\nSlide 1: full-width square hover fills poking into the menu’s rounded corners.\nSlide 2: inset items with inner radius = outer radius − padding.\n\nInspired by @emilkowalski.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Concentric corners are the detail people feel but can’t name.\n\nPad the menu, round each item, and the hover highlight finally fits the container.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: overflowing menu highlights vs nested-radius menu items, with a 2× detail view.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 5 (2026-12-27).\nOriginal: \"We had this long-standing papercut at Linear where the menu items overflow their outer container.\" by @emilkowalski (123.9K views, 1.8K likes).\nhttps://x.com/emilkowalski/status/2084610106138726659\nSlide 01 (Before): a project board task menu whose first and last hover fills run edge to edge and square off against the rounded menu corners (plus 2× detail).\nSlide 02 (After): our remake: the same menu with padding and inset, rounded item highlights that follow the container’s corner radius (plus 2× detail).\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@emilkowalski",
+        "url": "https://x.com/emilkowalski/status/2084610106138726659",
+        "impressions": 123936,
+        "likes": 1791,
+        "followers": 130680,
+        "text": "We had this long-standing papercut at Linear where the menu items overflow their outer container."
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Hover Fill Overflows Rounded Corners)",
+          "src": "showcase-img/2026-12-27/ui-slot-05-slide-01.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-05-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-05-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-05-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Inset Items with Concentric Radius)",
+          "src": "showcase-img/2026-12-27/ui-slot-05-slide-02.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-05-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-05-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-05-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-06-set",
+      "date": "2026-12-27",
+      "kind": "slide-set",
+      "slot": "UI Slot 6",
+      "slotKey": "UI Slot 6",
+      "title": "UI Slot 6 · Before / After · Inline scroll areas with scroll-driven fade masks (viral remake)",
+      "src": "showcase-img/2026-12-27/ui-slot-06-slide-01.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-06-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-06-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-06-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "6",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Inline scroll areas that cut off mid-item feel broken.\n\nSlide 1: an activity list sliced hard at the top and bottom edges.\nSlide 2: a scroll-driven fade mask that lets items dissolve at both edges.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "A hard clip says “bug”. A soft fade says “there’s more”.\n\nmask-image with a linear gradient on the scroll container is all it takes.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: harsh cut-off list vs smooth faded scroll edges.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 6 (2026-12-27).\nOriginal: \"Kinda related: Inline scroll areas that cut off suck as well. Adding a scroll-driven mask to the top and bottom makes it feel much smoother\" by @flornkm (116.9K views, 1.2K likes).\nhttps://x.com/flornkm/status/2048425116267057290\nSlide 01 (Before): an activity feed panel whose scrolling list is cut off sharply at the top and bottom edges.\nSlide 02 (After): our remake: the same list with a top and bottom fade mask so items dissolve smoothly at the scroll edges.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2048425116267057290",
+        "impressions": 116892,
+        "likes": 1182,
+        "followers": 13081,
+        "text": "Kinda related: Inline scroll areas that cut off suck as well. Adding a scroll-driven mask to the top and bottom makes it feel much smoother"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Hard Cut-Off Scroll Edges)",
+          "src": "showcase-img/2026-12-27/ui-slot-06-slide-01.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-06-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-06-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-06-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Fade-Masked Scroll Edges)",
+          "src": "showcase-img/2026-12-27/ui-slot-06-slide-02.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-06-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-06-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-06-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-07-set",
+      "date": "2026-12-27",
+      "kind": "slide-set",
+      "slot": "UI Slot 7",
+      "slotKey": "UI Slot 7",
+      "title": "UI Slot 7 · Before / After · Confirm-to-delete hold interaction (viral remake)",
+      "src": "showcase-img/2026-12-27/ui-slot-07-slide-01.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-07-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-07-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-07-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "7",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Deleting shouldn’t need a jarring browser pop-up.\n\nSlide 1: a gray system confirm dialog covering the file list.\nSlide 2: the row’s Delete button morphs into an inline “Hold to delete” confirm with a progress ring.\n\nInspired by @nitishkmrk.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Confirm in place, not in a modal.\n\nHold for 1 second to delete, release early to cancel. Fewer clicks, fewer accidents.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: blocking confirm dialog vs inline hold-to-confirm delete.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 7 (2026-12-27).\nOriginal: \"confirm to delete interaction\" by @nitishkmrk (51.8K views, 1.2K likes).\nhttps://x.com/nitishkmrk/status/2089317565252415624\nSlide 01 (Before): a file manager (Zim Drive) where deleting a file opens a blocking system-style confirm dialog.\nSlide 02 (After): our remake: the Delete action expands inline into a confirm pill with Cancel and a hold-to-delete button, plus a hold progress indicator.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@nitishkmrk",
+        "url": "https://x.com/nitishkmrk/status/2089317565252415624",
+        "impressions": 51831,
+        "likes": 1243,
+        "followers": 27523,
+        "text": "confirm to delete interaction ⎯⟡°"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Blocking Confirm Dialog)",
+          "src": "showcase-img/2026-12-27/ui-slot-07-slide-01.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-07-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-07-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-07-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Inline Hold-to-Delete Confirm)",
+          "src": "showcase-img/2026-12-27/ui-slot-07-slide-02.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-07-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-07-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-07-slide-02.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-08-set",
+      "date": "2026-12-27",
+      "kind": "slide-set",
+      "slot": "UI Slot 8",
+      "slotKey": "UI Slot 8",
+      "title": "UI Slot 8 · One-line visual concept · Password rules, redesigned to be honest",
+      "src": "showcase-img/2026-12-27/ui-slot-08-slide-01.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-08-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-08-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-08-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "8",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Password rules, redesigned to be honest.\n\nSlide 1: “P@ssw0rd!” passes every rule and the meter says Good.\nSlide 2: the honest check: cracked in under a second, seen in breaches millions of times.\nSlide 3: a meter that shows real crack time and suggests a four-word passphrase.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Checking boxes isn’t the same as being secure.\n\n3 slides: the rule-based meter, what it misses, and an honest strength meter.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Measure passwords by time-to-crack, not by whether they contain a symbol.",
+          "score": 8
+        }
+      ],
+      "context": "One-Line Visual Concept · UI Slot 8 (2026-12-27).\n\"Password rules, redesigned to be honest\" — 3-slide breakout format, 1440×900 each at 4x (5760×3600) with standalone HTML sources.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · The Rule-Based Meter Says “Good”",
+          "src": "showcase-img/2026-12-27/ui-slot-08-slide-01.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-08-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-08-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-08-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · The Honest Check (Cracked in Under a Second)",
+          "src": "showcase-img/2026-12-27/ui-slot-08-slide-02.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-08-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-08-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-08-slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · Honest Crack-Time Meter + Passphrase",
+          "src": "showcase-img/2026-12-27/ui-slot-08-slide-03.png",
+          "url": "./showcase-img/2026-12-27/ui-slot-08-slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-27/ui-slot-08-slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-27/ui-slot-08-slide-03.html"
+        }
+      ]
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-09.png",
+      "date": "2026-12-27",
+      "kind": "ui",
+      "slot": "UI Slot 9",
+      "slotKey": "UI Slot 9",
+      "title": "UI Slot 9 · Micro-detail fix · How to make Dropdown Menus not suck",
+      "src": "showcase-img/2026-12-27/ui-slot-09.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-09.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-09.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-09.html",
+      "figmaUrl": "",
+      "todaySlot": "9",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "How to make dropdown menus not suck.\n\nLeft: a native select with 400+ time zones, offset-only sorting, and no search.\nRight: search with highlighted matches, recent choices on top, current value checked, and keyboard hints.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Long dropdowns are where forms go to die.\n\nAdd type-to-filter, show recent picks first, keep the current value marked, and surface ↑ ↓ Enter Esc hints.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Micro-detail fix: native endless select vs a searchable, grouped, keyboard-first dropdown.",
+          "score": 8
+        }
+      ],
+      "context": "Micro-Detail Fix · UI Slot 9 (2026-12-27).\nZoomed-in side-by-side pure UI breakdown of Dropdown Menus (time zone picker): native select with a long offset-sorted list vs searchable + grouped + recent + keyboard-hint dropdown. 1440×900 at 4x (5760×3600) with standalone HTML source."
+    },
+    {
+      "id": "showcase-img/2026-12-27/ui-slot-10.png",
+      "date": "2026-12-27",
+      "kind": "ui",
+      "slot": "UI Slot 10",
+      "slotKey": "UI Slot 10",
+      "title": "UI Slot 10 · Era comparison · Search: 2010 results page vs 2026 command palette",
+      "src": "showcase-img/2026-12-27/ui-slot-10.png",
+      "url": "./showcase-img/2026-12-27/ui-slot-10.png",
+      "htmlSrc": "showcase-img/2026-12-27/ui-slot-10.html",
+      "htmlUrl": "./showcase-img/2026-12-27/ui-slot-10.html",
+      "figmaUrl": "",
+      "todaySlot": "10",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Search: 2010 vs 2026.\n\nLeft: a results page with sponsored links, a “1,000,000th visitor” banner, cached links, and 10 numbered pages.\nRight: a command palette that answers the question, groups components, docs, and files, and inserts results straight into the canvas.\n\nWhich era of search do you miss, if any?",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Search used to hand you 4.8 million links and a pager. Now it hands you the answer and the thing itself.\n\n2010 results page vs 2026 AI command palette.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "From “10 blue links” to “ask, preview, insert”. How should search work in design tools?",
+          "score": 8
+        }
+      ],
+      "context": "Era Comparison · UI Slot 10 (2026-12-27).\nSplit-screen comparison of a 2010-style web search results page (sponsored links, promo banner, cached links, pagination) vs a 2026 AI command palette inside a design workspace (answer card, grouped results, insert actions, keyboard footer). 1440×900 at 4x (5760×3600) with standalone HTML source."
     }
   ]
 }

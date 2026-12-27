@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Activity panel</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #F4F3F0; color: #1A1A1A; display: grid; place-items: center; }
+  .panel { width: 1080px; height: 780px; background: #fff; border-radius: 22px; border: 1px solid #E5E4E0; box-shadow: 0 30px 70px rgba(0,0,0,.09); display: grid; grid-template-columns: 330px 1fr; overflow: hidden; }
+  .list { border-right: 1px solid #ECEBE8; display: flex; flex-direction: column; min-height: 0; }
+  .lh { padding: 22px 22px 14px; display: flex; align-items: center; justify-content: space-between; }
+  .lh h2 { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }
+  .lh span { font-size: 12px; color: #7A7872; padding: 4px 8px; border-radius: 999px; background: #F3F2EF; font-weight: 600; }
+  .filters { display: flex; gap: 6px; padding: 0 22px 12px; }
+  .filters span { font-size: 12px; padding: 5px 10px; border-radius: 999px; border: 1px solid #E5E4E0; color: #5C5B57; }
+  .filters span.on { background: #1A1A1A; color: #fff; border-color: #1A1A1A; }
+  .scroll { flex: 1; overflow: hidden; position: relative; padding: 0 12px; }
+  .act { display: flex; gap: 12px; padding: 13px 10px; border-radius: 12px; }
+  .act.sel { background: #F4F3FF; }
+  .av { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px; flex: none; }
+  .act .t { font-size: 13.5px; line-height: 1.4; }
+  .act .t b { font-weight: 600; }
+  .act .m { font-size: 12px; color: #8A8882; margin-top: 3px; }
+  .detail { padding: 28px 32px; display: flex; flex-direction: column; gap: 18px; }
+  .dh { display: flex; align-items: center; gap: 14px; }
+  .dh .av { width: 48px; height: 48px; font-size: 16px; }
+  .dh h3 { font-size: 20px; letter-spacing: -0.02em; }
+  .dh p { font-size: 13px; color: #7A7872; margin-top: 3px; }
+  .dh .st { margin-left: auto; font-size: 12px; font-weight: 600; padding: 6px 10px; border-radius: 999px; background: #FFF7E6; color: #B45309; }
+  .preview { flex: 1; border-radius: 16px; background: #F7F7F5; border: 1px solid #E8E7E3; padding: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; position: relative; overflow: hidden; }
+  .pcard { background: #fff; border-radius: 12px; border: 1px solid #E5E4E0; padding: 16px; }
+  .pcard .k { font-size: 12px; color: #7A7872; }
+  .pcard .v { font-size: 26px; font-weight: 700; letter-spacing: -0.03em; margin-top: 6px; }
+  .bars { display: flex; align-items: flex-end; gap: 7px; height: 110px; margin-top: 14px; }
+  .bars i { flex: 1; border-radius: 4px 4px 0 0; background: #C7D2FE; }
+  .bars i.hi { background: #5B5BD6; }
+  .lines div { height: 10px; border-radius: 5px; background: #ECEBE8; margin-bottom: 10px; }
+  .comment { border: 1px solid #E5E4E0; border-radius: 14px; padding: 14px 16px; }
+  .comment .ch { display: flex; align-items: center; gap: 10px; font-size: 13px; }
+  .comment .ch .av { width: 28px; height: 28px; font-size: 11px; }
+  .comment p { font-size: 14px; line-height: 1.55; margin-top: 10px; color: #3E3D3A; }
+  .reply { display: flex; align-items: center; gap: 10px; border: 1px solid #E5E4E0; border-radius: 12px; padding: 10px 12px; color: #9A988F; font-size: 13.5px; }
+  .reply .send { margin-left: auto; padding: 7px 12px; border-radius: 8px; background: #1A1A1A; color: #fff; font-size: 12.5px; font-weight: 600; }
+
+</style>
+</head>
+<body>
+  <div class="panel">
+    
+  <div class="list">
+    <div class="lh"><h2>Activity</h2><span>12 new</span></div>
+    <div class="filters"><span class="on">All</span><span>Mentions</span><span>Reviews</span></div>
+    <div class="scroll" style=""><div style="margin-top:-34px"><div class="act sel"><div class="av" style="background:#FDE68A">M</div><div><div class="t"><b>Maya</b> requested changes on <b>Pricing cards</b></div><div class="m">2 min ago</div></div></div><div class="act "><div class="av" style="background:#BFDBFE">K</div><div><div class="t"><b>Ken</b> commented on <b>Hero section</b></div><div class="m">14 min ago</div></div></div><div class="act "><div class="av" style="background:#FBCFE8">A</div><div><div class="t"><b>Ari</b> approved <b>Brand color tokens</b></div><div class="m">38 min ago</div></div></div><div class="act "><div class="av" style="background:#DDD6FE">Z</div><div><div class="t"><b>Zim</b> published <b>Icon set v2</b></div><div class="m">1 hr ago</div></div></div><div class="act "><div class="av" style="background:#BBF7D0">L</div><div><div class="t"><b>Leo</b> moved <b>Docs search</b> to In progress</div><div class="m">2 hr ago</div></div></div><div class="act "><div class="av" style="background:#FED7AA">S</div><div><div class="t"><b>Sam</b> mentioned you in <b>Onboarding flow</b></div><div class="m">3 hr ago</div></div></div><div class="act "><div class="av" style="background:#FDE68A">M</div><div><div class="t"><b>Maya</b> uploaded 4 frames to <b>Checkout</b></div><div class="m">5 hr ago</div></div></div><div class="act "><div class="av" style="background:#BFDBFE">K</div><div><div class="t"><b>Ken</b> resolved 3 comments on <b>Settings</b></div><div class="m">Yesterday</div></div></div><div class="act "><div class="av" style="background:#FBCFE8">A</div><div><div class="t"><b>Ari</b> created <b>Empty states</b> page</div><div class="m">Yesterday</div></div></div><div class="act "><div class="av" style="background:#BBF7D0">L</div><div><div class="t"><b>Leo</b> archived <b>Old landing</b></div><div class="m">2 days ago</div></div></div></div></div>
+  </div>
+
+    
+  <div class="detail">
+    <div class="dh"><div class="av" style="background:#FDE68A">M</div><div><h3>Pricing cards</h3><p>Maya requested changes · 2 min ago</p></div><div class="st">Changes requested</div></div>
+    <div class="preview">
+      <div class="pcard"><div class="k">Trial → paid conversion</div><div class="v tabular">18.4%</div><div class="bars"><i style="height:40%"></i><i style="height:52%"></i><i style="height:46%"></i><i style="height:64%"></i><i style="height:58%"></i><i style="height:76%"></i><i class="hi" style="height:92%"></i></div></div>
+      <div class="pcard"><div class="k">Plan selection</div><div class="lines" style="margin-top:16px"><div style="width:80%"></div><div style="width:60%"></div><div style="width:90%"></div><div style="width:45%"></div><div style="width:70%"></div><div style="width:55%"></div></div></div>
+    </div>
+    <div class="comment"><div class="ch"><div class="av" style="background:#FDE68A">M</div><b>Maya</b><span style="color:#8A8882">2 min ago</span></div><p>The team plan doesn’t stand out enough. Can we lift it slightly and give the feature list the same row count as the others?</p></div>
+    <div class="reply">Reply to Maya…<span class="send">Send</span></div>
+  </div>
+
+  </div>
+</body>
+</html>

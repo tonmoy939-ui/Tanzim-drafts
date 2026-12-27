@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Files · delete</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #F2F2F0; color: #1A1A1A; display: grid; place-items: center; }
+  .app { width: 1200px; height: 760px; background: #fff; border-radius: 20px; border: 1px solid #E3E2DE; box-shadow: 0 30px 70px rgba(0,0,0,.10); overflow: hidden; display: grid; grid-template-columns: 240px 1fr; position: relative; }
+  .side { background: #FAFAF9; border-right: 1px solid #ECEBE8; padding: 22px 14px; }
+  .brand { display: flex; align-items: center; gap: 9px; font-weight: 700; padding: 0 8px 18px; }
+  .brand i { width: 26px; height: 26px; border-radius: 7px; background: #1A1A1A; color: #fff; display: grid; place-items: center; font-style: normal; font-size: 12px; }
+  .grp { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9A988F; padding: 12px 10px 6px; }
+  .it { display: flex; justify-content: space-between; padding: 8px 10px; border-radius: 8px; font-size: 13.5px; color: #4A4945; }
+  .it.on { background: #EFEEEA; color: #1A1A1A; font-weight: 600; }
+  .it span { color: #9A988F; font-size: 12px; }
+  .main { padding: 26px 30px; position: relative; }
+  .mh { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .mh h1 { font-size: 22px; letter-spacing: -0.02em; }
+  .mh .r { display: flex; gap: 8px; }
+  .mh .r span { font-size: 13px; padding: 8px 12px; border-radius: 9px; border: 1px solid #E3E2DE; }
+  .mh .r span.p { background: #1A1A1A; color: #fff; border-color: #1A1A1A; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 12px; color: #8A8882; font-weight: 600; padding: 10px 12px; border-bottom: 1px solid #ECEBE8; }
+  td { padding: 13px 12px; border-bottom: 1px solid #F1F0ED; font-size: 13.5px; color: #3E3D3A; vertical-align: middle; }
+  .fn { display: flex; align-items: center; gap: 12px; color: #1A1A1A; font-weight: 500; }
+  .fi { width: 34px; height: 34px; border-radius: 8px; display: grid; place-items: center; font-size: 10px; font-weight: 700; }
+  .pill { font-size: 11.5px; font-weight: 600; padding: 3px 8px; border-radius: 999px; }
+  .cb { width: 16px; height: 16px; border-radius: 4px; border: 1.5px solid #C9C8C3; display: inline-block; }
+  .cb.on { background: #1A1A1A; border-color: #1A1A1A; }
+  tr.hot td { background: #FCFCFB; }
+
+  .confirm { display: inline-flex; align-items: center; gap: 4px; padding: 4px; border-radius: 12px; background: #1A1A1A; box-shadow: 0 8px 20px rgba(0,0,0,.18); }
+  .confirm .lbl { color: #fff; font-size: 12.5px; font-weight: 500; padding: 0 10px 0 8px; display: flex; align-items: center; gap: 7px; white-space: nowrap; }
+  .confirm .cancel { padding: 7px 11px; border-radius: 9px; background: rgba(255,255,255,.12); color: #fff; font-size: 12.5px; font-weight: 600; }
+  .confirm .del { white-space: nowrap; position: relative; padding: 7px 12px; border-radius: 9px; background: #EF4444; color: #fff; font-size: 12.5px; font-weight: 600; overflow: hidden; }
+  .confirm .del i { position: absolute; left: 0; top: 0; bottom: 0; width: 62%; background: rgba(0,0,0,.22); }
+  .confirm .del span { position: relative; }
+  .hold { position: absolute; right: 30px; bottom: 26px; display: flex; align-items: center; gap: 14px; padding: 12px 16px; border-radius: 14px; background: #fff; border: 1px solid #E3E2DE; box-shadow: 0 12px 30px rgba(0,0,0,.08); }
+  .ring { width: 38px; height: 38px; }
+  .hold b { display: block; font-size: 13px; }
+  .hold span { font-size: 12px; color: #7A7872; }
+  .undo { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); display: flex; align-items: center; gap: 14px; padding: 12px 14px 12px 16px; border-radius: 14px; background: #1A1A1A; color: #fff; font-size: 13px; box-shadow: 0 14px 30px rgba(0,0,0,.2); }
+  .undo b { color: #FCA5A5; font-weight: 600; }
+
+</style>
+</head>
+<body>
+  <div class="app">
+    
+  <aside class="side">
+    <div class="brand"><i>Z</i>Zim Drive</div>
+    <div class="it on">All files <span>128</span></div>
+    <div class="it">Shared with me <span>24</span></div>
+    <div class="it">Starred <span>9</span></div>
+    <div class="it">Trash <span>3</span></div>
+    <div class="grp">Projects</div>
+    <div class="it">Website refresh</div>
+    <div class="it">Mobile app</div>
+    <div class="it">Brand library</div>
+  </aside>
+
+    <div class="main">
+      <div class="mh"><h1>All files</h1><div class="r"><span>Filter</span><span>Sort</span><span class="p">Upload</span></div></div>
+      
+  <table>
+    <tr><th style="width:30px"></th><th>Name</th><th>Owner</th><th>Modified</th><th>Size</th><th style="width:300px"></th></tr>
+    <tr><td><span class="cb"></span></td><td><div class="fn"><div class="fi" style="background:#EEF2FF;color:#4338CA">FIG</div>Homepage hero explorations</div></td><td>Maya</td><td>Today, 09:12</td><td style='white-space:nowrap'>24.8 MB</td><td></td></tr>
+    <tr class="hot"><td><span class="cb on"></span></td><td><div class="fn"><div class="fi" style="background:#FDF2F8;color:#BE185D">FIG</div>Pricing cards v3</div></td><td>Zim</td><td>Today, 08:40</td><td style='white-space:nowrap'>12.1 MB</td><td style="text-align:right"><span class="confirm"><span class="lbl"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FCA5A5" stroke-width="2"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Delete this file?</span><span class="cancel">Cancel</span><span class="del"><i></i><span>Hold to delete</span></span></span></td></tr>
+    <tr><td><span class="cb"></span></td><td><div class="fn"><div class="fi" style="background:#F0FDF4;color:#15803D">PDF</div>Brand guidelines 2026</div></td><td>Ari</td><td>Yesterday</td><td style='white-space:nowrap'>8.4 MB</td><td></td></tr>
+    <tr><td><span class="cb"></span></td><td><div class="fn"><div class="fi" style="background:#FFF7ED;color:#C2410C">DOC</div>Content inventory</div></td><td>Ken</td><td>Yesterday</td><td style='white-space:nowrap'>1.2 MB</td><td></td></tr>
+    <tr><td><span class="cb"></span></td><td><div class="fn"><div class="fi" style="background:#EEF2FF;color:#4338CA">FIG</div>Icon set v2</div></td><td>Zim</td><td>Dec 22</td><td style='white-space:nowrap'>3.6 MB</td><td></td></tr>
+    <tr><td><span class="cb"></span></td><td><div class="fn"><div class="fi" style="background:#ECFEFF;color:#0E7490">CSV</div>Usability test results</div></td><td>Leo</td><td>Dec 21</td><td style='white-space:nowrap'>640 KB</td><td></td></tr>
+    <tr><td><span class="cb"></span></td><td><div class="fn"><div class="fi" style="background:#FDF2F8;color:#BE185D">FIG</div>Onboarding flow</div></td><td>Sam</td><td>Dec 19</td><td style='white-space:nowrap'>18.0 MB</td><td></td></tr>
+  </table>
+
+      <div class="hold">
+        <svg class="ring" viewBox="0 0 38 38"><circle cx="19" cy="19" r="15" fill="none" stroke="#F1F0ED" stroke-width="4"/><circle cx="19" cy="19" r="15" fill="none" stroke="#EF4444" stroke-width="4" stroke-linecap="round" stroke-dasharray="94.2" stroke-dashoffset="36" transform="rotate(-90 19 19)"/></svg>
+        <div><b>Hold for 1 second to confirm</b><span>Release early to cancel · no dialog</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

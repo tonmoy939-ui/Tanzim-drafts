@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Dropdown menus</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #F3F2EF; color: #1A1A1A; padding: 44px 56px; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; height: 812px; }
+  .col { background: #fff; border-radius: 22px; border: 1px solid #E5E4E0; box-shadow: 0 20px 50px rgba(0,0,0,.06); padding: 28px 30px; position: relative; overflow: hidden; }
+  .col.bad { background: #FCFCFB; }
+  .tag { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; }
+  .tag.b { background: #FEE2E2; color: #B91C1C; }
+  .tag.g { background: #DCFCE7; color: #15803D; }
+  h2 { font-size: 24px; letter-spacing: -0.025em; margin-top: 12px; }
+  .desc { font-size: 14px; color: #6E6C67; margin-top: 6px; }
+  .form { margin-top: 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .lbl { font-size: 12.5px; font-weight: 600; color: #3E3D3A; margin-bottom: 7px; }
+  .sel { height: 44px; border-radius: 10px; border: 1px solid #DAD9D4; display: flex; align-items: center; padding: 0 12px; font-size: 14px; background: #fff; }
+  .sel .car { margin-left: auto; color: #6E6C67; }
+  .sel.open { border-color: #1A1A1A; }
+  .native { position: relative; }
+  .nativeList { margin-top: 2px; border: 1px solid #9A9A9A; background: #fff; font-family: Arial, sans-serif; font-size: 13.5px; box-shadow: 2px 2px 6px rgba(0,0,0,.15); }
+  .nativeList div { padding: 4px 8px; }
+  .nativeList div.hl { background: #1E6FE0; color: #fff; }
+  .issues { position: absolute; left: 30px; right: 30px; bottom: 26px; display: flex; flex-direction: column; gap: 9px; }
+  .issue { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; color: #3E3D3A; line-height: 1.4; }
+  .issue i { flex: none; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-style: normal; font-size: 11px; font-weight: 800; margin-top: 1px; }
+  .issue.b i { background: #FEE2E2; color: #B91C1C; }
+  .issue.g i { background: #DCFCE7; color: #15803D; }
+  .menu { margin-top: 6px; border-radius: 14px; border: 1px solid #E3E2DE; background: #fff; box-shadow: 0 18px 40px rgba(0,0,0,.12); padding: 6px; }
+  .msearch { display: flex; align-items: center; gap: 8px; height: 38px; padding: 0 10px; border-radius: 9px; background: #F6F5F3; color: #1A1A1A; font-size: 13.5px; margin-bottom: 6px; }
+  .msearch .caret { width: 1.5px; height: 17px; background: #1A1A1A; }
+  .msearch .cnt { margin-left: auto; font-size: 11.5px; color: #8A8882; }
+  .grp { font-size: 11px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #9A988F; padding: 8px 10px 4px; }
+  .opt { display: flex; align-items: center; gap: 10px; height: 38px; padding: 0 10px; border-radius: 9px; font-size: 14px; }
+  .opt.hl { background: #F1F1FD; }
+  .opt .flag { width: 22px; height: 16px; border-radius: 3px; overflow: hidden; display: grid; flex: none; }
+  .opt .code { margin-left: auto; font-size: 12px; color: #8A8882; }
+  .opt .chk { margin-left: auto; color: #5B5BD6; font-weight: 700; }
+  .opt mark { background: #FDE68A; color: inherit; border-radius: 2px; padding: 0 1px; }
+  .foot { display: flex; justify-content: space-between; padding: 8px 10px 4px; border-top: 1px solid #F1F0ED; margin-top: 6px; font-size: 11.5px; color: #8A8882; }
+  .foot kbd { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; padding: 1px 5px; border-radius: 4px; border: 1px solid #E3E2DE; background: #FAFAF9; color: #5C5B57; }
+
+  .tz { margin-left: auto; font-size: 12px; color: #8A8882; }
+  .clock { width: 22px; height: 22px; border-radius: 6px; background: #F1F0ED; display: grid; place-items: center; flex: none; color: #5C5B57; font-size: 13px; }
+  .opt .chk { margin-left: 10px; }
+
+</style>
+</head>
+<body>
+  <div class="cols">
+    <div class="col bad">
+      <span class="tag b">✕ Common</span>
+      <h2>Dropdown that fights back</h2>
+      <div class="desc">A native select with 400+ time zones and no way to narrow them.</div>
+      <div class="form">
+        <div><div class="lbl">Display name</div><div class="sel">Zim</div></div>
+        <div class="native"><div class="lbl">Time zone</div><div class="sel open">Select… <span class="car">▾</span></div>
+          <div class="nativeList">
+            <div>Select…</div><div>(GMT-11:00) Midway Island</div><div>(GMT-10:00) Hawaii</div><div class="hl">(GMT-09:00) Alaska</div><div>(GMT-08:00) Pacific Time</div><div>(GMT-07:00) Mountain Time</div><div>(GMT-06:00) Central Time</div><div>(GMT-05:00) Eastern Time</div><div>(GMT-04:00) Atlantic Time</div><div>(GMT-03:30) Newfoundland</div><div>(GMT-03:00) Buenos Aires</div><div>(GMT-01:00) Azores</div>
+          </div>
+        </div>
+      </div>
+      <div class="issues">
+        <div class="issue b"><i>1</i><span>Sorted by offset only. Finding your city means scrolling through hundreds of rows.</span></div>
+        <div class="issue b"><i>2</i><span>No type-ahead feedback, so users can’t tell what they typed.</span></div>
+        <div class="issue b"><i>3</i><span>Current selection isn’t marked once the list opens.</span></div>
+        <div class="issue b"><i>4</i><span>Keyboard users get no hint for moving, selecting, or closing.</span></div>
+      </div>
+    </div>
+    <div class="col">
+      <span class="tag g">✓ Fixed</span>
+      <h2>Searchable, grouped, keyboard-first</h2>
+      <div class="desc">Type a city or offset, see matches highlighted, and keep recent choices on top.</div>
+      <div class="form" style="grid-template-columns: 1fr;">
+        <div><div class="lbl">Time zone</div>
+          <div class="sel open"><span>Lisbon · GMT+00:00</span><span class="car">▴</span></div>
+          <div class="menu">
+            <div class="msearch"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8A8882" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>lis</span><span class="caret"></span><span class="cnt">3 matches</span></div>
+            <div class="grp">Recent</div>
+            <div class="opt hl"><span class="clock">◷</span><span><mark>Lis</mark>bon</span><span class="tz mono">GMT+00:00 · 14:32</span><span class="chk">✓</span></div>
+            <div class="grp">All time zones</div>
+            <div class="opt"><span class="clock">◷</span><span><mark>Lis</mark>bon · Western European Time</span><span class="tz mono">GMT+00:00 · 14:32</span></div>
+            <div class="opt"><span class="clock">◷</span><span>Atlantic time · <mark>Lis</mark>bon daylight</span><span class="tz mono">GMT+01:00 · 15:32</span></div>
+            <div class="foot"><span><kbd>↑</kbd> <kbd>↓</kbd> move &nbsp; <kbd>Enter</kbd> select</span><span><kbd>Esc</kbd> close</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="issues">
+        <div class="issue g"><i>✓</i><span>Search is built in and matches city names or offsets as you type.</span></div>
+        <div class="issue g"><i>✓</i><span>Recent choices sit on top, the current value stays checked, and local time is shown.</span></div>
+        <div class="issue g"><i>✓</i><span>Keyboard hints are always visible in the footer.</span></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

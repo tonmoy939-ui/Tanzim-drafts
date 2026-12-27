@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Classic 1995 · Bitmap Paint Studio</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+  body { background: #008080; font-family: 'Liberation Sans', Arial, sans-serif; font-size: 13px; color: #000; position: relative; -webkit-font-smoothing: none; }
+  .raised { background: #C0C0C0; border-top: 2px solid #fff; border-left: 2px solid #fff; border-right: 2px solid #000; border-bottom: 2px solid #000; box-shadow: inset -1px -1px 0 #808080, inset 1px 1px 0 #DFDFDF; }
+  .sunken { border-top: 2px solid #808080; border-left: 2px solid #808080; border-right: 2px solid #fff; border-bottom: 2px solid #fff; box-shadow: inset 1px 1px 0 #000, inset -1px -1px 0 #DFDFDF; }
+  .desk-icons { position: absolute; left: 18px; top: 16px; display: flex; flex-direction: column; gap: 22px; }
+  .di { width: 76px; text-align: center; color: #fff; font-size: 12px; text-shadow: 1px 1px 0 #000; }
+  .di .g { width: 36px; height: 36px; margin: 0 auto 5px; }
+  .win { position: absolute; left: 118px; top: 34px; width: 1204px; height: 792px; padding: 3px; display: flex; flex-direction: column; }
+  .title { height: 24px; background: linear-gradient(90deg, #000080, #1084D0); display: flex; align-items: center; padding: 0 3px 0 5px; color: #fff; font-weight: 700; gap: 6px; }
+  .title .ti { width: 16px; height: 16px; background: #fff; border: 1px solid #000; display: grid; grid-template-columns: repeat(4,1fr); grid-template-rows: repeat(4,1fr); }
+  .title .t { flex: 1; font-size: 13px; }
+  .tb { width: 20px; height: 18px; display: grid; place-items: center; font-size: 11px; font-weight: 700; color: #000; background: #C0C0C0; border-top: 1px solid #fff; border-left: 1px solid #fff; border-right: 1px solid #000; border-bottom: 1px solid #000; box-shadow: inset -1px -1px 0 #808080; }
+  .menu { display: flex; gap: 2px; padding: 3px 4px 4px; }
+  .menu span { padding: 2px 8px; }
+  .menu u { text-decoration: underline; }
+  .work { flex: 1; display: grid; grid-template-columns: 64px 1fr 214px; gap: 6px; padding: 2px 6px 4px; min-height: 0; }
+  .tools { display: grid; grid-template-columns: 1fr 1fr; gap: 0; align-content: start; padding: 2px; background: #C0C0C0; }
+  .tool { height: 30px; display: grid; place-items: center; background: #C0C0C0; border-top: 1px solid #fff; border-left: 1px solid #fff; border-right: 1px solid #000; border-bottom: 1px solid #000; box-shadow: inset -1px -1px 0 #808080; }
+  .tool.on { border-top: 1px solid #000; border-left: 1px solid #000; border-right: 1px solid #fff; border-bottom: 1px solid #fff; box-shadow: inset 1px 1px 0 #808080; background: repeating-conic-gradient(#C0C0C0 0 25%, #fff 0 50%) 0 0/4px 4px; }
+  .tool svg { width: 18px; height: 18px; }
+  .toolopts { grid-column: 1 / 3; margin-top: 8px; padding: 4px; height: 120px; display: flex; flex-direction: column; gap: 6px; justify-content: center; }
+  .lw { display: flex; align-items: center; gap: 5px; padding-left: 6px; }
+  .lw i { display: block; background: #000; width: 26px; }
+  .canvas-area { background: #808080; padding: 0; position: relative; overflow: hidden; }
+  .doc { position: absolute; left: 26px; top: 22px; width: 640px; height: 640px; background: #fff; border: 1px solid #000; box-shadow: 1px 1px 0 #000; }
+  .px { display: grid; grid-template-columns: repeat(32, 1fr); grid-template-rows: repeat(32, 1fr); width: 100%; height: 100%; }
+  .px i { display: block; }
+  .gridov { position: absolute; inset: 0; background-image: linear-gradient(to right, rgba(0,0,0,.13) 1px, transparent 1px), linear-gradient(to bottom, rgba(0,0,0,.13) 1px, transparent 1px); background-size: 20px 20px; pointer-events: none; }
+  .sel { position: absolute; border: 1px dashed #000; }
+  .side { display: flex; flex-direction: column; gap: 8px; }
+  .grp { padding: 14px 10px 10px; position: relative; border: 1px solid #808080; box-shadow: 1px 1px 0 #fff, inset 1px 1px 0 #fff; }
+  .grp .lg { position: absolute; top: -8px; left: 8px; background: #C0C0C0; padding: 0 4px; }
+  .zoom { background: #fff; height: 190px; display: grid; place-items: center; }
+  .zpx { display: grid; grid-template-columns: repeat(10, 17px); grid-template-rows: repeat(10, 17px); }
+  .zpx i { border-right: 1px solid #E0E0E0; border-bottom: 1px solid #E0E0E0; }
+  .zlab { display: flex; justify-content: space-between; margin-top: 6px; font-size: 12px; }
+  .btn { padding: 5px 12px; text-align: center; background: #C0C0C0; border-top: 1px solid #fff; border-left: 1px solid #fff; border-right: 1px solid #000; border-bottom: 1px solid #000; box-shadow: inset -1px -1px 0 #808080; }
+  .btn.def { outline: 1px solid #000; }
+  .pal { display: grid; grid-template-columns: repeat(8, 1fr); gap: 2px; }
+  .pal i { height: 20px; border-top: 1px solid #808080; border-left: 1px solid #808080; border-right: 1px solid #fff; border-bottom: 1px solid #fff; }
+  .pal i.on { outline: 2px solid #000; outline-offset: 1px; }
+  .fgbg { display: flex; gap: 10px; align-items: center; margin-bottom: 8px; }
+  .sw { position: relative; width: 44px; height: 40px; }
+  .sw .f { position: absolute; left: 0; top: 0; width: 26px; height: 26px; border: 1px solid #000; z-index: 2; }
+  .sw .b { position: absolute; left: 14px; top: 12px; width: 26px; height: 26px; border: 1px solid #000; }
+  .rgb { display: grid; grid-template-columns: 16px 1fr 38px; gap: 6px 6px; align-items: center; font-size: 12px; }
+  .track { height: 6px; background: #C0C0C0; border-top: 1px solid #808080; border-left: 1px solid #808080; border-right: 1px solid #fff; border-bottom: 1px solid #fff; position: relative; }
+  .knob { position: absolute; top: -6px; width: 11px; height: 18px; background: #C0C0C0; border-top: 1px solid #fff; border-left: 1px solid #fff; border-right: 1px solid #000; border-bottom: 1px solid #000; }
+  .num { background: #fff; padding: 1px 4px; text-align: right; font-size: 12px; }
+  .status { height: 24px; display: flex; gap: 3px; padding: 2px 4px 3px; }
+  .status div { padding: 2px 6px; font-size: 12px; display: flex; align-items: center; }
+  .taskbar { position: absolute; left: 0; right: 0; bottom: 0; height: 36px; background: #C0C0C0; border-top: 2px solid #fff; display: flex; align-items: center; padding: 3px 4px; gap: 4px; }
+  .start { display: flex; align-items: center; gap: 6px; padding: 3px 8px; font-weight: 700; height: 28px; background: #C0C0C0; border-top: 2px solid #fff; border-left: 2px solid #fff; border-right: 2px solid #000; border-bottom: 2px solid #000; box-shadow: inset -1px -1px 0 #808080, inset 1px 1px 0 #DFDFDF; }
+  .flag { width: 18px; height: 16px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 1px; transform: skewY(-6deg); }
+  .tbtn { height: 28px; width: 220px; display: flex; align-items: center; gap: 6px; padding: 0 8px; font-weight: 700; border-top: 2px solid #000; border-left: 2px solid #000; border-right: 2px solid #fff; border-bottom: 2px solid #fff; box-shadow: inset 1px 1px 0 #808080; background: repeating-conic-gradient(#C0C0C0 0 25%, #fff 0 50%) 0 0/2px 2px; }
+  .tray { margin-left: auto; height: 28px; padding: 0 10px; display: flex; align-items: center; gap: 8px; border-top: 1px solid #808080; border-left: 1px solid #808080; border-right: 1px solid #fff; border-bottom: 1px solid #fff; font-size: 12px; }
+  .dlg { position: absolute; left: 330px; top: 600px; width: 400px; padding: 3px; z-index: 5; }
+  .dlg .title { height: 22px; }
+  .dlgbody { padding: 14px 14px 12px; display: grid; grid-template-columns: 40px 1fr; gap: 12px; }
+  .q { width: 36px; height: 36px; border-radius: 50%; background: #fff; border: 2px solid #000080; color: #000080; font-weight: 700; font-size: 22px; display: grid; place-items: center; font-family: 'Times New Roman', serif; }
+  .dlgbtns { display: flex; justify-content: center; gap: 8px; padding: 0 12px 12px; }
+  .dlgbtns .btn { min-width: 84px; }
+
+</style>
+</head>
+<body>
+  <div class="desk-icons">
+    <div class="di"><div class="g"><svg viewBox="0 0 36 36"><rect x="3" y="6" width="30" height="22" fill="#C0C0C0" stroke="#000"/><rect x="6" y="9" width="24" height="16" fill="#008080" stroke="#000"/><rect x="12" y="28" width="12" height="3" fill="#C0C0C0" stroke="#000"/><rect x="8" y="31" width="20" height="2" fill="#C0C0C0" stroke="#000"/></svg></div>My Computer</div>
+    <div class="di"><div class="g"><svg viewBox="0 0 36 36"><path d="M3 10h11l3 3h16v18H3z" fill="#E8C860" stroke="#000"/><path d="M3 15h30v16H3z" fill="#F4DC80" stroke="#000"/></svg></div>Studio Assets</div>
+    <div class="di"><div class="g"><svg viewBox="0 0 36 36"><path d="M4 30 26 6l5 5L10 34H4z" fill="#F4DC80" stroke="#000"/><path d="M26 6l4-3 4 4-3 4z" fill="#E08080" stroke="#000"/><path d="M4 30l6 4-2-6z" fill="#000"/></svg></div>Paint Studio</div>
+    <div class="di"><div class="g"><svg viewBox="0 0 36 36"><rect x="5" y="4" width="26" height="28" fill="#fff" stroke="#000"/><path d="M9 11h18M9 16h18M9 21h12" stroke="#000080" stroke-width="2"/></svg></div>Readme.txt</div>
+    <div class="di"><div class="g"><svg viewBox="0 0 36 36"><rect x="6" y="8" width="24" height="22" fill="#C0C0C0" stroke="#000"/><path d="M4 8h28l-3-4H7z" fill="#DFDFDF" stroke="#000"/><path d="M13 15h10v12H13z" fill="#fff" stroke="#000"/></svg></div>Recycle Bin</div>
+  </div>
+
+  <div class="win raised">
+    <div class="title">
+      <div class="ti"><i style="background:#F00"></i><i style="background:#FF0"></i><i style="background:#0F0"></i><i style="background:#0FF"></i><i style="background:#fff"></i><i style="background:#00F"></i><i style="background:#F0F"></i><i style="background:#000"></i><i style="background:#808080"></i><i style="background:#800000"></i><i style="background:#008000"></i><i style="background:#000080"></i><i style="background:#fff"></i><i style="background:#C0C0C0"></i><i style="background:#FF8000"></i><i style="background:#008080"></i></div>
+      <div class="t">Zim Paint Studio - folder_icon.bmp</div>
+      <div class="tb">_</div><div class="tb">□</div><div class="tb">✕</div>
+    </div>
+    <div class="menu"><span><u>F</u>ile</span><span><u>E</u>dit</span><span><u>V</u>iew</span><span><u>I</u>mage</span><span><u>C</u>olors</span><span><u>H</u>elp</span></div>
+    <div class="work">
+      <div>
+        <div class="tools sunken" style="padding:3px;">
+          <div class="tool"><svg viewBox="0 0 18 18"><path d="M3 2v12l3-3 2 5 2-1-2-5h4z" fill="#fff" stroke="#000"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><rect x="3" y="3" width="12" height="12" fill="none" stroke="#000" stroke-dasharray="2 2"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><path d="M12 2l4 4-9 9H3v-4z" fill="#F4DC80" stroke="#000"/></svg></div>
+          <div class="tool on"><svg viewBox="0 0 18 18"><path d="M4 14l2-6 6-6 4 4-6 6z" fill="#000"/><path d="M3 15h5" stroke="#000" stroke-width="2"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><path d="M3 13c3-8 9-8 12 0" stroke="#000" fill="none" stroke-width="2"/><rect x="2" y="12" width="3" height="3" fill="#000"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><path d="M3 15 14 4l1 1L4 16z" fill="#000"/><rect x="12" y="2" width="4" height="4" fill="#E08080" stroke="#000"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><path d="M4 9c0-4 10-4 10 0v5H4z" fill="#C0C0C0" stroke="#000"/><rect x="7" y="3" width="4" height="4" fill="#808080" stroke="#000"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><path d="M9 2c3 4 5 6 5 9a5 5 0 0 1-10 0c0-3 2-5 5-9z" fill="#0000C0" stroke="#000"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><path d="M3 15h12" stroke="#000" stroke-width="2"/><path d="M4 12 13 3" stroke="#000" stroke-width="1.5"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><circle cx="8" cy="8" r="5" fill="#fff" stroke="#000"/><path d="m12 12 4 4" stroke="#000" stroke-width="2"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><rect x="3" y="3" width="12" height="12" fill="none" stroke="#000"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><ellipse cx="9" cy="9" rx="6" ry="5" fill="none" stroke="#000"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><path d="M9 2v14M2 9h14" stroke="#000" stroke-width="1.5"/></svg></div>
+          <div class="tool"><svg viewBox="0 0 18 18"><path d="M3 4h12M3 8h9M3 12h11" stroke="#000" stroke-width="1.6"/><path d="M14 6v8" stroke="#000080"/></svg></div>
+          <div class="toolopts sunken">
+            <div class="lw"><i style="height:1px"></i></div>
+            <div class="lw" style="background:#000080; padding: 2px 0 2px 6px; margin: 0 3px;"><i style="height:2px;background:#fff"></i></div>
+            <div class="lw"><i style="height:3px"></i></div>
+            <div class="lw"><i style="height:5px"></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="canvas-area sunken" id="canvasArea">
+        <div class="doc"><div class="px" id="px"></div><div class="gridov"></div><div class="sel" style="left: 118px; top: 98px; width: 402px; height: 442px;"></div></div>
+      </div>
+      <div class="side">
+        <div class="grp"><span class="lg">Magnified View</span>
+          <div class="zoom sunken"><div class="zpx" id="zpx"></div></div>
+          <div class="zlab"><span>Zoom: 800%</span><span>Grid: On</span></div>
+        </div>
+        <div class="grp"><span class="lg">Color Palette</span>
+          <div class="fgbg"><div class="sw"><div class="f" style="background:#000080"></div><div class="b" style="background:#FFFFFF"></div></div><div style="font-size:12px; line-height:1.4;">Foreground<br/>Background</div></div>
+          <div class="pal">
+            <i style="background:#000000"></i><i style="background:#808080"></i><i style="background:#800000"></i><i style="background:#808000"></i><i style="background:#008000"></i><i style="background:#008080"></i><i style="background:#000080" class="on"></i><i style="background:#800080"></i>
+            <i style="background:#FFFFFF"></i><i style="background:#C0C0C0"></i><i style="background:#FF0000"></i><i style="background:#FFFF00"></i><i style="background:#00FF00"></i><i style="background:#00FFFF"></i><i style="background:#0000FF"></i><i style="background:#FF00FF"></i>
+            <i style="background:#E8C860"></i><i style="background:#F4DC80"></i><i style="background:#FFF4C0"></i><i style="background:#A07820"></i><i style="background:#1084D0"></i><i style="background:#5AA8E8"></i><i style="background:#404040"></i><i style="background:#DFDFDF"></i>
+          </div>
+        </div>
+        <div class="grp"><span class="lg">Edit Colors</span>
+          <div class="rgb">
+            <span>R:</span><div class="track"><div class="knob" style="left:62%"></div></div><div class="num sunken">232</div>
+            <span>G:</span><div class="track"><div class="knob" style="left:52%"></div></div><div class="num sunken">200</div>
+            <span>B:</span><div class="track"><div class="knob" style="left:24%"></div></div><div class="num sunken">96</div>
+          </div>
+          <div style="display:flex; gap:8px; margin-top:10px;"><div class="btn" style="flex:1">Add to Palette</div><div class="btn" style="flex:1">Define Custom…</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="status">
+      <div class="sunken" style="flex:1">For Help, click Help Topics on the Help Menu.</div>
+      <div class="sunken" style="width:150px">X: 14&nbsp;&nbsp;Y: 9</div>
+      <div class="sunken" style="width:170px">32 × 32 pixels</div>
+      <div class="sunken" style="width:120px">16 colors</div>
+    </div>
+  </div>
+
+  <div class="dlg raised">
+    <div class="title"><div class="t">Zim Paint Studio</div><div class="tb">?</div><div class="tb">✕</div></div>
+    <div class="dlgbody"><div class="q">?</div><div style="line-height:1.45; padding-top:4px;">Save changes to folder_icon.bmp?<br/><br/>The icon will be saved as a 16-color bitmap.</div></div>
+    <div class="dlgbtns"><div class="btn def">Yes</div><div class="btn">No</div><div class="btn">Cancel</div></div>
+  </div>
+
+  <div class="taskbar">
+    <div class="start"><div class="flag"><i style="background:#F25022"></i><i style="background:#7FBA00"></i><i style="background:#00A4EF"></i><i style="background:#FFB900"></i></div>Start</div>
+    <div style="width:2px; height:26px; border-left:1px solid #808080; border-right:1px solid #fff; margin: 0 2px;"></div>
+    <div class="tbtn"><span style="width:16px;height:16px;background:#fff;border:1px solid #000;display:inline-block"></span>Zim Paint Studio - folder_…</div>
+    <div class="tray sunken" style="border:0; border-top:1px solid #808080; border-left:1px solid #808080; border-right:1px solid #fff; border-bottom:1px solid #fff;"><span style="display:inline-block;width:12px;height:10px;background:#404040;clip-path:polygon(0 30%,35% 30%,70% 0,70% 100%,35% 70%,0 70%)"></span><span>10:42 AM</span></div>
+  </div>
+
+  <script>
+    // 32x32 pixel folder icon
+    const W = 32, H = 32;
+    const g = Array.from({length: H}, () => Array(W).fill('#FFFFFF'));
+    const K = '#000000', Y = '#E8C860', L = '#F4DC80', HL = '#FFF4C0', D = '#A07820', N = '#000080', B = '#1084D0';
+    function rect(x0,y0,x1,y1,c){ for(let y=y0;y<=y1;y++) for(let x=x0;x<=x1;x++) g[y][x]=c; }
+    // folder tab + back panel
+    rect(3,6,12,6,K); rect(2,7,2,8,K); rect(13,7,13,8,K);
+    rect(3,7,12,8,Y);
+    rect(2,9,28,9,K); rect(29,10,29,25,K); rect(2,10,2,25,K);
+    rect(3,10,28,25,Y); rect(3,10,28,10,HL);
+    // front panel with outline
+    rect(3,13,29,13,K); rect(2,14,2,27,K); rect(30,14,30,27,K); rect(3,28,29,28,K);
+    rect(3,14,29,27,L); rect(3,14,29,14,HL); rect(3,15,3,27,HL);
+    rect(4,27,29,27,D);
+    // label
+    rect(9,18,21,23,D);
+    rect(10,19,20,22,'#FFFFFF');
+    rect(11,20,18,20,N); rect(11,21,15,21,B);
+    const px = document.getElementById('px');
+    for (let y=0;y<H;y++) for (let x=0;x<W;x++){ const i=document.createElement('i'); i.style.background=g[y][x]; px.appendChild(i); }
+    const z = document.getElementById('zpx');
+    for (let y=6;y<16;y++) for (let x=2;x<12;x++){ const i=document.createElement('i'); i.style.background=g[y][x]; z.appendChild(i); }
+  </script>
+</body>
+</html>
