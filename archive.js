@@ -120,6 +120,17 @@
   }
 
   // Dates that have content for a tab, newest first. The live board date always counts for posts.
+  function liveDateFor(tab) {
+    if (tab === "previews" && Array.isArray(state.live.ui) && state.live.ui.length) {
+      var best = "";
+      state.live.ui.forEach(function (it) {
+        var d = String(it && it.date || "");
+        if (DAY_RE.test(d) && d > best) best = d;
+      });
+      if (best) return best;
+    }
+    return state.boardDate;
+  }
   function datesForTab(tab) {
     var set = {};
     Object.keys(state.days).forEach(function (d) { var f = state.days[d] || {}; var k = tab === "previews" ? "ui" : tab;
@@ -127,7 +138,7 @@
         if (known ? f[k] === true : true) set[d] = 1; });
     if (tab === "previews") (state.live.ui || []).forEach(function (it) { var d = String(it && it.date || state.boardDate); if (DAY_RE.test(d)) set[d] = 1; });
     if (tab === "replies") (state.live.replies || []).forEach(function (c) { if (c) set[replyDay(c)] = 1; });
-    set[state.boardDate] = 1;
+    set[liveDateFor(tab)] = 1;
     return Object.keys(set).sort().reverse();
   }
   function currentDate() { var t = dhakaToday(); return t > state.boardDate ? t : state.boardDate; }
@@ -153,12 +164,13 @@
   function fillSelector(tab, bar) {
     var sel = bar.querySelector("select");
     var dates = datesForTab(tab);
+    var live = liveDateFor(tab);
     var cur = currentDate();
     var opts = ['<option value="today">Today</option>'];
     dates.forEach(function (d) {
-      if (d >= cur && d === state.boardDate) return; // live day is "Today"
+      if (d >= cur && d === live) return; // live day is "Today"
       if (d > cur) return;
-      if (d === cur && d !== state.boardDate) { opts.push('<option value="' + d + '">' + esc(shortDate(d)) + "</option>"); return; }
+      if (d === cur && d !== live) { opts.push('<option value="' + d + '">' + esc(shortDate(d)) + "</option>"); return; }
       opts.push('<option value="' + d + '">' + esc(shortDate(d) + ", " + parts(d).y) + "</option>");
     });
     opts.push('<option value="all">All</option>');
@@ -323,10 +335,12 @@
     var old = panel.querySelector(".td-arch-day-today");
     panel.querySelectorAll(".td-arch-day-today").forEach(function (n, i) { if (i > 0) n.remove(); });
     if (!show) { if (old) old.remove(); return; }
-    var h = old || dayHeader(state.boardDate, tab);
+    var live = liveDateFor(tab);
+    var h = old || dayHeader(live, tab);
+    h.setAttribute("data-td-arch-date", live);
     h.classList.add("td-arch-day-today");
     var title = h.querySelector(".td-arch-day-title");
-    if (title.textContent !== dayHeaderText(state.boardDate)) title.textContent = dayHeaderText(state.boardDate);
+    if (title.textContent !== dayHeaderText(live)) title.textContent = dayHeaderText(live);
     var target = null;
     if (tab === "posts") target = panel.querySelector(":scope > .hg-slot");
     else if (tab === "previews") { var ip = panel.querySelector(".hg-ip"); target = ip; }
@@ -339,12 +353,13 @@
   function filterLiveUI(onlyLiveDay) {
     var items = document.querySelectorAll("#hg-view-previews .hg-ip-grid:not(.td-arch-ui) > .hg-ip-item");
     if (!items.length || !state.live.ui) return;
+    var live = liveDateFor("previews");
     var byTitle = {};
     state.live.ui.forEach(function (it) { if (it && it.title) byTitle[String(it.title).trim()] = String(it.date || state.boardDate); });
     items.forEach(function (a) {
       var t = a.querySelector(".hg-ip-title");
       var d = t ? byTitle[t.textContent.trim()] : null;
-      var hide = onlyLiveDay && d && d !== state.boardDate;
+      var hide = onlyLiveDay && d && d !== live;
       a.classList.toggle("td-arch-otherday", !!hide);
     });
   }
@@ -355,16 +370,18 @@
     var host = ensureHost(tab, bar);
     var sel = state.sel[tab];
     var dates = datesForTab(tab);
-    var sig = sel + "|" + dates.join(",") + "|" + state.boardDate;
+    var live = liveDateFor(tab);
+    var sig = sel + "|" + dates.join(",") + "|" + live;
     if (!force && host.getAttribute("data-sig") === sig && host.isConnected) {
       if (sel === "all") placeTodayHeader(tab, true);
-      if (tab === "previews") filterLiveUI(sel === "today" || sel === "all");
+      if (tab === "previews") filterLiveUI(sel === "today" || sel === "all" || sel === live);
       return;
     }
     host.setAttribute("data-sig", sig);
     var token = (host._tok = (host._tok || 0) + 1);
 
     if (sel === "today") {
+      var nw0 = panelOf(tab).querySelector(":scope > .td-arch-newer"); if (nw0) nw0.remove();
       setLiveHidden(tab, false);
       placeTodayHeader(tab, false);
       host.innerHTML = "";
@@ -374,18 +391,19 @@
     }
     host.hidden = false;
     if (sel === "all") {
+      var nw1 = panelOf(tab).querySelector(":scope > .td-arch-newer"); if (nw1) nw1.remove();
       setLiveHidden(tab, false);
       placeTodayHeader(tab, true);
       if (tab === "previews") filterLiveUI(true);
-      var older = dates.filter(function (d) { return d !== state.boardDate; });
+      var older = dates.filter(function (d) { return d !== live; });
       host.innerHTML = "";
       if (!older.length) { host.appendChild(el("div", "td-arch-note", "No earlier days yet. New days are added here automatically and stay until you remove them.")); return; }
       Promise.all(older.map(function (d) { return contentFor(tab, d).then(function (node) { return { d: d, node: node }; }); })).then(function (res) {
         if (host._tok !== token) return;
         host.innerHTML = "";
         // newest first overall: days newer than the live board day go above it
-        var newer = res.filter(function (r) { return r.d > state.boardDate; });
-        var past = res.filter(function (r) { return r.d < state.boardDate; });
+        var newer = res.filter(function (r) { return r.d > live; });
+        var past = res.filter(function (r) { return r.d < live; });
         function add(r) { var g = el("section", "td-arch-group"); g.setAttribute("data-td-arch-date", r.d); g.appendChild(dayHeader(r.d, tab)); g.appendChild(r.node); return g; }
         past.forEach(function (r) { host.appendChild(add(r)); });
         if (newer.length) {
@@ -401,8 +419,8 @@
     }
     // specific date
     var nw = panelOf(tab).querySelector(":scope > .td-arch-newer"); if (nw) nw.remove();
-    if (sel === state.boardDate) { // live day chosen explicitly
-      setLiveHidden(tab, false); placeTodayHeader(tab, false); host.innerHTML = ""; host.hidden = true; return;
+    if (sel === live) { // live day chosen explicitly
+      setLiveHidden(tab, false); placeTodayHeader(tab, false); host.innerHTML = ""; host.hidden = true; if (tab === "previews") filterLiveUI(true); return;
     }
     setLiveHidden(tab, true);
     placeTodayHeader(tab, false);
