@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "Tanzim Drafts · UI tab library (permanent append-only archive). Includes 2026-12-24 and 2026-12-25 daily 10-slot runs.",
   "items": [
     {
@@ -3560,6 +3560,542 @@
         "instances": 93,
         "unique": 42
       }
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-01.png",
+      "date": "2026-12-28",
+      "kind": "ui",
+      "slot": "UI Slot 1",
+      "slotKey": "UI Slot 1",
+      "title": "UI Slot 1 · Stripe-inspired · Payments Home dashboard (modern famous product UI)",
+      "src": "showcase-img/2026-12-28/ui-slot-01.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-01.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-01.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-01.html",
+      "figmaUrl": "",
+      "todaySlot": "1",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Designed a payments Home dashboard inspired by Stripe.\n\nSoft gray sidebar, indigo primary actions, KPI cards for gross and net volume, a volume chart against the previous period, a balance panel with the next payout, and a filterable payments table with status pills.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Great dashboards make money easy to scan.\n\nBig tabular numbers, quiet gray surfaces, one indigo accent, and status pills in green, gray, violet and red.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Stripe-style study: overview cards, gross volume trend, balance + next payout, and recent payments with card brand icons. Which dashboard do you check every morning?",
+          "score": 8
+        }
+      ],
+      "context": "Famous modern product UI · UI Slot 1 (2026-12-28).\nInspiration: Stripe Dashboard Home (https://dashboard.stripe.com, https://stripe.com): light gray sidebar with account switcher, top search bar, overview KPI cards, gross-volume chart with previous-period comparison, balance / payouts panel, and payments table with dashed filter chips and colored status badges.\nContent: Zim Studio payments overview, recent payments table, balance and next payout. 1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free.",
+      "shortCaptions": [
+        "A payments Home dashboard inspired by Stripe.",
+        "Great dashboards make money easy to scan.",
+        "Overview cards, volume trend, balance, and a payments table with status pills."
+      ],
+      "commentPrompt": "Design a 1440×900 payments dashboard Home screen inspired by the Stripe Dashboard. Style: white canvas, light gray sidebar, Inter, deep navy headings, indigo (#635BFF) accent, subtle card borders. Layout: sidebar with Zim Studio account switcher and Home, Balances, Transactions, Customers, Product catalog, Shortcuts and Developers; top search bar; four KPI cards (gross volume, net volume, successful payments, new customers); gross volume line chart comparing this period with the previous; balance panel with available, pending, in transit and next payout; recent payments table with amount, status pill, description, customer, card brand and date."
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-02.png",
+      "date": "2026-12-28",
+      "kind": "ui",
+      "slot": "UI Slot 2",
+      "slotKey": "UI Slot 2",
+      "title": "UI Slot 2 · Classic Mac OS System 7 · Pixel Paint & Finder desktop (classic famous UI)",
+      "src": "showcase-img/2026-12-28/ui-slot-02.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-02.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-02.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-02.html",
+      "figmaUrl": "",
+      "todaySlot": "2",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Rebuilt a classic Mac OS System 7 desktop.\n\nBlack-and-white menu bar with the Apple menu, 50% gray desktop pattern, striped active title bar with close and zoom boxes, Finder icon view of Zim HD, a Pixel Paint window with tool palette and color swatches, and the classic “Save changes?” dialog.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "System 7 made every window feel like an object on a desk.\n\n1px black outlines, pinstripe title bars, dithered scrollbars, and dialogs framed with a double border.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Classic UI study: Finder icon view, bitmap paint tools, patterns palette, and a Save / Cancel / Don’t Save alert. Do you miss black-and-white desktop interfaces?",
+          "score": 8
+        }
+      ],
+      "context": "Famous classic UI · UI Slot 2 (2026-12-28).\nInspiration: Apple Mac OS System 7 (1991) desktop: menu bar with Apple menu and application menus, gray desktop pattern, platinum windows with pinstriped title bars, close/zoom boxes, Finder icon-view windows, and System 7 alert dialogs with a default-button ring. Reference: https://en.wikipedia.org/wiki/System_7\nContent: Zim HD Finder window, Pixel Paint document “desktop-scene.paint”, save-changes alert. 1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free.",
+      "shortCaptions": [
+        "A classic Mac OS System 7 desktop with Pixel Paint.",
+        "System 7 made every window feel like an object on a desk.",
+        "Finder icon view, paint tools, and the classic save-changes alert."
+      ],
+      "commentPrompt": "Design a 1440×900 classic Mac OS System 7 desktop. Style: black-and-white, 1px black outlines, 50% gray checker desktop, bold Chicago-style labels. Layout: menu bar with Apple menu, File, Edit, View, Label, Special and clock; desktop icons for Zim HD, Design Archive and Trash on the right; a Finder window for Zim HD in icon view; an active Pixel Paint window with a two-column tool palette, pixel artwork, line-width box, color swatches and pattern swatches; and a System 7 save-changes alert with Don’t Save, Cancel and a ringed default Save button."
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-03-set",
+      "date": "2026-12-28",
+      "kind": "slide-set",
+      "slot": "UI Slot 3",
+      "slotKey": "UI Slot 3",
+      "title": "UI Slot 3 · Before / After · Conversation minimap for support chat (viral remake)",
+      "src": "showcase-img/2026-12-28/ui-slot-03-slide-01.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-03-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-03-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-03-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "3",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Conversation minimap for support chat.\n\nSlide 1: a long support thread with only a thin scrollbar, so you can’t tell where you are.\nSlide 2: a minimap on the right that shows every message as a block, colored by who wrote it, with the current viewport outlined.\n\nInspired by @raunofreiberg.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Long chats deserve a map, not just a scrollbar.\n\nA conversation minimap shows the shape of the thread: who replied, how long each message was, and where you are now.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: plain scrollbar vs a conversation minimap in a support chat. Would you use one?",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 3 (2026-12-28).\nOriginal: \"Conversation minimap for the new Vercel Support chat interface\" by @raunofreiberg (141.5K views, 1.4K likes).\nhttps://x.com/raunofreiberg/status/2031794945896378820\nSlide 01 (Before): a support chat (Zim Studio / Support, custom domain issue) scrolled into the middle of the thread with only a plain thin scrollbar.\nSlide 02 (After): our remake: a conversation minimap panel on the right edge with one block per message (you in black on the right, support in blue, assistant in violet), a viewport outline, and a legend.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@raunofreiberg",
+        "url": "https://x.com/raunofreiberg/status/2031794945896378820",
+        "impressions": 141470,
+        "likes": 1438,
+        "followers": 101857,
+        "text": "Conversation minimap for the new Vercel Support chat interface"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Plain Scrollbar in Long Thread)",
+          "src": "showcase-img/2026-12-28/ui-slot-03-slide-01.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-03-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-03-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-03-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Conversation Minimap)",
+          "src": "showcase-img/2026-12-28/ui-slot-03-slide-02.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-03-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-03-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-03-slide-02.html"
+        }
+      ],
+      "shortCaptions": [
+        "Conversation minimap for support chat.",
+        "Long chats deserve a map, not just a scrollbar.",
+        "Before / after: plain scrollbar vs a conversation minimap."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, about a conversation minimap for a support chat. Slide 1 (Before): a support conversation scrolled into the middle with only a plain thin scrollbar. Slide 2 (After): the same chat with a minimap panel on the right showing each message as a small block colored by sender, the visible viewport outlined, and a legend for You, Support and Assistant."
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-04-set",
+      "date": "2026-12-28",
+      "kind": "slide-set",
+      "slot": "UI Slot 4",
+      "slotKey": "UI Slot 4",
+      "title": "UI Slot 4 · Before / After · Stop scrollbars from re-wrapping text (viral remake)",
+      "src": "showcase-img/2026-12-28/ui-slot-04-slide-01.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-04-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-04-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-04-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "4",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Tip: prevent scrollbars from re-wrapping text.\n\nSlide 1: a changelog dialog where the scrollbar appears and descriptions wrap onto extra lines.\nSlide 2: scrollbar-gutter: stable reserves the space, so nothing shifts or re-wraps.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Layout shift from a scrollbar is a tiny bug that feels sloppy.\n\nReserve the gutter up front and the text stays exactly where it was.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: scrollbar steals width and re-wraps text vs a stable scrollbar gutter.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 4 (2026-12-28).\nOriginal: \"Tip: prevent scrollbars from re-wrapping text. Using \"scrollbar-gutter: stable\" fixes this\" by @flornkm (170.4K views, 2.3K likes).\nhttps://x.com/flornkm/status/2064007292136067208\nSlide 01 (Before): a docs page (Zim Studio Docs · Changelog) with a Component changelog dialog whose list overflows; the scrollbar takes width and several descriptions wrap onto extra lines.\nSlide 02 (After): our remake: the same dialog with a reserved scrollbar gutter, so rows keep their width and descriptions stay on one line.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2064007292136067208",
+        "impressions": 170365,
+        "likes": 2308,
+        "followers": 13081,
+        "text": "Tip: prevent scrollbars from re-wrapping text. Using \"scrollbar-gutter: stable\" fixes this"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Scrollbar Re-wraps Text)",
+          "src": "showcase-img/2026-12-28/ui-slot-04-slide-01.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-04-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-04-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-04-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Stable Scrollbar Gutter)",
+          "src": "showcase-img/2026-12-28/ui-slot-04-slide-02.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-04-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-04-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-04-slide-02.html"
+        }
+      ],
+      "shortCaptions": [
+        "Prevent scrollbars from re-wrapping text.",
+        "Layout shift from a scrollbar feels sloppy.",
+        "Before / after: re-wrapped list vs a stable scrollbar gutter."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, about scrollbars re-wrapping text. Slide 1 (Before): a changelog dialog with a scrolling list where the scrollbar takes width and descriptions wrap onto extra lines. Slide 2 (After): the same dialog with scrollbar-gutter: stable so the gutter is reserved and text stays on one line."
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-05-set",
+      "date": "2026-12-28",
+      "kind": "slide-set",
+      "slot": "UI Slot 5",
+      "slotKey": "UI Slot 5",
+      "title": "UI Slot 5 · Before / After · Trace component for agent activity (viral remake)",
+      "src": "showcase-img/2026-12-28/ui-slot-05-slide-01.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-05-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-05-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-05-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "5",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Agent activity, redesigned as a Trace.\n\nSlide 1: a raw log of [agent], [tool] and [subagent] lines.\nSlide 2: a Trace timeline with reasoning, file reads, audits, subagent cards, a code diff, and a commit, each with status and duration.\n\nInspired by @shadcn.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "People don’t want to read agent logs. They want to see what happened.\n\nOne timeline for reasoning, tool calls, subagents and results.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: plain text agent log vs a structured Trace component.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 5 (2026-12-28).\nOriginal: \"I just published Trace, a new component for agent activity. It's one abstraction for reasoning, tool calls, queues, chain of thought, subagents...etc\" by @shadcn (181.5K views, 4.5K likes).\nhttps://x.com/shadcn/status/2110410655165779985\nSlide 01 (Before): an AI agent task (pricing page accessibility audit) showing its work as a plain monospace log of [agent], [tool] and [subagent] lines.\nSlide 02 (After): our remake: a Trace card with a completed status and total time, a vertical timeline of reasoning, tool calls with file chips, subagent result cards, an edit diff with +/− counts, a re-run audit and a commit.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@shadcn",
+        "url": "https://x.com/shadcn/status/2110410655165779985",
+        "impressions": 181480,
+        "likes": 4548,
+        "followers": 255410,
+        "text": "I just published Trace, a new component for agent activity. It's one abstraction for reasoning, tool calls, queues, chain of thought, subagents...etc"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Plain Agent Log)",
+          "src": "showcase-img/2026-12-28/ui-slot-05-slide-01.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-05-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-05-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-05-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Trace Timeline)",
+          "src": "showcase-img/2026-12-28/ui-slot-05-slide-02.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-05-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-05-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-05-slide-02.html"
+        }
+      ],
+      "shortCaptions": [
+        "Agent activity, redesigned as a Trace.",
+        "People don't want to read agent logs.",
+        "Before / after: plain text agent log vs a structured Trace component."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, about a Trace component for agent activity. Slide 1 (Before): an AI agent chat showing its work as a plain monospace log. Slide 2 (After): the same task with a Trace card: header with status and total duration, vertical timeline of reasoning, tool calls with file chips, subagent cards, a code diff, and a commit step."
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-06-set",
+      "date": "2026-12-28",
+      "kind": "slide-set",
+      "slot": "UI Slot 6",
+      "slotKey": "UI Slot 6",
+      "title": "UI Slot 6 · Before / After · Clipped avatars vs bordered avatars (viral remake)",
+      "src": "showcase-img/2026-12-28/ui-slot-06-slide-01.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-06-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-06-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-06-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "6",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Clipped avatars > bordered avatars.\n\nSlide 1: avatar stacks separated by thick white rings and gray borders.\nSlide 2: each avatar is clipped with a clean gap cut out of the next one, so the stack feels lighter.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Borders add weight. A clipped gap separates avatars without drawing a line.\n\nSame stack, cleaner overlap.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: bordered avatar stack vs clipped avatar stack, with a detail view.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 6 (2026-12-28).\nOriginal: \"Clipped avatars > bordered avatars\" by @flornkm (71.5K views, 0.7K likes).\nhttps://x.com/flornkm/status/2088296589282705508\nSlide 01 (Before): a community feed (Zim Grids) with collaborator and liked-by avatar stacks separated by white rings and thin gray borders.\nSlide 02 (After): our remake: the same stacks where each overlapping avatar is clipped by a circular cut-out, leaving a clean gap with no border.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2088296589282705508",
+        "impressions": 71463,
+        "likes": 687,
+        "followers": 13081,
+        "text": "Clipped avatars > bordered avatars"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Bordered Avatar Stacks)",
+          "src": "showcase-img/2026-12-28/ui-slot-06-slide-01.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-06-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-06-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-06-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Clipped Avatar Stacks)",
+          "src": "showcase-img/2026-12-28/ui-slot-06-slide-02.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-06-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-06-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-06-slide-02.html"
+        }
+      ],
+      "shortCaptions": [
+        "Clipped avatars > bordered avatars.",
+        "Borders add weight.",
+        "Before / after: bordered avatar stack vs clipped avatar stack."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, comparing bordered and clipped avatar stacks. Slide 1 (Before): a community feed with avatar stacks separated by white rings and gray borders. Slide 2 (After): the same stacks with each avatar clipped by a circular cut-out so there is a clean gap and no border, plus a detail view."
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-07-set",
+      "date": "2026-12-28",
+      "kind": "slide-set",
+      "slot": "UI Slot 7",
+      "slotKey": "UI Slot 7",
+      "title": "UI Slot 7 · Before / After · iOS notifications shouldn’t be a list (viral remake)",
+      "src": "showcase-img/2026-12-28/ui-slot-07-slide-01.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-07-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-07-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-07-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "7",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "iOS notifications shouldn’t be a list.\n\nSlide 1: nine notifications stacked in one long chronological list on the Lock Screen.\nSlide 2: notifications grouped by app into stacks with counts, and Messages expanded into its conversations.\n\nInspired by @flornkm.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "A flat list makes you scan every notification.\n\nGrouping by app turns nine cards into five stacks you can open one at a time.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Before / after: long notification list vs grouped app stacks.",
+          "score": 8
+        }
+      ],
+      "context": "Before / After viral remake · UI Slot 7 (2026-12-28).\nOriginal: \"iOS Notifications shouldn't be a list\" by @flornkm (55.0K views, 0.5K likes).\nhttps://x.com/flornkm/status/2077780798267097141\nSlide 01 (Before): an iPhone-style Lock Screen with nine notifications in one long chronological list, plus a zoomed list panel.\nSlide 02 (After): our remake: the same notifications grouped by app into stacked cards with count badges, plus a detail panel where the Messages stack is expanded into its three conversations.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+      "viralSource": {
+        "author": "@flornkm",
+        "url": "https://x.com/flornkm/status/2077780798267097141",
+        "impressions": 54967,
+        "likes": 459,
+        "followers": 13081,
+        "text": "iOS Notifications shouldn't be a list"
+      },
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · Before (Long Notification List)",
+          "src": "showcase-img/2026-12-28/ui-slot-07-slide-01.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-07-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-07-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-07-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · After (Grouped by App Stacks)",
+          "src": "showcase-img/2026-12-28/ui-slot-07-slide-02.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-07-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-07-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-07-slide-02.html"
+        }
+      ],
+      "shortCaptions": [
+        "iOS notifications shouldn't be a list.",
+        "A flat list makes you scan every notification.",
+        "Before / after: long notification list vs grouped app stacks."
+      ],
+      "commentPrompt": "Create a 2-slide before/after set, 1440×900 each, about iOS Lock Screen notifications. Slide 1 (Before): a phone Lock Screen with many notifications in one long chronological list, plus a zoomed list panel. Slide 2 (After): the same notifications grouped by app into stacked cards with count badges, plus a detail panel with one group expanded."
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-08-set",
+      "date": "2026-12-28",
+      "kind": "slide-set",
+      "slot": "UI Slot 8",
+      "slotKey": "UI Slot 8",
+      "title": "UI Slot 8 · One-line visual concept · Cookie banners, redesigned to be honest",
+      "src": "showcase-img/2026-12-28/ui-slot-08-slide-01.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-08-slide-01.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-08-slide-01.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-08-slide-01.html",
+      "figmaUrl": "",
+      "todaySlot": "8",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Cookie banners, redesigned to be honest.\n\nSlide 1: a giant “Accept all”, 1,284 partners, and reject hidden under “Manage preferences”.\nSlide 2: plain explanation, optional toggles off by default, and equal Reject / Save / Accept buttons.\nSlide 3: settings that say exactly what each cookie does and who receives the data.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "If rejecting takes more clicks than accepting, the banner isn’t asking, it’s steering.\n\nMake both choices equally easy and say what each cookie actually does.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "3 slides: the steering banner, an honest banner, and honest cookie settings.",
+          "score": 8
+        }
+      ],
+      "context": "One-Line Visual Concept · UI Slot 8 (2026-12-28).\n\"Cookie banners, redesigned to be honest\" — 3-slide concept in the viral \"… redesigned to be honest\" format started by @manu_zurcher (\"app icons redesigned to be honest\", https://x.com/manu_zurcher/status/2134568451414909347).\nSlide 01: typical steering cookie banner on the Zim Grids resource site. Slide 02: honest banner with equal choices and opt-in toggles. Slide 03: honest cookie settings dialog with plain-language purposes. 1440×900 each at 4x (5760×3600) with standalone HTML sources.",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01 · The Steering Banner",
+          "src": "showcase-img/2026-12-28/ui-slot-08-slide-01.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-08-slide-01.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-08-slide-01.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-08-slide-01.html"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02 · Honest Banner with Equal Choices",
+          "src": "showcase-img/2026-12-28/ui-slot-08-slide-02.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-08-slide-02.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-08-slide-02.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-08-slide-02.html"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03 · Honest Cookie Settings",
+          "src": "showcase-img/2026-12-28/ui-slot-08-slide-03.png",
+          "url": "./showcase-img/2026-12-28/ui-slot-08-slide-03.png",
+          "htmlSrc": "showcase-img/2026-12-28/ui-slot-08-slide-03.html",
+          "htmlUrl": "./showcase-img/2026-12-28/ui-slot-08-slide-03.html"
+        }
+      ],
+      "shortCaptions": [
+        "Cookie banners, redesigned to be honest.",
+        "If rejecting takes more clicks than accepting, the banner is steering.",
+        "Equal choices and plain-language cookie purposes."
+      ],
+      "commentPrompt": "Create a 3-slide set, 1440×900 each, titled \"Cookie banners, redesigned to be honest\". Slide 1: a resource website with a cookie banner that has a giant Accept all button and hides reject under Manage preferences. Slide 2: an honest banner with a plain explanation, optional toggles off by default, and equal Reject optional, Save choices and Accept optional buttons. Slide 3: a cookie settings dialog that explains in plain language what each cookie does and who receives the data."
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-09.png",
+      "date": "2026-12-28",
+      "kind": "ui",
+      "slot": "UI Slot 9",
+      "slotKey": "UI Slot 9",
+      "title": "UI Slot 9 · Micro-detail fix · Stripe Checkout-style card form",
+      "src": "showcase-img/2026-12-28/ui-slot-09.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-09.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-09.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-09.html",
+      "figmaUrl": "",
+      "todaySlot": "9",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "How to make card forms not suck.\n\nLeft: unspaced 16-digit number, a redundant card-type dropdown, split expiry and CVV fields, and an error only after Pay.\nRight: digits grouped in 4s, brand detected automatically, one grouped card field with MM / YY and CVC, and an inline checkmark.",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "Payment forms should check as you type.\n\nGroup the digits like the printed card, detect the brand from the first digits, and confirm validity inline.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "Micro-detail fix inspired by Stripe Checkout: common card form vs grouped, auto-detected, inline-validated card field.",
+          "score": 8
+        }
+      ],
+      "context": "Micro-Detail Fix · UI Slot 9 (2026-12-28).\nInspiration: Stripe Checkout / Stripe Elements card input (https://checkout.stripe.com, https://stripe.com/payments/checkout): single grouped card field, automatic card-brand detection, 4-digit grouping, MM / YY expiry and CVC in the same field, inline validation.\nZoomed side-by-side breakdown: common card form (unspaced number, card-type dropdown, late error) vs Stripe-style grouped card field. 1440×900 at 4x (5760×3600) with standalone HTML source.",
+      "shortCaptions": [
+        "How to make card forms not suck.",
+        "Payment forms should check as you type.",
+        "Common card form vs a Stripe-style grouped card field."
+      ],
+      "commentPrompt": "Design a 1440×900 micro-detail breakdown of a payment card form inspired by Stripe Checkout. Left panel (Common): card-type dropdown, unspaced 16-digit card number with an error shown after Pay, separate expiration and CVV fields. Right panel (Fixed): one grouped card information field with digits grouped in 4s, automatic Visa brand detection, MM / YY and CVC with a CVC hint icon, and an inline checkmark; plus a zoomed card-number detail and short numbered notes on each side."
+    },
+    {
+      "id": "showcase-img/2026-12-28/ui-slot-10.png",
+      "date": "2026-12-28",
+      "kind": "ui",
+      "slot": "UI Slot 10",
+      "slotKey": "UI Slot 10",
+      "title": "UI Slot 10 · Era comparison · Email inbox: 2004 webmail vs 2026 AI inbox",
+      "src": "showcase-img/2026-12-28/ui-slot-10.png",
+      "url": "./showcase-img/2026-12-28/ui-slot-10.png",
+      "htmlSrc": "showcase-img/2026-12-28/ui-slot-10.html",
+      "htmlUrl": "./showcase-img/2026-12-28/ui-slot-10.html",
+      "figmaUrl": "",
+      "todaySlot": "10",
+      "captions": [
+        {
+          "label": "Draft 1",
+          "text": "Email inbox: 2004 vs 2026.\n\nLeft: classic webmail with blue underlined folders, checkboxes, star column, dense rows, chat list and a storage upgrade ad.\nRight: a dark AI inbox with priority splits, a thread view, an AI summary with the sender’s questions, and suggested replies.\n\nWhich era of email do you miss, if any?",
+          "score": 9
+        },
+        {
+          "label": "Variant 1",
+          "text": "In 2004 the inbox listed everything. In 2026 it tells you what matters and drafts the reply.\n\n2004 webmail vs 2026 AI inbox.",
+          "score": 9
+        },
+        {
+          "label": "Variant 2",
+          "text": "From “1–15 of 1,284” to “Important · 4”. How should an inbox decide what you see first?",
+          "score": 8
+        }
+      ],
+      "context": "Era Comparison · UI Slot 10 (2026-12-28).\nInspiration: classic 2004 webmail (early Gmail-style interface: https://en.wikipedia.org/wiki/Gmail) vs a 2026 AI email client in the style of modern AI inboxes such as Superhuman (https://superhuman.com) with split inbox, thread summaries and suggested replies.\nSplit-screen comparison. Content: Zim Mail, messages from Maya Chen, Leo Martin, Sofia Rossi and others. 1440×900 at 4x (5760×3600) with standalone HTML source.",
+      "shortCaptions": [
+        "Email inbox: 2004 vs 2026.",
+        "In 2004 the inbox listed everything. In 2026 it tells you what matters.",
+        "2004 webmail vs 2026 AI inbox."
+      ],
+      "commentPrompt": "Design a 1440×900 split-screen era comparison of an email inbox. Left: a 2004-style webmail with a colorful serif logo, search box, Compose Mail button, blue underlined folder links, chat list, toolbar buttons, dense message table with checkboxes and stars, pagination and a storage ad. Right: a 2026 dark AI inbox with a command/ask bar, sidebar, priority split list (Important, Newsletters & updates), thread view with an AI summary and extracted questions, and suggested reply chips."
     }
   ]
 }

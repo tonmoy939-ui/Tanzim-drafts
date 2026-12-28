@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Docs · Component changelog</title>
+<style>
+  
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  body{background:#F7F7F5;color:#1C1C1A;font-family:Inter,sans-serif}
+.page{display:grid;grid-template-columns:260px 1fr 300px;height:900px;background:#fff}
+.side{border-right:1px solid #ECEBE7;padding:26px 18px;background:#FBFBFA}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:15px;padding:0 8px 22px}
+.brand i{width:26px;height:26px;border-radius:7px;background:#1C1C1A;color:#fff;display:grid;place-items:center;font-style:normal;font-size:12px}
+.grp{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#9A988F;padding:16px 10px 6px}
+.it{padding:7px 10px;border-radius:7px;font-size:13.5px;color:#55534D}
+.it.on{background:#EFEEEA;color:#1C1C1A;font-weight:600}
+.doc{padding:54px 72px 0;overflow:hidden}
+.crumb{font-size:13px;color:#8A8880;margin-bottom:14px}
+.doc h1{font-size:36px;letter-spacing:-.025em;font-weight:700;margin-bottom:14px}
+.lead{font-size:17px;line-height:1.6;color:#55534D;margin-bottom:28px}
+.doc h2{font-size:21px;font-weight:650;margin:30px 0 12px;letter-spacing:-.01em}
+.doc p{font-size:15.5px;line-height:1.7;color:#3D3C37;margin-bottom:14px}
+code{font-family:'Roboto Mono',monospace;font-size:13.5px;background:#F2F1ED;border:1px solid #E6E4DE;padding:1px 6px;border-radius:5px;color:#1C1C1A}
+.code{position:relative;background:#1B1C1E;color:#E6E6E6;border-radius:10px;padding:16px 18px;font-family:'Roboto Mono',monospace;font-size:13.5px;line-height:1.7;margin:8px 0 16px}
+.code .c{position:absolute;right:12px;top:12px;color:#9A9A9A}
+.k{color:#C792EA}.s{color:#C3E88D}.f{color:#82AAFF}.n{color:#F78C6C}
+.toc{border-left:1px solid #ECEBE7;padding:60px 26px}
+.toc .h{font-size:12px;font-weight:600;color:#8A8880;margin-bottom:12px}
+.toc div{font-size:13px;color:#6B6962;padding:5px 0}
+.toc .on{color:#1C1C1A;font-weight:600}
+.scrim{position:absolute;inset:0;background:rgba(20,20,18,.28)}
+.modal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:720px;height:640px;background:#fff;border-radius:14px;box-shadow:0 24px 60px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.06);display:flex;flex-direction:column;overflow:hidden}
+.mh{padding:20px 24px 14px;border-bottom:1px solid #EEEDE9}
+.mh h3{font-size:17px;font-weight:650}
+.mh p{font-size:13.5px;color:#77756E;margin-top:4px}
+.tabs{display:flex;gap:6px;padding:12px 24px 0}
+.tab{font-size:13px;padding:5px 11px;border-radius:999px;color:#66645D;border:1px solid #E6E4DE}
+.tab.on{background:#1C1C1A;color:#fff;border-color:#1C1C1A}
+.list{flex:1;overflow:hidden;position:relative;padding:10px 0 0}
+.row{display:flex;gap:14px;padding:12px 24px;border-bottom:1px solid #F2F1ED}
+.row .ic{width:34px;height:34px;border-radius:9px;background:#F2F1ED;display:grid;place-items:center;font-weight:700;font-size:12px;color:#55534D;flex:none}
+.row b{font-size:14px;font-weight:600;display:block}
+.row p{font-size:13px;line-height:1.5;color:#6B6962;margin-top:2px}
+.row .v{margin-left:auto;font-size:12px;color:#9A988F;white-space:nowrap;font-family:'Roboto Mono',monospace}
+.sb{position:absolute;right:3px;top:14px;width:7px;border-radius:6px;background:#C9C7C0}
+.mf{border-top:1px solid #EEEDE9;padding:12px 24px;display:flex;justify-content:flex-end;gap:8px}
+.btn{border:1px solid #E0DED8;border-radius:8px;padding:7px 14px;font-size:13.5px;font-weight:500}
+.btn.pri{background:#1C1C1A;color:#fff;border-color:#1C1C1A}
+.callout{position:absolute;background:#fff;border:1px solid #E3E1DB;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.12);padding:10px 12px;font-size:12.5px;line-height:1.45;width:230px;color:#3D3C37}
+.callout b{display:block;font-size:12.5px;margin-bottom:2px}
+.guide{position:absolute;top:0;bottom:0;width:0;border-left:1.5px dashed #E5484D}
+.guide.ok{border-left-color:#1F9D63}
+.glabel{position:absolute;font-size:11.5px;font-weight:600;padding:3px 7px;border-radius:5px;color:#fff;background:#E5484D;white-space:nowrap}
+.glabel.ok{background:#1F9D63}
+</style>
+</head>
+<body><div class="page"><aside class="side"><div class="brand"><i>Z</i>Zim Studio Docs</div><div class="grp">Getting started</div><div class="it">Introduction</div><div class="it">Installation</div><div class="it">Theming</div><div class="grp">Foundations</div><div class="it">Color</div><div class="it">Typography</div><div class="it">Spacing & grid</div><div class="grp">Components</div><div class="it on">Changelog</div><div class="it">Button</div><div class="it">Input</div><div class="it">Dialog</div><div class="it">Toast</div></aside><main class="doc"><div class="crumb">Components / Changelog</div><h1>Changelog</h1><p class="lead">Every release of the Zim Studio design system, with component updates, token changes and fixes.</p><h2>Version 2.4.0</h2><p>Dialog bodies now scroll independently from the header and footer. Open the changelog panel to browse release notes per component, or install the latest package with <code>npm i @zim/ui@2.4</code>.</p><div class="code"><span class="c"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></span><span class="k">import</span> { Dialog } <span class="k">from</span> <span class="s">"@zim/ui"</span>;<br><br>&lt;<span class="f">Dialog</span> <span class="n">scroll</span>=<span class="s">"body"</span>&gt;…&lt;/<span class="f">Dialog</span>&gt;</div><h2>Version 2.3.0</h2><p>Toast stacking was rewritten so notifications keep their position when one is dismissed. Select menus now support grouped options.</p></main><aside class="toc"><div class="h">On this page</div><div class="on">Version 2.4.0</div><div>Version 2.3.0</div><div>Version 2.2.0</div><div>Version 2.1.0</div><div>Upgrading</div></aside></div><div class="scrim"></div><div class="modal"><div class="mh"><h3>Component changelog</h3><p>Release notes for every component in the Zim Studio design system.</p></div><div class="tabs"><span class="tab on">All</span><span class="tab">Components</span><span class="tab">Tokens</span><span class="tab">Fixes</span></div><div class="list"><div class="row" style="padding-right:12px"><div class="ic">Bu</div><div style="max-width:380px"><b>Button</b><p>Primary, secondary, ghost and destructive variants with loading state.</p></div><div class="v" style="margin-left:auto">2.4.0</div></div><div class="row" style="padding-right:12px"><div class="ic">In</div><div style="max-width:380px"><b>Input</b><p>Text field with label, hint, error message and prefix or suffix slots.</p></div><div class="v" style="margin-left:auto">2.4.0</div></div><div class="row" style="padding-right:12px"><div class="ic">Se</div><div style="max-width:330px"><b>Select</b><p>Searchable single and multi select with grouped options and keyboard support.</p></div><div class="v" style="margin-left:auto">2.3.1</div></div><div class="row" style="padding-right:12px"><div class="ic">To</div><div style="max-width:330px"><b>Toast</b><p>Stacked notifications with actions, undo and automatic dismissal timing.</p></div><div class="v" style="margin-left:auto">2.3.0</div></div><div class="row" style="padding-right:12px"><div class="ic">Ta</div><div style="max-width:380px"><b>Tabs</b><p>Underline and pill tabs with animated indicator and overflow menu.</p></div><div class="v" style="margin-left:auto">2.2.4</div></div><div class="row" style="padding-right:12px"><div class="ic">Di</div><div style="max-width:380px"><b>Dialog</b><p>Modal dialog with focus trap, scrollable body and sticky footer actions.</p></div><div class="v" style="margin-left:auto">2.2.0</div></div><div class="row" style="padding-right:12px"><div class="ic">Av</div><div style="max-width:330px"><b>Avatar</b><p>Image, initials and fallback avatar with status dot and stacked groups.</p></div><div class="v" style="margin-left:auto">2.1.3</div></div><div class="row" style="padding-right:12px"><div class="ic">Tt</div><div style="max-width:330px"><b>Tooltip</b><p>Hover and focus tooltips with delay groups and collision-aware placement.</p></div><div class="v" style="margin-left:auto">2.1.0</div></div><div class="row" style="padding-right:12px"><div class="ic">Ba</div><div style="max-width:380px"><b>Badge</b><p>Neutral, success, warning and danger badges in two sizes.</p></div><div class="v" style="margin-left:auto">2.0.8</div></div><div class="row" style="padding-right:12px"><div class="ic">Sw</div><div style="max-width:380px"><b>Switch</b><p>Toggle switch with label, description and disabled state.</p></div><div class="v" style="margin-left:auto">2.0.5</div></div><div class="sb" style="top:12px;height:250px;right:3px"></div></div><div class="mf"><span class="btn">Export notes</span><span class="btn pri">Done</span></div></div></body>
+</html>

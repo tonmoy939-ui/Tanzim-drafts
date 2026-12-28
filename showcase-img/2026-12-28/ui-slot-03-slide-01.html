@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Support · Custom domain conversation</title>
+<style>
+  
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  body{background:#fff;color:#171717;font-family:Geist,Inter,sans-serif;font-size:14px}
+.app{display:grid;grid-template-columns:250px 1fr;height:900px}
+.side{border-right:1px solid #EAEAEA;background:#FAFAFA;padding:18px 12px;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:9px;font-weight:600;font-size:14px;padding:4px 8px 18px}
+.tri{width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-bottom:15px solid #000}
+.navi{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:6px;color:#666;font-size:13.5px}
+.navi.on{background:#EFEFEF;color:#171717;font-weight:500}
+.conv{margin-top:18px;padding:0 10px;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#999}
+.ci{padding:9px 10px;border-radius:6px;margin-top:4px}
+.ci b{display:block;font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ci small{color:#888;font-size:12px}
+.ci.on{background:#fff;box-shadow:0 0 0 1px #E5E5E5}
+.side .me{margin-top:auto;display:flex;align-items:center;gap:9px;padding:8px;font-size:13px}
+.av{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:600;color:#fff;flex:none}
+.main{display:flex;flex-direction:column;min-width:0;position:relative}
+.hd{height:60px;border-bottom:1px solid #EAEAEA;display:flex;align-items:center;padding:0 28px;gap:12px}
+.hd h1{font-size:15px;font-weight:600}
+.hd .st{font-size:12px;color:#0070F3;background:#EAF3FF;border-radius:999px;padding:2px 9px;font-weight:500}
+.hd .r{margin-left:auto;display:flex;gap:8px;color:#666}
+.btn{border:1px solid #E5E5E5;border-radius:6px;padding:5px 10px;font-size:13px;color:#444;background:#fff}
+.thread{flex:1;overflow:hidden;padding:26px 0 0;position:relative}
+.msgs{width:720px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+.m{display:flex;gap:12px}
+.m.me{flex-direction:row-reverse}
+.bub{max-width:560px}
+.who{font-size:12px;color:#888;margin-bottom:5px;display:flex;gap:8px}
+.m.me .who{justify-content:flex-end}
+.txt{padding:11px 14px;border-radius:12px;background:#F5F5F5;line-height:1.5;font-size:14px;color:#222}
+.m.me .txt{background:#171717;color:#fff}
+.txt code{font-family:'Geist Mono','Roboto Mono',monospace;font-size:12.5px;background:rgba(0,0,0,.06);padding:1px 5px;border-radius:4px}
+.m.me .txt code{background:rgba(255,255,255,.14)}
+.card{border:1px solid #E5E5E5;border-radius:10px;padding:12px 14px;margin-top:8px;font-size:13px;background:#fff}
+.card b{font-weight:600}
+.card .ln{display:flex;justify-content:space-between;color:#666;margin-top:6px;font-size:12.5px}
+.composer{width:720px;margin:0 auto 22px;border:1px solid #E0E0E0;border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:10px;color:#999;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.composer .s{margin-left:auto;width:30px;height:30px;border-radius:8px;background:#171717;color:#fff;display:grid;place-items:center}
+.fade{position:absolute;left:0;right:0;top:60px;height:40px;background:linear-gradient(#fff,rgba(255,255,255,0));pointer-events:none}
+</style>
+</head>
+<body><div class="app"><aside class="side"><div class="brand"><span class="tri"></span>Zim Studio <span style="color:#999;font-weight:400">/ Support</span></div><div class="navi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>New conversation</div><div class="navi on"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h5l2 3h4l2-3h5"/><path d="M5 5h14l2 8v6H3v-6z"/></svg>Conversations</div><div class="navi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1-2-2z"/><path d="M8 3v18"/></svg>Docs & guides</div><div class="conv">Recent</div><div class="ci on"><b>Custom domain shows Invalid Configuration</b><small>Open · 10:07 AM</small></div><div class="ci"><b>Build failed after upgrading framework</b><small>Resolved · Yesterday</small></div><div class="ci"><b>Increase bandwidth limit for launch</b><small>Resolved · Dec 22</small></div><div class="ci"><b>Invoice question for Pro plan</b><small>Resolved · Dec 18</small></div><div class="me"><div class="av" style="background:#171717">Z</div><span>Zim</span></div></aside><section class="main"><div class="hd"><h1>Custom domain shows Invalid Configuration</h1><span class="st">Open</span><div class="r"><span class="btn">Mark resolved</span><span class="btn" style="padding:5px 7px"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg></span></div></div><div class="thread"><div class="msgs" style="margin-top:-34px"><div class="m me"><div class="av" style="background:#171717">Z</div><div class="bub"><div class="who"><span>Zim</span><span>9:04 AM</span></div><div class="txt">Project <code>zim-studio-site</code>. I moved DNS to a new registrar last night.</div></div></div><div class="m "><div class="av" style="background:#0070F3">A</div><div class="bub"><div class="who"><span>Alex · Support</span><span>9:11 AM</span></div><div class="txt">Thanks Zim. I checked the domain: the A record still points to the old host. Please set <code>A @ 76.76.21.21</code> and <code>CNAME www cname.example-dns.com</code>.</div></div></div><div class="m me"><div class="av" style="background:#171717">Z</div><div class="bub"><div class="who"><span>Zim</span><span>9:26 AM</span></div><div class="txt">Updated both records. Still seeing the error on the dashboard.</div></div></div><div class="m "><div class="av" style="background:#0070F3">A</div><div class="bub"><div class="who"><span>Alex · Support</span><span>9:31 AM</span></div><div class="txt">DNS changes can take a little while to propagate. I triggered a re-verification on our side. Could you refresh the Domains page in a few minutes?</div></div></div><div class="m me"><div class="av" style="background:#171717">Z</div><div class="bub"><div class="who"><span>Zim</span><span>9:48 AM</span></div><div class="txt">Refreshed. It now says “Pending Verification” instead of invalid. Is that expected?</div></div></div><div class="m "><div class="av" style="background:#0070F3">A</div><div class="bub"><div class="who"><span>Alex · Support</span><span>9:52 AM</span></div><div class="txt">Yes, that’s expected. The certificate is being issued. It usually completes within 10–15 minutes, and I’ll keep this conversation open until it turns valid.</div></div></div></div><div style="position:absolute;right:5px;top:120px;width:6px;height:230px;border-radius:4px;background:#D4D4D4"></div><div class="fade"></div></div><div class="composer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m21 12-8.5 8.5a5 5 0 0 1-7-7L14 5a3.3 3.3 0 0 1 4.7 4.7L10.5 18a1.7 1.7 0 0 1-2.3-2.3L16 8"/></svg><span>Write a reply…</span><span class="s"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span></div></section></div></body>
+</html>
