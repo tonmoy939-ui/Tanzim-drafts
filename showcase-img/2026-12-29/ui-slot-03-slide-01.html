@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Zim Notes · Reading and writing</title>
+<style>
+  
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+.hi{display:inline-block!important;vertical-align:middle;flex-shrink:0}
+button{font:inherit}
+.avatar{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;font-weight:650;flex:none;letter-spacing:-.02em;line-height:1}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.03em}
+.brandmark{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:currentColor;position:relative;color:inherit;font-size:0}
+.brandmark:after{content:"Z";font-size:17px;color:#fff;font-weight:750;letter-spacing:-.04em}
+.lights{display:flex;gap:7px;align-items:center}
+.lights i{width:11px;height:11px;border-radius:50%;background:#ed6a5e;display:block}
+.lights i:nth-child(2){background:#f4bf4f}
+.lights i:nth-child(3){background:#61c554}
+.row{display:flex;align-items:center}
+.between{display:flex;align-items:center;justify-content:space-between}
+.sp{flex:1}
+
+
+body{background:#e9e6df;color:#24231f;font-size:15px}
+.tablet{position:absolute;inset:30px 38px;background:#1d1d1b;border-radius:34px;padding:13px;box-shadow:0 20px 45px rgba(40,35,25,.18)}
+.app{height:100%;background:#fbfaf7;border-radius:23px;overflow:hidden;display:flex;flex-direction:column}
+.top{height:65px;border-bottom:1px solid #e8e5dd;display:flex;align-items:center;padding:0 24px;gap:14px;flex:none}
+.back{display:flex;align-items:center;gap:7px;color:#66645c;font-size:14px}
+.docname{font-weight:600;font-size:15px}
+.iconbtn{width:36px;height:36px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;color:#55534c}
+.share{height:36px;border-radius:18px;background:#24231f;color:#fff;padding:0 16px;display:flex;align-items:center;gap:7px;font-size:13px;font-weight:550}
+.remake .share{background:#315c4c}
+.body{grid-template-rows:minmax(0,1fr);flex:1;display:grid;grid-template-columns:1fr;position:relative;min-height:0}
+.remake .body{grid-template-columns:1fr 455px}
+.paper{padding:48px 150px 30px;position:relative;background:#fff}
+.remake .paper{padding:48px 52px 30px}
+.kicker{font-size:12px;letter-spacing:1.4px;text-transform:uppercase;font-weight:600;color:#8a7550;margin-bottom:17px}
+h1{font: 58px/1.02 'Instrument Serif',Georgia,serif;letter-spacing:-1.2px;margin-bottom:22px}
+.remake h1{font-size:55px}
+.by{display:flex;align-items:center;gap:10px;font-size:13px;color:#77746b;margin-bottom:35px}
+p{font-size:22px;line-height:1.65;letter-spacing:-.25px;margin-bottom:25px;color:#383731}
+.remake p{font-size:21px;line-height:1.65;margin-bottom:23px}
+h2{font-size:26px;letter-spacing:-.6px;margin:32px 0 14px;font-weight:600}
+mark{background:linear-gradient(transparent 8%,#f8e786 8%,#f8e786 92%,transparent 92%);color:inherit;padding:2px 0;box-decoration-break:clone}
+.ink{background:linear-gradient(2deg,rgba(248,218,90,.0),rgba(248,218,90,.58));border-radius:12px 30% 18px 8%;padding:3px 1px;transform:rotate(-1deg);box-decoration-break:clone}
+.tools{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.96);border:1px solid #e1ded5;border-radius:18px;padding:8px;box-shadow:0 8px 25px rgba(30,28,20,.13);z-index:5}
+.tool{width:43px;height:43px;border-radius:11px;display:flex;align-items:center;justify-content:center;color:#56544c}
+.tool.on{background:#f6e9a9;color:#29271e}
+.remake .tools{left:calc((100% - 455px)/2)}
+.remake .tool.on{background:#dcebe2;color:#234f40}
+.sep{width:1px;height:25px;background:#e6e3da;margin:0 5px}
+.sw{width:20px;height:20px;border-radius:50%;display:inline-block;margin:0 4px;flex:none}
+.anchor{position:relative;display:inline-block;width:0;height:0}
+.pencil{position:absolute;left:5px;top:-9px;transform:rotate(-38deg);transform-origin:0 17px;
+z-index:6;width:310px;height:34px;transform-origin:0 17px;filter:drop-shadow(8px 15px 10px rgba(0,0,0,.16))}
+.remake .pencil{transform:rotate(-38deg) scale(.64)}
+.pencil .shaft{position:absolute;left:38px;top:5px;width:270px;height:24px;border-radius:3px 12px 12px 3px;background:linear-gradient(#fff,#f7f6f2 35%,#deddd7 85%,#f5f4ef);border:1px solid #d2d0c8}
+.pencil .band{position:absolute;left:265px;top:5px;width:6px;height:24px;background:#bfc0bb}
+.pencil .tip{position:absolute;left:10px;top:5px;width:30px;height:24px;background:#e8e5dc;clip-path:polygon(100% 0,100% 100%,0 65%,0 35%)}
+.pencil .nib{position:absolute;left:0;top:13px;width:12px;height:8px;background:#4d4b43;clip-path:polygon(100% 0,100% 100%,0 50%)}
+.code{background:#202522;color:#e2e7df;padding:30px 28px;display:flex;flex-direction:column;min-width:0}
+.codehd{display:flex;align-items:center;justify-content:space-between;margin-bottom:25px}
+.codehd b{font-size:15px;font-weight:550}
+.live{display:flex;gap:7px;align-items:center;color:#b8d8c5;font-size:12px}
+.live i{width:7px;height:7px;background:#8ac99e;border-radius:50%;display:block}
+pre{font:13px/1.7 'JetBrains Mono',monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#d6dcd5}
+.t{color:#a8d5b8}.a{color:#e8c889}.cm{color:#8b978e}
+.line{display:block;border-radius:4px;padding:0 5px;margin:0 -5px}
+.line.active{background:#3c432b}
+.legend{margin-top:auto;border-top:1px solid #3b443e;padding-top:20px}
+.legend h3{font-size:13px;font-weight:550;margin-bottom:13px;color:#eef0e9}
+.lg{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.lg div{background:#2c332e;border-radius:9px;padding:11px 12px;font-size:12px;display:flex;align-items:center;justify-content:space-between}
+.lg code{font:12px 'JetBrains Mono',monospace;color:#b9dfc5}
+.semantic{position:relative;outline:1.5px solid #79a38f;outline-offset:7px;border-radius:4px}
+.tagfloat{position:absolute;left:calc(100% + 14px);top:0;background:#315c4c;color:#fff;font:12px 'JetBrains Mono',monospace;padding:4px 8px;border-radius:6px;letter-spacing:0}
+.origtools{display:flex;gap:8px;align-items:center}
+.note{font-size:13px;color:#858177}
+ul{padding-left:25px;font-size:21px;line-height:1.7}
+.remake .foot{position:absolute;bottom:25px;right:30px}
+
+</style>
+</head>
+<body><div class="tablet"><div class="app "><div class="top"><div class="back"><svg class="hi" data-icon="ArrowLeft01Icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M15 6C15 6 9.00001 10.4189 9 12C8.99999 13.5812 15 18 15 18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Zim Notes</div><span style="color:#d5d1c7">/</span><span class="docname">Reading and writing</span><span class="sp"></span><span class="iconbtn"><svg class="hi" data-icon="UndoIcon" xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M3 12C3 16.9706 7.02944 21 12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C8.79275 3 5.97733 4.67765 4.38341 7.20327M3.29339 3.00076L3.46556 5.05452C3.58958 6.53384 3.65159 7.27349 4.13359 7.68914C4.61559 8.10479 5.32673 8.03185 6.74899 7.88595L8.79339 7.67625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></span><span class="iconbtn"><svg class="hi" data-icon="Comment01Icon" xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M8 13.0012H16M8 8.00122H12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 18.0012H15C18.2998 18.0012 19.9497 18.0012 20.9749 16.9761C22 15.951 22 14.3011 22 11.0012V9.50122C22 6.20139 22 4.55147 20.9749 3.52635C19.9497 2.50122 18.2998 2.50122 15 2.50122H9C5.70017 2.50122 4.05025 2.50122 3.02513 3.52635C2 4.55147 2 6.20139 2 9.50122V14.0012C2 14.4656 2 14.6978 2.02201 14.8931C2.20484 16.5158 3.48545 17.7964 5.10812 17.9792C5.30344 18.0012 5.53563 18.0012 6 18.0012V20.0819C6 20.9044 6 21.3157 6.26407 21.457C6.52814 21.5983 6.87033 21.3702 7.5547 20.914L12 18.0012Z" stroke="currentColor" stroke-linecap="square" stroke-linejoin="round" stroke-width="1.5"/></svg></span><div class="share"><svg class="hi" data-icon="Share08Icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M21 6.5C21 8.15685 19.6569 9.5 18 9.5C16.3431 9.5 15 8.15685 15 6.5C15 4.84315 16.3431 3.5 18 3.5C19.6569 3.5 21 4.84315 21 6.5Z" stroke="currentColor" stroke-width="1.5"/><path d="M9 12C9 13.6569 7.65685 15 6 15C4.34315 15 3 13.6569 3 12C3 10.3431 4.34315 9 6 9C7.65685 9 9 10.3431 9 12Z" stroke="currentColor" stroke-width="1.5"/><path d="M21 17.5C21 19.1569 19.6569 20.5 18 20.5C16.3431 20.5 15 19.1569 15 17.5C15 15.8431 16.3431 14.5 18 14.5C19.6569 14.5 21 15.8431 21 17.5Z" stroke="currentColor" stroke-width="1.5"/><path d="M8.72852 10.7495L15.2285 7.75M8.72852 13.25L15.2285 16.2495" stroke="currentColor" stroke-width="1.5"/></svg>Share</div><span class="avatar" style="width:32px;height:32px;background:#e6dfce;color:#38352b;font-size:12px;">Z</span></div><div class="body"><article class="paper"><div class="kicker">Field notes on writing</div><h1>Designing for the<br>way we read</h1><div class="by"><span class="avatar" style="width:27px;height:27px;background:#dfe7df;color:#315c4c;font-size:10px;">Z</span><span>Zim</span><span>·</span><span>4 min read</span></div><p>There is a quiet pleasure in <span class="ink">dragging a yellow marker<br>across a sentence</span>, leaving a warm<br>glow behind the words.</p><h2>Make every mark useful</h2><p>Readers should be able to search, copy, and share<br>the ideas they collect.</p><p style="font-size:18px;color:#77746b">Drawn annotations stay on this page as a separate layer of ink.</p><div class="tools"><div class="tool"><svg class="hi" data-icon="Cursor01Icon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M5.10772 14.3857L5.58594 7.91256C5.61875 7.46854 5.64642 7.05187 5.67232 6.66186C5.85017 3.98379 5.94481 2.55876 7.04807 2.10979C8.15132 1.66082 9.2022 2.61969 11.1771 4.42168C11.4647 4.68413 11.772 4.96446 12.1018 5.26093L16.9102 9.58273C18.2626 10.7983 18.9389 11.4062 18.9934 11.9885C19.0309 12.3882 18.9067 12.7862 18.6489 13.0924C18.2733 13.5385 17.3734 13.6473 15.5737 13.8647C14.8156 13.9563 14.4365 14.0021 14.2073 14.2038C14.0479 14.344 13.9376 14.5321 13.8925 14.7404C13.8277 15.0399 13.9707 15.3964 14.2567 16.1095L15.7394 19.8058C15.9107 20.2328 15.9963 20.4464 15.995 20.6429C15.9932 20.9078 15.8865 21.1609 15.6986 21.3462C15.5591 21.4837 15.3471 21.57 14.9232 21.7425C14.4993 21.915 14.2873 22.0013 14.0921 22C13.8292 21.9982 13.5778 21.8907 13.3939 21.7015C13.2574 21.561 13.1717 21.3475 13.0004 20.9204L11.5177 17.2241C11.2317 16.5111 11.0887 16.1545 10.8355 15.9844C10.6595 15.8662 10.4503 15.8081 10.239 15.8187C9.935 15.834 9.63074 16.0663 9.02224 16.5308C7.57763 17.6337 6.85532 18.1851 6.27746 18.1269C5.88085 18.0871 5.51701 17.8877 5.26831 17.574C4.90595 17.1169 4.9732 16.2065 5.10772 14.3857Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg></div><div class="tool"><svg class="hi" data-icon="PencilEdit01Icon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M15.2141 5.98239L16.6158 4.58063C17.39 3.80646 18.6452 3.80646 19.4194 4.58063C20.1935 5.3548 20.1935 6.60998 19.4194 7.38415L18.0176 8.78591M15.2141 5.98239L6.98023 14.2163C5.93493 15.2616 5.41226 15.7842 5.05637 16.4211C4.70047 17.058 4.3424 18.5619 4 20C5.43809 19.6576 6.94199 19.2995 7.57889 18.9436C8.21579 18.5877 8.73844 18.0651 9.78375 17.0198L18.0176 8.78591M15.2141 5.98239L18.0176 8.78591" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M11 20H17" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg></div><div class="tool on"><svg class="hi" data-icon="HighlighterIcon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M6.6777 16.2071L8.79289 18.3223M6.6777 16.2071L2.5 20.5H6.5L8.79289 18.3223M6.6777 16.2071C6.28717 15.8166 6.29534 15.1872 6.63537 14.752C7.42742 13.7383 7.71531 12.8216 7.79924 12.1382C7.89158 11.3863 8.07366 10.5734 8.60933 10.0377L9.50122 9.14828M8.79289 18.3223C9.18342 18.7128 9.81278 18.7047 10.248 18.3646C11.2617 17.5726 12.1784 17.2847 12.8618 17.2008C13.6137 17.1084 14.4266 16.9263 14.9623 16.3907L15.8517 15.4988M15.8517 15.4988L9.50122 9.14828M15.8517 15.4988C16.2422 15.8893 16.8754 15.8893 17.2659 15.4988L21.5 11.2647M9.50122 9.14828C9.1107 8.75776 9.1107 8.12459 9.50122 7.73407L13.7353 3.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></div><div class="tool"><svg class="hi" data-icon="BrushIcon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M7.49478 13.753C10.5833 10.1644 17.5788 3.15478 20.5387 3.00445C22.3699 2.82906 18.7218 9.32547 10.0785 16.4339M11.4581 10.0449L13.7157 12.3249M3 20.8546C3.70948 18.3472 3.26187 19.5794 3.50407 16.6919C3.63306 16.2644 3.89258 14.9377 5.51358 14.2765C7.35618 13.5249 8.70698 14.6611 9.05612 15.195C10.0847 16.3102 10.2039 17.6952 9.05612 19.2774C7.9083 20.8596 4.50352 21.2527 3 20.8546Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></div><div class="sep"></div><i class="sw" style="background:#efd45f;box-shadow:0 0 0 2px #fff,0 0 0 3.5px #cbb65d"></i><i class="sw" style="background:#7fb59b"></i><i class="sw" style="background:#e89c86"></i><i class="sw" style="background:#333"></i></div><div class="pencil" style="left:820px;top:480px;transform:rotate(-40deg) scale(1.25)"><div class="nib"></div><div class="tip"></div><div class="shaft"></div><div class="band"></div></div> </article></div></div></div></body>
+</html>

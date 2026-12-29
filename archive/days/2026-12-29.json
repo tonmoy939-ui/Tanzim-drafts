@@ -1,0 +1,516 @@
+{
+ "version": 1,
+ "date": "2026-12-29",
+ "ui": [
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-01.png",
+   "date": "2026-12-29",
+   "kind": "ui",
+   "slot": "UI Slot 1",
+   "slotKey": "UI Slot 1",
+   "title": "UI Slot 1 · Ramp-inspired · Spend overview dashboard (modern famous product UI)",
+   "src": "showcase-img/2026-12-29/ui-slot-01.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-01.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-01.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-01.html",
+   "figmaUrl": "",
+   "todaySlot": "1",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "A spend overview with a lime corporate card, weekly spending chart, automated receipt matching, savings suggestions, and team funds.\n\nWhich financial chore should software handle automatically?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Ramp-inspired\n\nA spend overview with a lime corporate card, weekly spending chart, automated receipt matching, savings suggestions, and team funds.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "A spend overview with a lime corporate card, weekly spending chart, automated receipt matching, savings suggestions, and team funds.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "Famous modern product UI · UI Slot 1 (2026-12-29).\nInspiration: Ramp's modern spend-management dashboard (https://ramp.com, https://ramp.com/intelligence): warm neutral surfaces, black and lime branding, spending overview, corporate cards, AI-assisted receipt collection, savings recommendations, and team funds.\nContent: A spend overview with a lime corporate card, weekly spending chart, automated receipt matching, savings suggestions, and team funds.\n1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free.",
+   "shortCaptions": [
+    "A spend overview with a lime corporate card, weekly spending chart, automated receipt matching, savings suggestions, and team funds.",
+    "Which financial chore should software handle automatically?",
+    "Ramp-inspired · Spend overview dashboard (modern famous product UI)"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. A spend overview with a lime corporate card, weekly spending chart, automated receipt matching, savings suggestions, and team funds. Use only the brand name Zim."
+  },
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-02.png",
+   "date": "2026-12-29",
+   "kind": "ui",
+   "slot": "UI Slot 2",
+   "slotKey": "UI Slot 2",
+   "title": "UI Slot 2 · Classic NeXTSTEP · Workspace File Viewer and Edit (classic famous UI)",
+   "src": "showcase-img/2026-12-29/ui-slot-02.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-02.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-02.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-02.html",
+   "figmaUrl": "",
+   "todaySlot": "2",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "A NeXTSTEP-style desktop with a vertical Workspace menu, right-hand Dock, column-based File Viewer, rich-text editor, and font inspector.\n\nWhich classic desktop interface did you like best?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Classic NeXTSTEP\n\nA NeXTSTEP-style desktop with a vertical Workspace menu, right-hand Dock, column-based File Viewer, rich-text editor, and font inspector.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "A NeXTSTEP-style desktop with a vertical Workspace menu, right-hand Dock, column-based File Viewer, rich-text editor, and font inspector.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "Classic famous UI · UI Slot 2 (2026-12-29).\nInspiration: NeXTSTEP 3 Workspace Manager (early 1990s, https://archive.org/details/NeXTSTEP_User_Guide_1994): gray beveled interface, vertical application menu at the upper left, square Dock tiles on the right, black active title bars, File Viewer Shelf and browser columns, Edit text editor, and Inspector panel.\nContent: A NeXTSTEP-style desktop with a vertical Workspace menu, right-hand Dock, column-based File Viewer, rich-text editor, and font inspector.\n1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free.",
+   "shortCaptions": [
+    "A NeXTSTEP-style desktop with a vertical Workspace menu, right-hand Dock, column-based File Viewer, rich-text editor, and font inspector.",
+    "Which classic desktop interface did you like best?",
+    "Classic NeXTSTEP · Workspace File Viewer and Edit (classic famous UI)"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. A NeXTSTEP-style desktop with a vertical Workspace menu, right-hand Dock, column-based File Viewer, rich-text editor, and font inspector. Use only the brand name Zim."
+  },
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-03-set",
+   "date": "2026-12-29",
+   "kind": "slide-set",
+   "slot": "UI Slot 3",
+   "slotKey": "UI Slot 3",
+   "title": "UI Slot 3 · Before / After · Highlighter strokes that become structured HTML (viral remake)",
+   "src": "showcase-img/2026-12-29/ui-slot-03-slide-01.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-03-slide-01.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-03-slide-01.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-03-slide-01.html",
+   "figmaUrl": "",
+   "todaySlot": "3",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "A writing tablet where stylus marks turn into semantic headings, highlights, emphasis, and lists, with the resulting HTML shown alongside the document.\n\nWould you write directly on a document this way?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Highlighter strokes that become structured HTML\n\nA writing tablet where stylus marks turn into semantic headings, highlights, emphasis, and lists, with the resulting HTML shown alongside the document.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "A writing tablet where stylus marks turn into semantic headings, highlights, emphasis, and lists, with the resulting HTML shown alongside the document.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 3 (2026-12-29).\nOriginal: \"Apple Pencil, but it marks HTML\" by @flornkm (137.7K views, 0.5K likes).\nhttps://x.com/flornkm/status/2056761546735509910\nSlide 01 (Before): A tablet document with a freehand yellow marker stroke over the text, kept as a separate layer of ink.\nSlide 02 (After): The same document with stylus marks converted into semantic HTML, live markup, and a guide to four handwriting gestures.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+   "viralSource": {
+    "author": "@flornkm",
+    "url": "https://x.com/flornkm/status/2056761546735509910",
+    "impressions": 137713,
+    "likes": 529,
+    "followers": 13081,
+    "text": "Apple Pencil, but it marks HTML"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Original recreation)",
+     "src": "showcase-img/2026-12-29/ui-slot-03-slide-01.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-03-slide-01.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-03-slide-01.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-03-slide-01.html"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Our remake)",
+     "src": "showcase-img/2026-12-29/ui-slot-03-slide-02.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-03-slide-02.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-03-slide-02.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-03-slide-02.html"
+    }
+   ],
+   "shortCaptions": [
+    "A writing tablet where stylus marks turn into semantic headings, highlights, emphasis, and lists, with the resulting HTML shown alongside the document.",
+    "Would you write directly on a document this way?",
+    "Highlighter strokes that become structured HTML"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. A writing tablet where stylus marks turn into semantic headings, highlights, emphasis, and lists, with the resulting HTML shown alongside the document. Use only the brand name Zim."
+  },
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-04-set",
+   "date": "2026-12-29",
+   "kind": "slide-set",
+   "slot": "UI Slot 4",
+   "slotKey": "UI Slot 4",
+   "title": "UI Slot 4 · Before / After · Project cards that adapt to their container (viral remake)",
+   "src": "showcase-img/2026-12-29/ui-slot-04-slide-01.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-04-slide-01.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-04-slide-01.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-04-slide-01.html",
+   "figmaUrl": "",
+   "todaySlot": "4",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "The same project card displayed in wide, medium, and narrow panels, adapting to the space available through CSS container queries.\n\nWhere do your reusable components have to adapt most often?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Project cards that adapt to their container\n\nThe same project card displayed in wide, medium, and narrow panels, adapting to the space available through CSS container queries.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "The same project card displayed in wide, medium, and narrow panels, adapting to the space available through CSS container queries.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 4 (2026-12-29).\nOriginal: \"Container queries > Media queries\" by @flornkm (94.4K views, 1.1K likes).\nhttps://x.com/flornkm/status/2079230601224216823\nSlide 01 (Before): Three project cards in different-width panels use the same viewport-based horizontal layout, clipping content in the narrow side panel.\nSlide 02 (After): The identical cards use CSS container queries: a wide horizontal layout, a narrower horizontal layout, and a stacked layout for the side panel.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+   "viralSource": {
+    "author": "@flornkm",
+    "url": "https://x.com/flornkm/status/2079230601224216823",
+    "impressions": 94422,
+    "likes": 1134,
+    "followers": 13081,
+    "text": "Container queries > Media queries"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Original recreation)",
+     "src": "showcase-img/2026-12-29/ui-slot-04-slide-01.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-04-slide-01.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-04-slide-01.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-04-slide-01.html"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Our remake)",
+     "src": "showcase-img/2026-12-29/ui-slot-04-slide-02.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-04-slide-02.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-04-slide-02.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-04-slide-02.html"
+    }
+   ],
+   "shortCaptions": [
+    "The same project card displayed in wide, medium, and narrow panels, adapting to the space available through CSS container queries.",
+    "Where do your reusable components have to adapt most often?",
+    "Project cards that adapt to their container"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. The same project card displayed in wide, medium, and narrow panels, adapting to the space available through CSS container queries. Use only the brand name Zim."
+  },
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-05-set",
+   "date": "2026-12-29",
+   "kind": "slide-set",
+   "slot": "UI Slot 5",
+   "slotKey": "UI Slot 5",
+   "title": "UI Slot 5 · Before / After · Live Activities for deliveries, focus, and uploads (viral remake)",
+   "src": "showcase-img/2026-12-29/ui-slot-05-slide-01.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-05-slide-01.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-05-slide-01.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-05-slide-01.html",
+   "figmaUrl": "",
+   "todaySlot": "5",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Lock Screen Live Activities show delivery progress on a map, a focus timer with controls, an upcoming meeting, file uploads, and the next train.\n\nWhich Live Activity do you use most?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Live Activities for deliveries, focus, and uploads\n\nLock Screen Live Activities show delivery progress on a map, a focus timer with controls, an upcoming meeting, file uploads, and the next train.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Lock Screen Live Activities show delivery progress on a map, a focus timer with controls, an upcoming meeting, file uploads, and the next train.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 5 (2026-12-29).\nOriginal: \"Live Activity Widgets: Motion Exploration\" by @abu_uiuxdesign (107.3K views, 2.8K likes).\nhttps://x.com/abu_uiuxdesign/status/2120407931837690328\nSlide 01 (Before): Three lock screens with basic delivery, focus-timer, and upload notifications that provide little detail or control.\nSlide 02 (After): Three expanded Live Activities with a delivery map, focus controls, segmented upload progress, meeting and train details, plus compact Dynamic Island states.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+   "viralSource": {
+    "author": "@abu_uiuxdesign",
+    "url": "https://x.com/abu_uiuxdesign/status/2120407931837690328",
+    "impressions": 107322,
+    "likes": 2753,
+    "followers": 1076,
+    "text": "Live Activity Widgets: Motion Exploration"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Original recreation)",
+     "src": "showcase-img/2026-12-29/ui-slot-05-slide-01.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-05-slide-01.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-05-slide-01.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-05-slide-01.html"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Our remake)",
+     "src": "showcase-img/2026-12-29/ui-slot-05-slide-02.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-05-slide-02.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-05-slide-02.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-05-slide-02.html"
+    }
+   ],
+   "shortCaptions": [
+    "Lock Screen Live Activities show delivery progress on a map, a focus timer with controls, an upcoming meeting, file uploads, and the next train.",
+    "Which Live Activity do you use most?",
+    "Live Activities for deliveries, focus, and uploads"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. Lock Screen Live Activities show delivery progress on a map, a focus timer with controls, an upcoming meeting, file uploads, and the next train. Use only the brand name Zim."
+  },
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-06-set",
+   "date": "2026-12-29",
+   "kind": "slide-set",
+   "slot": "UI Slot 6",
+   "slotKey": "UI Slot 6",
+   "title": "UI Slot 6 · Before / After · Mini-profile tray inside a conversation (viral remake)",
+   "src": "showcase-img/2026-12-29/ui-slot-06-slide-01.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-06-slide-01.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-06-slide-01.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-06-slide-01.html",
+   "figmaUrl": "",
+   "todaySlot": "6",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "A mobile mini-profile tray that lets readers view a person, follow them, and see shared connections without leaving the current conversation.\n\nDo you prefer preview trays or full profile pages?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Mini-profile tray inside a conversation\n\nA mobile mini-profile tray that lets readers view a person, follow them, and see shared connections without leaving the current conversation.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "A mobile mini-profile tray that lets readers view a person, follow them, and see shared connections without leaving the current conversation.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 6 (2026-12-29).\nOriginal: \"We're beginning to explore a very overdue feature on mobile: mini-profile trays. These will be incredibly helpful in specific situations where you want a quick overview of an account, without interrupting your current context. Currently in early testing...\" by @benjitaylor (174.5K views, 2.3K likes).\nhttps://x.com/benjitaylor/status/2086543562758303893\nSlide 01 (Before): Opening a participant's profile navigates to a full profile page and leaves the discussion.\nSlide 02 (After): Tapping a participant opens a bottom mini-profile tray over the dimmed discussion, with follow actions, mutual connections, and selected work.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+   "viralSource": {
+    "author": "@benjitaylor",
+    "url": "https://x.com/benjitaylor/status/2086543562758303893",
+    "impressions": 174503,
+    "likes": 2334,
+    "followers": 238368,
+    "text": "We're beginning to explore a very overdue feature on mobile: mini-profile trays. These will be incredibly helpful in specific situations where you want a quick overview of an account, without interrupting your current context. Currently in early testing..."
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Original recreation)",
+     "src": "showcase-img/2026-12-29/ui-slot-06-slide-01.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-06-slide-01.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-06-slide-01.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-06-slide-01.html"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Our remake)",
+     "src": "showcase-img/2026-12-29/ui-slot-06-slide-02.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-06-slide-02.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-06-slide-02.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-06-slide-02.html"
+    }
+   ],
+   "shortCaptions": [
+    "A mobile mini-profile tray that lets readers view a person, follow them, and see shared connections without leaving the current conversation.",
+    "Do you prefer preview trays or full profile pages?",
+    "Mini-profile tray inside a conversation"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. A mobile mini-profile tray that lets readers view a person, follow them, and see shared connections without leaving the current conversation. Use only the brand name Zim."
+  },
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-07-set",
+   "date": "2026-12-29",
+   "kind": "slide-set",
+   "slot": "UI Slot 7",
+   "slotKey": "UI Slot 7",
+   "title": "UI Slot 7 · Before / After · Rich previews for dragged links (viral remake)",
+   "src": "showcase-img/2026-12-29/ui-slot-07-slide-01.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-07-slide-01.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-07-slide-01.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-07-slide-01.html",
+   "figmaUrl": "",
+   "todaySlot": "7",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Dragging a saved link into a project board displays a rich preview with artwork, a title, a description, and author information.\n\nWhat should a dragged link show before you drop it?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Rich previews for dragged links\n\nDragging a saved link into a project board displays a rich preview with artwork, a title, a description, and author information.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Dragging a saved link into a project board displays a rich preview with artwork, a title, a description, and author information.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "Before / After viral remake · UI Slot 7 (2026-12-29).\nOriginal: \"Dynamic drag images for links\" by @pacocoursey (57.8K views, 0.5K likes).\nhttps://x.com/pacocoursey/status/1732579342230937651\nSlide 01 (Before): A saved resource is dragged across a project board as a plain URL.\nSlide 02 (After): The dragged link becomes a rich preview card showing the destination's visual identity, description, and author above the drop area.\nNote: the Before slide is our own recreation of the idea, not a screenshot of the original post's image.\nFormat: 2-slide set, 1440×900 each, exported at 4x (5760×3600), with standalone HTML sources.",
+   "viralSource": {
+    "author": "@pacocoursey",
+    "url": "https://x.com/pacocoursey/status/1732579342230937651",
+    "impressions": 57811,
+    "likes": 501,
+    "followers": 42441,
+    "text": "Dynamic drag images for links"
+   },
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01 · Before (Original recreation)",
+     "src": "showcase-img/2026-12-29/ui-slot-07-slide-01.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-07-slide-01.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-07-slide-01.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-07-slide-01.html"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02 · After (Our remake)",
+     "src": "showcase-img/2026-12-29/ui-slot-07-slide-02.png",
+     "url": "./showcase-img/2026-12-29/ui-slot-07-slide-02.png",
+     "htmlSrc": "showcase-img/2026-12-29/ui-slot-07-slide-02.html",
+     "htmlUrl": "./showcase-img/2026-12-29/ui-slot-07-slide-02.html"
+    }
+   ],
+   "shortCaptions": [
+    "Dragging a saved link into a project board displays a rich preview with artwork, a title, a description, and author information.",
+    "What should a dragged link show before you drop it?",
+    "Rich previews for dragged links"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. Dragging a saved link into a project board displays a rich preview with artwork, a title, a description, and author information. Use only the brand name Zim."
+  },
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-08.png",
+   "date": "2026-12-29",
+   "kind": "ui",
+   "slot": "UI Slot 8",
+   "slotKey": "UI Slot 8",
+   "title": "UI Slot 8 · Storage warnings, redesigned around what you can remove",
+   "src": "showcase-img/2026-12-29/ui-slot-08.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-08.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-08.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-08.html",
+   "figmaUrl": "",
+   "todaySlot": "8",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Instead of only suggesting a storage upgrade, the storage screen lets you choose a cleanup goal and review exactly which files will be removed.\n\nWould you rather clean up storage or upgrade it?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Storage warnings, redesigned around what you can remove\n\nInstead of only suggesting a storage upgrade, the storage screen lets you choose a cleanup goal and review exactly which files will be removed.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Instead of only suggesting a storage upgrade, the storage screen lets you choose a cleanup goal and review exactly which files will be removed.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "One-Line Visual Concept · UI Slot 8 (2026-12-29).\nInspiration: Apple iPhone Storage (https://support.apple.com/en-us/HT201656): a categorized storage bar and reviewable recommendations for freeing space. The concept adds a selectable space goal and item-level review.\nContent: Instead of only suggesting a storage upgrade, the storage screen lets you choose a cleanup goal and review exactly which files will be removed.\n1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free.",
+   "shortCaptions": [
+    "Instead of only suggesting a storage upgrade, the storage screen lets you choose a cleanup goal and review exactly which files will be removed.",
+    "Would you rather clean up storage or upgrade it?",
+    "Storage warnings, redesigned around what you can remove"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. Instead of only suggesting a storage upgrade, the storage screen lets you choose a cleanup goal and review exactly which files will be removed. Use only the brand name Zim."
+  },
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-09.png",
+   "date": "2026-12-29",
+   "kind": "ui",
+   "slot": "UI Slot 9",
+   "slotKey": "UI Slot 9",
+   "title": "UI Slot 9 · How to make verification codes not suck",
+   "src": "showcase-img/2026-12-29/ui-slot-09.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-09.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-09.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-09.html",
+   "figmaUrl": "",
+   "todaySlot": "9",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "A zoomed breakdown of a six-digit verification code: one input with readable segments, message autofill, a clear error state, and automatic verification.\n\nWhat makes verification forms frustrating for you?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "How to make verification codes not suck\n\nA zoomed breakdown of a six-digit verification code: one input with readable segments, message autofill, a clear error state, and automatic verification.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "A zoomed breakdown of a six-digit verification code: one input with readable segments, message autofill, a clear error state, and automatic verification.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "Micro-Detail Fix · UI Slot 9 (2026-12-29).\nInspiration: input-otp by shadcn and Guilherme Rodz, recommended by @emilkowalski (https://github.com/guilhermerodz/input-otp), together with Apple Messages one-time-code autofill. The component visually separates a single input into character slots.\nContent: A zoomed breakdown of a six-digit verification code: one input with readable segments, message autofill, a clear error state, and automatic verification.\n1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free.",
+   "shortCaptions": [
+    "A zoomed breakdown of a six-digit verification code: one input with readable segments, message autofill, a clear error state, and automatic verification.",
+    "What makes verification forms frustrating for you?",
+    "How to make verification codes not suck"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. A zoomed breakdown of a six-digit verification code: one input with readable segments, message autofill, a clear error state, and automatic verification. Use only the brand name Zim."
+  },
+  {
+   "id": "showcase-img/2026-12-29/ui-slot-10.png",
+   "date": "2026-12-29",
+   "kind": "ui",
+   "slot": "UI Slot 10",
+   "slotKey": "UI Slot 10",
+   "title": "UI Slot 10 · Era comparison · Code repository: 2010 source browser vs 2026 coding agents",
+   "src": "showcase-img/2026-12-29/ui-slot-10.png",
+   "url": "./showcase-img/2026-12-29/ui-slot-10.png",
+   "htmlSrc": "showcase-img/2026-12-29/ui-slot-10.html",
+   "htmlUrl": "./showcase-img/2026-12-29/ui-slot-10.html",
+   "figmaUrl": "",
+   "todaySlot": "10",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "The same code repository in 2010 and 2026: a classic source browser beside a dark Agents workspace with coding sessions, a code diff, test results, and pull request review.\n\nHow has working in a code repository changed for you?",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Era comparison\n\nThe same code repository in 2010 and 2026: a classic source browser beside a dark Agents workspace with coding sessions, a code diff, test results, and pull request review.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "The same code repository in 2010 and 2026: a classic source browser beside a dark Agents workspace with coding sessions, a code diff, test results, and pull request review.\n\nA closer look at the details that make this interface easier to use.",
+     "score": 8
+    }
+   ],
+   "context": "Era Comparison · UI Slot 10 (2026-12-29).\nInspiration: GitHub's classic repository interface around 2010 (https://en.wikipedia.org/wiki/GitHub), with a dark header, Source/Commits/Network/Downloads tabs, file listing, clone URL and README, compared with GitHub's 2026 repository Agents tab (https://github.blog/changelog/2026-01-26-introducing-the-agents-tab-in-your-repository/).\nContent: The same code repository in 2010 and 2026: a classic source browser beside a dark Agents workspace with coding sessions, a code diff, test results, and pull request review.\n1440×900 exported at 4x (5760×3600) with standalone HTML source for Figma Free.",
+   "shortCaptions": [
+    "The same code repository in 2010 and 2026: a classic source browser beside a dark Agents workspace with coding sessions, a code diff, test results, and pull request review.",
+    "How has working in a code repository changed for you?",
+    "Era comparison · Code repository: 2010 source browser vs 2026 coding agents"
+   ],
+   "commentPrompt": "Design a 1440×900 interface. The same code repository in 2010 and 2026: a classic source browser beside a dark Agents workspace with coding sessions, a code diff, test results, and pull request review. Use only the brand name Zim."
+  }
+ ]
+}

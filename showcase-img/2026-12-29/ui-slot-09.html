@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=1440, initial-scale=1" />
+<title>Zim · Verification codes</title>
+<style>
+  
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  html, body { width: 1440px; height: 900px; overflow: hidden; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+  .serif { font-family: 'Instrument Serif', Georgia, serif; }
+  .tabular { font-variant-numeric: tabular-nums; }
+  
+.hi{display:inline-block!important;vertical-align:middle;flex-shrink:0}
+button{font:inherit}
+.avatar{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;font-weight:650;flex:none;letter-spacing:-.02em;line-height:1}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.03em}
+.brandmark{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:currentColor;position:relative;color:inherit;font-size:0}
+.brandmark:after{content:"Z";font-size:17px;color:#fff;font-weight:750;letter-spacing:-.04em}
+.lights{display:flex;gap:7px;align-items:center}
+.lights i{width:11px;height:11px;border-radius:50%;background:#ed6a5e;display:block}
+.lights i:nth-child(2){background:#f4bf4f}
+.lights i:nth-child(3){background:#61c554}
+.row{display:flex;align-items:center}
+.between{display:flex;align-items:center;justify-content:space-between}
+.sp{flex:1}
+
+
+body{background:#edf0f3;color:#171b22;font-size:14px}
+.wrap{padding:43px 48px;height:900px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
+h1{font-size:38px;letter-spacing:-1.3px;font-weight:600}
+.sub{font-size:15px;color:#6c7480;margin-top:9px}
+.brand{color:#171b22;font-size:16px}
+.grid{display:grid;grid-template-columns:380px 1fr;gap:22px;height:704px}
+.left{background:#e2e5e9;border-radius:20px;padding:28px;display:flex;flex-direction:column}
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:#646c78;margin-bottom:24px}
+.smallcard{background:#fff;border-radius:14px;padding:24px 20px;box-shadow:0 2px 5px #00000008}
+.smallcard h2{font-size:21px;letter-spacing:-.4px;margin-bottom:9px}
+.smallcard p{font-size:13px;line-height:1.5;color:#737b86}
+.boxes{display:flex;gap:6px;margin:24px 0 9px}
+.box{width:51px;height:57px;border:1px solid #d5d9df;border-radius:7px;display:grid;place-items:center;font-size:23px;font-weight:500;background:#fff}
+.box.bad{border-color:#dc6c65;background:#fff7f6;color:#b93e37}
+.box.focus{border-color:#5365d8}
+.err{color:#ba4039;font-size:12px;margin-bottom:20px}
+.verify{height:40px;border-radius:8px;background:#252a32;color:#fff;display:grid;place-items:center;font-size:13px;font-weight:550}
+.issues{margin-top:29px;display:flex;flex-direction:column;gap:19px}
+.issue{display:flex;align-items:flex-start;gap:12px}
+.num{width:25px;height:25px;border-radius:50%;background:#d4d8de;display:grid;place-items:center;font-size:12px;font-weight:600;flex:none}
+.issue b{font-size:14px;font-weight:600;display:block;margin-bottom:5px}
+.issue p{font-size:13px;line-height:1.45;color:#656e7a}
+.right{background:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column}
+.hero{background:#f5f7fb;border-radius:14px;padding:29px 32px 26px;display:flex;flex-direction:column;align-items:center;position:relative}
+.lock{width:43px;height:43px;border-radius:12px;background:#e6eaff;color:#4354cc;display:grid;place-items:center;margin-bottom:15px}
+.hero h2{font-size:27px;letter-spacing:-.7px;font-weight:600}
+.hero p{font-size:14px;color:#6f7784;margin-top:8px}
+.otp{display:flex;align-items:center;gap:10px;margin-top:25px}
+.group{display:flex;border-radius:11px;box-shadow:0 1px 2px #1d29400d;background:#fff}
+.digit{width:65px;height:76px;border:1px solid #d8dee8;margin-left:-1px;display:flex;align-items:center;justify-content:center;font:500 32px 'JetBrains Mono',monospace;background:#fff;position:relative;color:#202631}
+.digit:first-child{border-radius:11px 0 0 11px;margin-left:0}
+.digit:last-child{border-radius:0 11px 11px 0}
+.digit.active{border-color:#4d5dd5;box-shadow:0 0 0 3px #4d5dd526;z-index:2;border-radius:8px}
+.caret{width:2px;height:32px;background:#4d5dd5;border-radius:2px}
+.dash{width:12px;height:2px;background:#b8c0cd;border-radius:2px}
+.autofill{display:flex;align-items:center;gap:9px;margin-top:19px;background:#fff;border:1px solid #e0e4ed;border-radius:9px;padding:9px 12px;font-size:12px;color:#596273;box-shadow:0 2px 5px #1d294005}
+.autofill b{font:600 13px 'JetBrains Mono',monospace;color:#3f4fc5}
+.states{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.state{border:1px solid #e7e9ee;border-radius:13px;padding:18px}
+.statehead{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}
+.statehead b{font-size:13px;font-weight:600}
+.miniotp{display:flex;gap:5px;align-items:center}
+.md{height:45px;flex:1;border-radius:7px;display:grid;place-items:center;font:500 21px 'JetBrains Mono',monospace;border:1px solid}
+.invalid .md{border-color:#e5aaa5;background:#fff7f6;color:#a83e36}
+.valid .md{border-color:#acd5bb;background:#f1faf4;color:#287449}
+.msg{display:flex;align-items:flex-start;gap:7px;margin-top:12px;font-size:12px;line-height:1.45}
+.invalid .msg{color:#a83e36}.valid .msg{color:#287449}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:auto;padding-top:22px}
+.notes b{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;margin-bottom:6px}
+.notes p{font-size:12px;line-height:1.5;color:#737b86}
+
+</style>
+</head>
+<body><div class="wrap"><div class="top"><div><h1>How to make verification codes not suck</h1><div class="sub">Let people paste the whole code, understand mistakes, and keep moving.</div></div><div class="brand"><span class="brandmark">Z</span>Zim</div></div><div class="grid"><aside class="left"><div class="tag"><svg class="hi" data-icon="Cancel01Icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M18.9991 19L5 5.00098" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M19 5L5.00092 18.999" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Six disconnected fields</div><div class="smallcard"><h2>Enter code</h2><p>Enter the verification code.</p><div class="boxes"><div class="box ">4</div><div class="box focus"></div><div class="box "></div><div class="box "></div><div class="box "></div><div class="box "></div></div><p style="font-size:12px;margin-bottom:20px">Only the first digit was pasted.</p><div class="verify">Verify</div></div><div class="issues"><div class="issue"><span class="num">1</span><div><b>Pasting fills one box</b><p>Each digit has to be entered separately.</p></div></div><div class="issue"><span class="num">2</span><div><b>Errors leave you guessing</b><p>“Invalid input” doesn’t say how to recover.</p></div></div><div class="issue"><span class="num">3</span><div><b>No help from autofill</b><p>You have to leave the page to find the code.</p></div></div></div><code style="margin-top:auto;background:#d9dde2;border-radius:8px;padding:11px;font:11px/1.5 JetBrains Mono,monospace;color:#59616e">6 × &lt;input maxlength="1"&gt;</code></aside><main class="right"><div class="tag" style="color:#4354cc;margin-bottom:16px"><svg class="hi" data-icon="Tick02Icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M5 14L8.5 17.5L19 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>One input, six readable segments</div><div class="hero"><div class="lock"><svg class="hi" data-icon="LockIcon" xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke="currentColor" stroke-width="1.5"/><path d="M12 13C13.1046 13 14 12.1046 14 11C14 9.89543 13.1046 9 12 9C10.8954 9 10 9.89543 10 11C10 12.1046 10.8954 13 12 13ZM12 13L12 16" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg></div><h2>Check your messages</h2><p>Enter the 6-digit code sent to your phone ending in 4821.</p><div class="otp"><div class="group"><span class="digit">4</span><span class="digit">8</span><span class="digit">2</span></div><span class="dash"></span><div class="group"><span class="digit active"><i class="caret"></i></span><span class="digit"></span><span class="digit"></span></div></div><div class="autofill"><svg class="hi" data-icon="Mail01Icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M21.5 7.99976L14.0518 11.5596C12.747 12.1468 11.253 12.1468 9.94818 11.5596L2.5 7.99976" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M9 4H15C18.2998 4 19.9497 4 20.9749 5.02513C22 6.05025 22 7.70017 22 11V13C22 16.2998 22 17.9497 20.9749 18.9749C19.9497 20 18.2998 20 15 20H9C5.70017 20 4.05025 20 3.02513 18.9749C2 17.9497 2 16.2998 2 13V11C2 7.70017 2 6.05025 3.02513 5.02513C4.05025 4 5.70017 4 9 4Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>From Messages <b>482 619</b><span style="width:1px;height:16px;background:#e1e4eb"></span><span style="color:#4354cc;font-weight:600">Autofill</span></div></div><div class="states"><div class="state invalid"><div class="statehead"><b>Incorrect code</b><span style="font-size:12px;color:#4354cc;font-weight:550">Send a new code</span></div><div class="miniotp"><span class="md">4</span><span class="md">8</span><span class="md">2</span><span class="md">6</span><span class="md">1</span><span class="md">8</span></div><div class="msg"><svg class="hi" data-icon="AlertCircleIcon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 8V12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M12.125 15.75H12M12.25 15.75C12.25 15.8881 12.1381 16 12 16C11.8619 16 11.75 15.8881 11.75 15.75C11.75 15.6119 11.8619 15.5 12 15.5C12.1381 15.5 12.25 15.6119 12.25 15.75Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>That code didn’t match. Try again or request a new one.</div></div><div class="state valid"><div class="statehead"><b>Verified</b><span style="font-size:12px;color:#287449">Signing you in…</span></div><div class="miniotp"><span class="md">4</span><span class="md">8</span><span class="md">2</span><span class="md">6</span><span class="md">1</span><span class="md">9</span></div><div class="msg"><svg class="hi" data-icon="CheckmarkCircle02Icon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" style="color:currentColor;flex:none;display:block"><path d="M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12Z" stroke="currentColor" stroke-width="1.5"/><path d="M8 12.5L10.5 15L16 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Code accepted. No extra confirmation needed.</div></div></div><div class="notes"><div><b>Paste and autofill</b><p>A single input accepts all six digits and distributes them across segments.</p></div><div><b>Numeric keyboard</b><p>Open the number pad on mobile and preserve any leading zeros.</p></div><div><b>Clear recovery</b><p>Explain the error, keep focus, and offer a new code in the same place.</p></div></div></main></div></div></body>
+</html>
